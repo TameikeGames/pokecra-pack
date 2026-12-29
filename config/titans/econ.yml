@@ -1,0 +1,7 @@
+# Economy Configuration
+starting_balance: 0
+pay_enabled: true
+gifting_enabled: true
+min_pay_amount: 1
+shard_name: "Titan Shards"
+shard_color: "&6"

@@ -1,0 +1,37 @@
+# Titans Rank Configuration
+# Players start at the rank with the lowest XP requirement (usually 0).
+# When a player reaches the XP requirement, they unlock that rank.
+
+# After all named ranks are achieved, players earn Mastery levels.
+mastery_xp_per_level: 50000
+mastery_commands:
+  - "msg {player} &6&lMASTERY UP! &7You reached a new Mastery level!"
+  - "titans shards admin give {player} 1000"
+
+ranks:
+  - id: "novice"
+    name: "&#AFAFAFNovice"
+    xp_required: 0
+    commands:
+      - "msg {player} &7You are now a Titan Novice!"
+
+  - id: "warrior"
+    name: "&#36D1DC:#5B86E5:lTitan Warrior"
+    xp_required: 1000
+    commands:
+      - "msg {player} &b&lRANK UP! &7You have achieved the rank of &bTitan Warrior&7!"
+      - "give {player} minecraft:diamond 1"
+
+  - id: "veteran"
+    name: "&#FF4B2B:#FF416C:lTitan Veteran"
+    xp_required: 5000
+    commands:
+      - "msg {player} &c&lRANK UP! &7You are now a &cTitan Veteran&7!"
+      - "titans shards admin give {player} 500"
+
+  - id: "legend"
+    name: "&#FFD700:#FFA500:lTITAN LEGEND"
+    xp_required: 25000
+    commands:
+      - "msg {player} &6&lLEGENDARY! &7You have reached the ultimate rank: &6TITAN LEGEND&7!"
+      - "titanmultiplier player {player} 1.5 0"

@@ -1,0 +1,31 @@
+{
+  "_説明": "2026-12-20から、ミニゲームの宝箱の中身は kubejs/data/stardew_fishing/loot_table/treasure_chest(_nether).json の1回の抽選に移した（rare・decor の chestChance は使っていない＝0）。rare の chance（ふつうの釣り）は0のまま。釣りの設定（Stardew Fishing を入れた 2026-12-08 から）。rare＝釣りのレア枠。chance＝ふつうの釣り1回でレア枠が当たる確率（0＝ふつうの釣りからは出ない。2026-12-14から宝箱だけ）、chestChance＝ミニゲームの宝箱1回でレア枠が当たる確率（宝箱が出る確率そのものは config/stardew_fishing-server.toml の treasureChestChance）。list＝[重み, アイテムID, 名前]。重みが大きいほど出やすい。#tm_ticket＝わざマシンチケット（第1〜9世代のどれか）、#water_mob_card＝水棲モブの捕獲済みカード（14種類のどれか）。自作の魚の種類・釣れやすさ・値段は tools/gen_pokecra_fish.ps1。伝説の魚（mod の10種類）は出荷箱に入れると夢のカケラ1個になる。decor＝釣りの飾り物（ミニゲームの宝箱からだけ出る）。chestChance＝宝箱1回で飾り物が当たる確率、list はレア枠と同じ書き方。飾り物の見た目は tools/gen_relic_decor.ps1、名前は startup_scripts/relic_decor.js。Stardew Fishing のウキ5種類は、mod の宝箱にもともと 8% で入っている（ここでは足していない）。",
+  "FISH": {
+    "rare": {
+      "chance": 0,
+      "chestChance": 0,
+      "list": [
+        [50, "kubejs:doll_ticket", "人形チケット"],
+        [50, "kubejs:furniture_ticket", "家具チケット"],
+        [50, "kubejs:cosmetic_ticket", "装飾品チケット"],
+        [50, "#tm_ticket", "わざマシンチケット"],
+        [30, "kubejs:mobfarm_base_ticket", "モブファーム本体チケット"],
+        [30, "#water_mob_card", "水棲モブの捕獲カード"],
+        [3, "kubejs:dream_shard", "夢のカケラ"],
+        [3, "kubejs:poke_soul", "ポケソウル"],
+        [3, "pixelmon:orb", "オーブ"]
+      ]
+    },
+    "decor": {
+      "chestChance": 0,
+      "list": [
+        [30, "kubejs:fish_decor_bowl", "金魚ばち"],
+        [30, "kubejs:fish_decor_cooler", "クーラーボックス"],
+        [30, "kubejs:fish_decor_buoy", "港のうき"],
+        [15, "kubejs:fish_decor_gyotaku", "大物の魚拓"],
+        [5, "kubejs:fish_decor_trophy", "釣り大会のトロフィー"],
+        [5, "kubejs:fish_decor_nushi", "ヌシの像"]
+      ]
+    }
+  }
+}

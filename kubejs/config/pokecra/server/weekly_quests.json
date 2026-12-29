@@ -1,0 +1,42 @@
+{
+  "_説明": "週替わりの依頼（2026-12-08）。毎週月曜0時（日本時間）に入れ替わる。全員おなじ依頼で、進み具合は人ごと。slots＝今週出す依頼の種類（左から1・2・3番）。pool＝種類ごとの候補（週ごとに1つ選ばれる）。kill＝資源ワールドで敵モブを倒す（minArea＝このエリアより奥。スポナー湧きは数えない）。fish＝釣り（tier：any＝ポケクラの魚ならどれでも、U＝すこし珍しい以上、R＝珍しい以上、SR＝幻。fish＝魚のIDを書くとその魚だけ）。ship＝出荷箱で売れた数（item＝アイテムID、itemName＝表示名。出荷箱で実際に売れた分だけ数える）。need＝必要な数。reward＝1つ達成するごとの報酬 [ID, 個数, 名前]、bonus＝ぜんぶ達成した時の追加報酬。npc＝依頼を教えてくれる NPC（name＝名前、skin＝見た目、talk＝セリフ、tip◯◯＝まだ終わっていない依頼の種類ごとのひとこと。置くのは /weekly admin npc place）。書き換えたら /reload（今週の依頼は変わらない。すぐ変えたい時は /weekly admin reroll）",
+  "WQ": {
+    "enabled": true,
+    "npc": {
+      "name": "依頼係のユウ",
+      "skin": "pixelmon:textures/steve/mailman.png",
+      "slim": false,
+      "talk": "こんにちは！ 今週の依頼はこの3つです。あなたの進み具合もいっしょに書いておきますね。",
+      "talkDone": "今週の依頼はぜんぶ達成ずみです。おつかれさまでした！ 月曜日に新しい依頼が届きますよ。",
+      "tipKill": "敵モブは資源ワールドで倒してください。スポナーから出た敵は数えません。",
+      "tipFish": "魚は釣り上げた時に数えます。もらった魚や買った魚は数えません。",
+      "tipShip": "出荷箱に入れておくと、毎日0時の出荷で売れた分が数えられます。"
+    },
+    "slots": ["kill", "fish", "ship"],
+    "pool": {
+      "kill": [
+        { "minArea": 0, "need": 300 },
+        { "minArea": 1, "need": 150 },
+        { "minArea": 2, "need": 80 }
+      ],
+      "fish": [
+        { "tier": "any", "need": 40 },
+        { "tier": "U", "need": 15 },
+        { "tier": "R", "need": 5 },
+        { "fish": "kubejs:fish_funa", "fishName": "ためいけブナ", "need": 20 }
+      ],
+      "ship": [
+        { "item": "kubejs:fish_funa", "itemName": "ためいけブナ", "need": 30 },
+        { "item": "kubejs:fish_nijimasu", "itemName": "にじマス", "need": 10 },
+        { "item": "minecraft:bread", "itemName": "パン", "need": 64 },
+        { "item": "minecraft:baked_potato", "itemName": "ベイクドポテト", "need": 60 },
+        { "item": "minecraft:pumpkin_pie", "itemName": "パンプキンパイ", "need": 32 },
+        { "item": "minecraft:cooked_beef", "itemName": "ステーキ", "need": 30 },
+        { "item": "minecraft:honey_bottle", "itemName": "ハチミツ入りの瓶", "need": 16 },
+        { "item": "minecraft:cake", "itemName": "ケーキ", "need": 10 }
+      ]
+    },
+    "reward": [["lightmanscurrency:coin_gold", 3, "金硬貨"]],
+    "bonus": [["kubejs:dream_shard", 1, "夢のカケラ"]]
+  }
+}

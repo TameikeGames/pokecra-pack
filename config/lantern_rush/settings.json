@@ -1,0 +1,55 @@
+{
+  "_説明": "採掘場（MOD「ランタンラッシュ」）の設定。書いていない項目は MOD の初期値になる。変えたら /dig reload（commandAlias だけは再起動）",
+  "venue": {
+    "_説明": "会場。北西の角 x・z と、いちばん上の岩の高さ top。ここから下へ depth 段、外側は岩盤。exit は、受付した場所が分からない時の戻り先",
+    "dimension": "minecraft:overworld", "x": 1000, "z": 1000, "top": -48, "size": 30, "depth": 16,
+    "exitDimension": "minecraft:overworld", "exitX": 1015.5, "exitY": 66, "exitZ": 995.5
+  },
+  "maxPlayers": 4, "lobbyTimeoutSec": 180, "joinRange": 20, "countdownSec": 3,
+
+  "_埋める数": "1人分。perExtraPlayer は1人増えるごとの増え方。金の宝箱は3〜4人で1個増える",
+  "ores": {"1": 400, "2": 130, "3": 34, "4": 2},
+  "fuelOres": 36, "mysteryRocks": 20, "keyRocks": 6, "woodChests": 7, "goldChests": 1, "perExtraPlayer": 0.1,
+
+  "_道具": "tiers は、専用ピッケル10段階の耐久と出やすさ。lanterns の radius は明かりの広さ、ranked は週間ランキングに載るか",
+  "lanterns": [
+    { "item": "lantern_rush:lantern_1", "seconds": 105, "radius": 7, "ranked": true },
+    { "item": "lantern_rush:lantern_2", "seconds": 135, "radius": 7, "ranked": false },
+    { "item": "lantern_rush:lantern_3", "seconds": 165, "radius": 24, "ranked": false }
+  ],
+  "tiers": [
+    { "durability": 40, "weight": 6 },
+    { "durability": 60, "weight": 10 },
+    { "durability": 80, "weight": 14 },
+    { "durability": 100, "weight": 17 },
+    { "durability": 130, "weight": 17 },
+    { "durability": 160, "weight": 14 },
+    { "durability": 200, "weight": 10 },
+    { "durability": 250, "weight": 7 },
+    { "durability": 300, "weight": 3 },
+    { "durability": 400, "weight": 2 }
+  ],
+  "maxPicks": 2, "pickLifeMin": 30, "permitMinTier": 3, "permitMaxTier": 9,
+  "permitEnchantChance": 0.5, "secondEnchantChance": 0.15, "enchantLevels": [[1, 60], [2, 30], [3, 10]], "pickSpeed": 10,
+  "blockedAccessories": ["artifacts:"],
+
+  "_掘る": "oreTimeCost は、レア1〜4を掘ると減る秒数（岩の絵の数字と合わせる）。幸運は、景品が1個増える確率",
+  "oreTimeCost": [0, 3, 10, 30],
+  "fuelBonusSec": 10, "lowFuelSec": 20, "stoneAccidentChance": 0.05,
+  "comboSec": 5.0, "comboLuckPer": 0.03, "comboLuckMax": 0.3, "fortuneLuckPer": 0.1, "luckMax": 0.3,
+  "chestOres": {"wood": [2, 2, 2, 3], "gold": [2, 2, 3, 3, 4]}, "goldChestRareChance": 0.3, "treasureRare3Chance": 0.2, "veinRarity": [0.6, 0.3, 0.1],
+
+  "score": {"r1": 1, "r2": 4, "r3": 12, "r4": 25, "rare": 5, "wood": 8, "gold": 25, "combo": 2},
+  "rankKeep": 10, "rankShow": 5,
+  "_ごほうび": "weekRewards は週間1〜3位。multiBonus は2人以上で遊んだ時に全員へ。consolation は、鉱石を minOres 個以上掘ったのにレアドロップが0だった回の補い（1日 perDay 回まで）",
+  "weekRewards": [
+    { "item": "kubejs:dig_trophy_copper", "count": 1 },
+    { "item": "kubejs:dream_shard", "count": 2 },
+    { "item": "lightmanscurrency:coin_gold", "count": 5 }
+  ],
+  "multiBonus": { "item": "kubejs:bond_coin", "count": 1 },
+  "consolation": { "enabled": true, "minOres": 8, "item": "lightmanscurrency:coin_copper", "count": 30, "perDay": 2 },
+  "timeZone": "Asia/Tokyo",
+  "announce": true,
+  "commandAlias": "dig"
+}

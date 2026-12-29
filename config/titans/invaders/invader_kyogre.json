@@ -1,0 +1,56 @@
+{
+  "name": "Abyssal Kyogre",
+  "species": "kyogre",
+  "palette": "shiny",
+  "form": "none",
+  "teleportable": true,
+  "teleportPos": { "world": "minecraft:overworld", "x": -1000.0, "y": 50.0, "z": -1000.0 },
+  "maxPlayer": 40,
+  "bossDespawn": 40,
+  "playerJoinCooldown": 30,
+  "maxJoinDistance": 200,
+  "xpPerDmg": 2.0,
+  "bossStats": {
+    "growth": 250,
+    "level": 210,
+    "hp": 200000,
+    "attack": 300, "defence": 400, "speed": 300, "specialAttack": 600, "specialDefence": 500,
+    "ability": "Drizzle",
+    "moves": ["Origin Pulse", "Ice Beam", "Thunder", "Calm Mind"]
+  },
+  "rewardList": [],
+  "spawnConditions": [
+    { "id": "defeat_5_fire", "type": "DEFEAT", "target": "TYPE", "type_name": "FIRE", "chance": 20.0 }
+  ],
+  "atmosphere": {
+    "weather": "RAIN",
+    "time": "none",
+    "spawnSound": "minecraft:entity.elder_guardian.curse",
+    "victorySound": "minecraft:ui.toast.challenge_complete",
+    "failureSound": "minecraft:entity.ghast.scream"
+  },
+  "scaling": { "enabled": true, "hpPerPlayer": 20000, "statsPerPlayer": 0.04 },
+  "announcements": {
+    "enableChat": true,
+    "enableTitle": true,
+    "chat": [
+      "&b&m-----------------------------------------",
+      "&d&l[INVADER] &1The ocean level is rising rapidly!",
+      "&1Abyssal Kyogre &fhas surfaced to reclaim the land!",
+      "&7The world is drowning. Defeat it or lose everything.",
+      "&b&m-----------------------------------------"
+    ],
+    "title": { "main": "&1&lTHE ABYSS RISES", "sub": "&bKyogre has appeared!" }
+  },
+  "punishment": {
+    "enabled": true,
+    "thresholdPercent": 0,
+    "durationMinutes": 90,
+    "activePunishments": ["LOWERED_SELL_PRICES"],
+    "sellPriceMultiplier": 0.2
+  },
+  "defenseRewards": {
+    "enabled": true,
+    "sellPriceMultiplier": 3.0
+  }
+}

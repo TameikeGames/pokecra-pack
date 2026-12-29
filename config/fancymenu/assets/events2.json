@@ -1,0 +1,102 @@
+{
+	"comment":"remember to sort based on priority! items further down the list will take precedence",
+	"events": [
+
+
+		{
+			"name": "holiday-valentines",
+			"type": "parallax",
+			"monthStart": 2,
+			"dayStart": 8,
+			"monthEnd": 2,
+			"dayEnd": 14,
+			"backgroundColor": "fallback_background.png",
+			"menuPalette": "summer",
+			"layers": [
+				{		
+					"name": "background",
+					"image": "background.gif",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 1
+				},
+				{
+					"name": "blocker",
+					"image": "blockers.png",
+					"sensitivityX": 0
+				}
+			],
+			"customizeButton": {
+				"x": 0.63,
+				"y": 0.7,
+				"parent":0,
+				"facing": "right",
+				"sensitivityX": 100,
+				"sensitivityY": 100
+			}
+		},
+		{
+			"name": "town-ghost",
+			"type": "parallax",
+			"monthStart": 10,
+			"dayStart": 25,
+			"monthEnd": 11,
+			"dayEnd": 1,
+			"backgroundColor": "g.png",
+			"menuPalette": "summer",
+			"layers": [
+							{		
+					"name": "background",
+					"image": "g.png",
+					"sensitivityX": 3
+				},
+				{		
+					"name": "background",
+					"image": "f.png",
+					"sensitivityX": 2.5
+				},
+				{
+					"name": "foreground",
+					"image": "e.png",
+					"sensitivityX": 2
+				},
+				{
+					"name": "blocker",
+					"image": "d.png",
+					"sensitivityX": 1.8
+				},
+								{
+					"name": "blocker",
+					"image": "c.png",
+					"sensitivityX": 1.5
+				},
+								{
+					"name": "blocker",
+					"image": "b.png",
+					"sensitivityX": 1.3
+				},
+								{
+					"name": "blocker",
+					"image": "a.png",
+					"sensitivityX": 1
+				},
+												{
+					"name": "blocker",
+					"image": "block.png",
+					"sensitivityX": 0
+				}
+			],
+			"customizeButton": {
+				"x": 230,
+				"y": 240,
+				"parent":4,
+				"facing": "right"
+			}
+		},
+
+		
+	]
+}

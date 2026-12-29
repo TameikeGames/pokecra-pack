@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/cafeteria/cafeteria_chef_stove" },
+    "facing=east": { "model": "kubejs:block/cafeteria/cafeteria_chef_stove", "y": 90 },
+    "facing=south": { "model": "kubejs:block/cafeteria/cafeteria_chef_stove", "y": 180 },
+    "facing=west": { "model": "kubejs:block/cafeteria/cafeteria_chef_stove", "y": 270 }
+  }
+}

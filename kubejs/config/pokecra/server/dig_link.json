@@ -1,0 +1,29 @@
+{
+  "_説明": {
+    "DIG_NPC": "採掘場の案内係。置く／消すは /dignpc place・remove。遊び方・景品・ランキングは MOD「ランタンラッシュ」の config/lantern_rush/ にある",
+    "DIG_GOLD_TROPHY": "置いた場所が左手前の角。north 向き（置いた人が北側にいる）のとき、西（右）と南（奥）と上に広がる"
+  },
+  "DIG_NPC": {
+    "name": "坑夫長のガンテツ",
+    "skin": "pixelmon:textures/npc/battle/trainer_gym_ground_2.png",
+    "slim": false
+  },
+  "DIG_RK_DOW": [
+    "",
+    "月",
+    "火",
+    "水",
+    "木",
+    "金",
+    "土",
+    "日"
+  ],
+  "DIG_GOLD_TROPHY": "kubejs:dig_trophy_gold",
+  "DIG_GOLD_PART": "kubejs:dig_trophy_gold_part",
+  "DIG_FACING_TURNS": {
+    "north": 0,
+    "east": 1,
+    "south": 2,
+    "west": 3
+  }
+}

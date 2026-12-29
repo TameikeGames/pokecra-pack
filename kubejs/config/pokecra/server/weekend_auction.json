@@ -1,0 +1,27 @@
+{
+  "_説明": "週末オークション（2026-12-24）。決めた曜日と時刻に、出品者のいない出品を LMC のオークションへ自動で並べる。動かしているのは pokecra_core（Mod）。firstWeek＝最初の週（この日より前の週は出さない。品物の順番もここから数える）。startDay・endDay＝曜日（MONDAY〜SUNDAY、日本時間）、startHour・endHour＝時（0〜23）。bidStepPercent＝入札の上げ幅の最低（開始価格の何%か）。slots＝枠。1つの枠の中に並べた物を、上から1週に1つずつ出し、最後まで行ったら先頭に戻る。price＝開始価格（銅貨で数えた値段。エメラルドコイン1枚＝1000、ダイヤコイン1枚＝10000）。count は1枠に入る数まで。値段は仮なので、/pokecra auction history の落札額を見て直す。出品した後に変えても、その週の分は変わらない（次の週から）。変えたら /pokecra reload で反映。enabled=false で、次の回から出品しない（出品中の物は /pokecra auction cancel で取り消す）。",
+  "AUCTION": {
+    "enabled": false,
+    "firstWeek": "2027-01-01",
+    "startDay": "FRIDAY",
+    "startHour": 20,
+    "endDay": "SUNDAY",
+    "endHour": 22,
+    "bidStepPercent": 10,
+    "slots": [
+      [
+        { "item": "kubejs:treasure_decor_crystal", "count": 1, "price": 10000 },
+        { "item": "kubejs:treasure_decor_crown", "count": 1, "price": 10000 },
+        { "item": "kubejs:treasure_decor_orb", "count": 1, "price": 10000 },
+        { "item": "kubejs:treasure_decor_statue", "count": 1, "price": 10000 },
+        { "item": "kubejs:treasure_decor_lantern", "count": 1, "price": 10000 }
+      ],
+      [
+        { "item": "kubejs:dream_shard", "count": 8, "price": 3000 },
+        { "item": "kubejs:shiny_pokemon_ticket", "count": 1, "price": 30000 },
+        { "item": "kubejs:dream_shard", "count": 8, "price": 3000 },
+        { "item": "kubejs:safari_ticket", "count": 5, "price": 5000 }
+      ]
+    ]
+  }
+}

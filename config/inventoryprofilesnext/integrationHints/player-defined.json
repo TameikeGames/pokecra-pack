@@ -1,0 +1,55 @@
+{
+    "com.pixelmonmod.pixelmon.client.gui.inventory.InventoryPixelmonExtendedScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 3,
+                "bottom": -2
+            },
+            "SORT": {
+                "horizontalOffset": 2,
+                "bottom": 9
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 8,
+                "bottom": -2
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 7,
+                "bottom": -2
+            },
+            "PROFILE_SELECTOR": {
+                "horizontalOffset": -10,
+                "bottom": -330,
+                "hide": true
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 23,
+                "top": 27
+            },
+            "SETTINGS": {
+                "horizontalOffset": 9,
+                "top": 12
+            }
+        }
+    },
+    "com.pixelmonmod.pixelmon.client.gui.inventory.CreativeInventoryExtendedScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 93,
+                "top": -7
+            },
+            "SETTINGS": {
+                "horizontalOffset": 80,
+                "top": -22
+            }
+        }
+    },
+    "io.github.lightman314.lightmanscurrency.client.gui.screen.inventory.GachaMachineScreen": {
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": -2,
+                "top": 22
+            }
+        }
+    }
+}

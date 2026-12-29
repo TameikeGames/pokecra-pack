@@ -1,0 +1,12 @@
+{
+  "_説明": "ワイプまわり（pokecra_core）。dims=ワイプで消えるワールド（ここに置いた、中身を持つブロックを記録する）。/pokecra wipe stash で記録した物をお預かりボックスへ移し、/pokecra stash で取り出す。setupDim=ワイプの後に台座と黄色の共有ウェイストーンを置くワールド（サーバーのフォルダの pokecra_wipe_marker.json の generationId が新しい時に1回）。trackIds=ほかに記録するブロックID。ignoreIds=記録しないブロックID。enabled=false で止まる。schedule=自動ワイプ（専用サーバーだけ）: monthEnds の月の末日が終わった翌朝の time に準備し、次の再起動で dims を入れ替える。古いワールドはサーバーの wiped_worlds/ に keep 回分残す。newTerrain=毎回地形を変える。noticeDays=何日前から知らせるか",
+  "WIPE": {
+    "enabled": true,
+    "dims": ["resource:resource_world", "resource:resouce_world", "minecraft:the_nether", "minecraft:the_end"],
+    "setupDim": "resource:resource_world",
+    "platformRadius": 2,
+    "schedule": { "enabled": true, "monthEnds": [1, 3, 5, 7, 9, 11], "time": "04:45", "keep": 1, "newTerrain": true, "noticeDays": 7 },
+    "trackIds": [],
+    "ignoreIds": []
+  }
+}

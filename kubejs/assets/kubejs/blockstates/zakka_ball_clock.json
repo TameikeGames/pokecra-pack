@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/zakka/zakka_ball_clock" },
+    "facing=east": { "model": "kubejs:block/zakka/zakka_ball_clock", "y": 90 },
+    "facing=south": { "model": "kubejs:block/zakka/zakka_ball_clock", "y": 180 },
+    "facing=west": { "model": "kubejs:block/zakka/zakka_ball_clock", "y": 270 }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "_説明": "ゲーム内の /guide で出す資料のリンク。docs＝[番号, 題名, Google ドキュメントのID, ひとこと説明]（ドライブの「仕様説明」フォルダ）。admin＝管理者用コマンド集（OP権限2の人にだけ /guide admin で出る。リンクを知っている人は見られない設定にしておく）。資料を作り直してIDが変わったらここを書き換えて /reload　npc＝案内係（ガイドNPC）の名前・見た目・セリフ。管理者が /guidenpc place で置く（向いている方向を向く）、/guidenpc remove で消す。右クリックすると説明書の一覧がチャットに出る。",
+  "GUIDE": {
+    "docs": [
+      [
+        0,
+        "はじめに（目次）",
+        "1fuYoi33EYG3BA14GyWBvG6Y6anAzTqHdtnjIBabA7fI",
+        "資料の目次と、よく使うコマンド"
+      ],
+      [
+        1,
+        "採掘アトラクション",
+        "1z_NqhFbFqTpdXB7BoEJH2b77GrKJOUDTd12BtxDSrxA",
+        "遊び方、ツルハシ、報酬と確率、コンボ"
+      ],
+      [
+        2,
+        "ゴーストロード",
+        "1aJNiec29SS0dZp5YVlofmDdEd4--1RSIvJl1Olj_1Zk",
+        "ガチマッチ・リミットマッチのルールと報酬"
+      ],
+      [
+        3,
+        "モブ討伐の報酬",
+        "1njsqnRKAZkhE3B-neJQKRW8a3e6l9bD7TFUBD_v-zx4",
+        "モブのドロップ、ジャックポット、宝箱、釣り"
+      ],
+      [
+        4,
+        "ポケモン討伐の報酬",
+        "1G2GCNzMS6fChsmm92JkMhn5vvP95MSwNzDirv-M34bk",
+        "レベル別の報酬とコイン、パーティのボーナス"
+      ],
+      [
+        5,
+        "チケット・引換券",
+        "1lLNwUaCN9uNTazjKzENjM-SlOu2AShJxfW4wIe5ayGU",
+        "チケットの中身と確率、武器のランク"
+      ],
+      [
+        6,
+        "カジノ・アーケード・トロフィー",
+        "1EJJjniD6E_WwcJ1vvu9lNZPrs-ZyQzkG9UEW32jfl2o",
+        "チップ、メダル両替、レーザータグ、トロフィー"
+      ],
+      [
+        7,
+        "称号（二つ名）一覧",
+        "1Kx91Fg2TGu4D31jRDQpoF8pjDV6LFQyC8GQXWRiFpgk",
+        "全称号のレア度と入手方法"
+      ],
+      [
+        8,
+        "お金・出荷箱・交換",
+        "1G6Z0t9B8MUfVStUhC-UOTjsIbIzD4GNP5KrSlf1RyhI",
+        "コイン、出荷箱、絆コイン、デイリーチケット"
+      ],
+      [
+        9,
+        "その他のしくみ",
+        "1VW-ryaolASB39IrkULu8cBDYkhaybHueFo8JrNnNwOM",
+        "最初のログイン、ふしぎなおくりもの、パーティ、クラフトの変更"
+      ],
+      [
+        10,
+        "ポケクラダンジョン",
+        "1OT4MisO5z-Ae7EXkd8Q_ddSvWEj9Ehi_hSZ2r5TdQSw",
+        "入り方、迷路とキーカード、拾える物と確率"
+      ]
+    ],
+    "admin": [
+      "管理者用コマンド集",
+      "1ETL16IAYgB0NZFytP7WnutBTACsSIOrquJS-a-8qe0Q",
+      "NPC・掲示板の置き場所、会場づくり、試験用コマンド"
+    ],
+    "npc": {
+      "name": "案内係のミナト",
+      "skin": "pixelmon:textures/npc/utility/hairdresser_dandy.png",
+      "slim": false,
+      "say": "いらっしゃい！ ポケクラの説明書はこちら。読みたいものを押してね。"
+    }
+  }
+}

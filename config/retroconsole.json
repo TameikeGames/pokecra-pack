@@ -1,0 +1,46 @@
+{
+  "paths": {
+    "coresDir": "config/retroconsole/cores",
+    "romsDir": "config/retroconsole/roms",
+    "systemDir": "config/retroconsole/system",
+    "saveDir": "config/retroconsole/saves",
+    "artDir": "config/retroconsole/art"
+  },
+  "streaming": {
+    "videoDistance": 48,
+    "audioDistance": 32,
+    "viewSubscribeDistance": 64,
+    "controlDistance": 8,
+    "notifyDistance": 256,
+    "worldMaxWidth": 480
+  },
+  "limits": {
+    "maxCoreSlots": 0,
+    "maxPcsx2Sessions": 8,
+    "maxScreenCluster": 1024,
+    "batteryAutosaveSeconds": 30,
+    "enable3ds": true
+  },
+  "video": {
+    "preset": "balanced",
+    "flycastInternalResolution": "",
+    "flycastTexUpscale": "",
+    "flycastAnisotropic": "",
+    "ppssppInternalResolution": "",
+    "ppssppTextureScaling": "",
+    "pcsx2UpscaleMultiplier": "",
+    "pcsx2Anisotropic": "",
+    "citraResolution": "",
+    "doom3Resolution": "",
+    "doom3InvertY": false
+  },
+  "input": {
+    "gamepadEnabled": true,
+    "gamepadDeadzone": 0.15,
+    "gamepadTriggerThreshold": 0.5
+  },
+  "debug": {
+    "verboseLogs": false
+  },
+  "legacyTomlImported": true
+}

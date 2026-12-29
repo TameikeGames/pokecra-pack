@@ -1,0 +1,9 @@
+[paths]
+	#Directory containing libretro core (.so/.dll) files
+	coresDir = "config/retroconsole/cores"
+	#Directory containing ROM files
+	romsDir = "config/retroconsole/roms"
+	#Directory for libretro system files (BIOS, etc.)
+	systemDir = "config/retroconsole/system"
+	#Directory for save files (SRAM, save states)
+	saveDir = "config/retroconsole/saves"

@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:structure_void",
+          "weight": 14,
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{pokecra_water_card:1b}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:doll_ticket",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:furniture_ticket",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:cosmetic_ticket",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "kubejs:fishing/treasure_tm",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 60,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 8
+              },
+              "options": "#minecraft:in_enchanting_table"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pixelmon:aluminum_ingot",
+          "weight": 150,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pixelmon:silver_ingot",
+          "weight": 120,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pixelmon:platinum_ingot",
+          "weight": 80
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "kubejs:fishing/treasure_decor",
+          "weight": 416
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "stardew_fishing:treasure/bobbers",
+          "weight": 80
+        }
+      ]
+    }
+  ]
+}

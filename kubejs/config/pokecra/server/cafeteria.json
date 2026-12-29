@@ -1,0 +1,47 @@
+{
+  "_説明": "ポケクラ食堂（2026-12-20）。依頼係のユウと /shokudo で見る、週替わりの食堂の注文。4週で1周する。startWeek＝1週目（洋食ランチ）が始まる月曜の日付（日本時間。これより前は始まっていない扱い）。weeks＝4週分の献立。field（畑）と kitchen（厨房）に、品物 [ID, 名前, 必要数] を2つずつ。品物は出荷箱で実際に売れた数で進む。fieldReward／kitchenReward＝その欄を達成した時の銅硬貨の数（通常の売却代金とは別）。両方の欄を達成すると食堂スタンプが1個。stampRewards＝スタンプの累計がその数になった時の景品（1回だけ。item が null か、まだ登録されていない物は渡さず、権利を残す）。dishes＝試食の登録に数える料理（食べ終えると永久に登録。全部そろうと称号「ポケクラ料理人」）。stamps が12個で称号「ポケクラ料理長」（title_unlocks.json）。enabled を false にすると、食堂はすべて止まる（記録は消えない）",
+  "CF": {
+    "enabled": true,
+    "startWeek": "2026-12-28",
+    "fieldReward": 40,
+    "kitchenReward": 80,
+    "rewardItem": "lightmanscurrency:coin_copper",
+    "rewardName": "銅硬貨",
+    "weeks": [
+      {
+        "name": "洋食ランチ",
+        "field": [["farmersdelight:tomato", "トマト", 34], ["farmersdelight:cabbage", "キャベツ", 34]],
+        "kitchen": [["farmersdelight:mixed_salad", "ミックスサラダ", 8], ["farmersdelight:hamburger", "ハンバーガー", 4]],
+        "taste": "farmersdelight:mixed_salad"
+      },
+      {
+        "name": "ご飯もの",
+        "field": [["farmersdelight:rice", "米", 50], ["farmersdelight:onion", "タマネギ", 34]],
+        "kitchen": [["farmersdelight:cooked_rice", "ご飯", 8], ["farmersdelight:fried_rice", "チャーハン", 4]],
+        "taste": "farmersdelight:fried_rice"
+      },
+      {
+        "name": "煮込みの日",
+        "field": [["minecraft:carrot", "ニンジン", 40], ["minecraft:potato", "ジャガイモ", 40]],
+        "kitchen": [["farmersdelight:beef_stew", "ビーフシチュー", 6], ["farmersdelight:vegetable_soup", "野菜スープ", 6]],
+        "taste": "farmersdelight:vegetable_soup"
+      },
+      {
+        "name": "パスタの日",
+        "field": [["farmersdelight:tomato", "トマト", 34], ["minecraft:wheat", "小麦", 34]],
+        "kitchen": [["farmersdelight:tomato_sauce", "トマトソース", 6], ["farmersdelight:pasta_with_meatballs", "ミートボールパスタ", 4]],
+        "taste": "farmersdelight:pasta_with_meatballs"
+      }
+    ],
+    "stampRewards": {
+      "4": { "item": "kubejs:cafeteria_harvest_basket", "count": 1, "name": "豊穣の食卓かご" },
+      "8": { "item": "kubejs:cafeteria_chef_stove", "count": 1, "name": "料理長の琺瑯ストーブ" }
+    },
+    "dishes": [
+      ["farmersdelight:mixed_salad", "ミックスサラダ"],
+      ["farmersdelight:fried_rice", "チャーハン"],
+      ["farmersdelight:vegetable_soup", "野菜スープ"],
+      ["farmersdelight:pasta_with_meatballs", "ミートボールパスタ"]
+    ]
+  }
+}

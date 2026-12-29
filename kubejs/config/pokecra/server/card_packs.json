@@ -1,0 +1,14 @@
+{
+  "_説明": {
+    "CP": "捕獲カードパック（2026-12-12）。右クリックで捕獲カードが出る。packs＝パックの種類（kubejs:card_pack_<キー>。uncommon=ノーマル / rare=レア / legend=レジェンダリー）。name＝パックの名前、pools＝中身のモブのランクの表 [プール, 重み]（プール = passive（動物）/ c / b / a。mod_items.json のモブファームのランク表で、aほど珍しい。重みの合計は自由）、announcePools＝そのプールのカードが出たら全体にお知らせ。extra＝まず1枚出て、chance の確率でもう1枚、さらに chance の確率でもう1枚…と続き、最大 max 枚。legendDrop＝レジェンダリーのパックの入手元（自然ドロップはここだけ）：eliteLegendary＝レジェンダリーのエリートモブを倒した時の確率、nushiKiller＝ぬしを倒した人（とパーティ）に渡す数。ふつうの敵モブからのノーマル・レアのパックの確率は coin_drops.json の CD.pack"
+  },
+  "CP": {
+    "extra": { "chance": 0.15, "max": 5 },
+    "packs": {
+      "uncommon": { "name": "ノーマル捕獲カードパック", "pools": [["passive", 40], ["c", 50], ["b", 10]], "announcePools": [] },
+      "rare": { "name": "レア捕獲カードパック", "pools": [["c", 25], ["b", 74.5], ["a", 0.5]], "announcePools": ["a"] },
+      "legend": { "name": "レジェンダリー捕獲カードパック", "pools": [["b", 85], ["a", 15]], "announcePools": ["a"] }
+    },
+    "legendDrop": { "eliteLegendary": 0.3, "nushiKiller": 1 }
+  }
+}

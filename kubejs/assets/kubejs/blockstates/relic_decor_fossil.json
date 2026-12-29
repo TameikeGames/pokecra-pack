@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/relic_decor/relic_decor_fossil" },
+    "facing=east": { "model": "kubejs:block/relic_decor/relic_decor_fossil", "y": 90 },
+    "facing=south": { "model": "kubejs:block/relic_decor/relic_decor_fossil", "y": 180 },
+    "facing=west": { "model": "kubejs:block/relic_decor/relic_decor_fossil", "y": 270 }
+  }
+}

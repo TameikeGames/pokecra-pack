@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/fossil_figure/fossil_figure_ptera" },
+    "facing=east": { "model": "kubejs:block/fossil_figure/fossil_figure_ptera", "y": 90 },
+    "facing=south": { "model": "kubejs:block/fossil_figure/fossil_figure_ptera", "y": 180 },
+    "facing=west": { "model": "kubejs:block/fossil_figure/fossil_figure_ptera", "y": 270 }
+  }
+}

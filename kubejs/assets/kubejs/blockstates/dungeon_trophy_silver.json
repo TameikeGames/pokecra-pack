@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/dungeon_trophy_silver_small"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/dungeon_trophy_silver_small",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/dungeon_trophy_silver_small",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/dungeon_trophy_silver_small",
+      "y": 270
+    }
+  }
+}

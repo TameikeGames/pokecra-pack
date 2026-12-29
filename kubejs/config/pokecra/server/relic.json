@@ -1,0 +1,82 @@
+{
+  "_説明": {
+    "しくみ": "未鑑定の遺物を、メインワールドのショップの鑑定士に見せると中身が1つ決まる。中身はどこで拾った遺物でも同じ",
+    "table": "[アイテムID, 名前, 重み, 種類]。重みの合計に対する割合で出る（2026-12-09 見直し：重みの合計がちょうど100なので、重み＝そのまま％。こだいのせきぞうは外した。カセキのフィギュアは採掘アトラクション専用）。5つ目に [最小,最大] を書くとその個数が出る。種類: \"\"=ふつう ／ \"statue\"=鑑定士がひと言添える（全体通知なし） ／ \"announce\"=サーバー全体と Discord に通知。ID の #tm_ticket は技マシンチケット（世代はランダム）、#book はランダムなエンチャント本、#fossil はポケモンのカセキ（fossils のどれか1つ）",
+    "fossils": "#fossil で出るポケモンのカセキ。[アイテムID, 名前]。どれも同じ出やすさ",
+    "rare": "未鑑定の秘宝（上位の遺物）。資源ワールドで未鑑定の遺物が手に入る時、1個ごとに chance の確率で、遺物の代わりに秘宝になる（宝箱・エリート・ぬし・遭遇イベントのどれでも）。資源ワールドの外では出ない。area=-1 は全エリア（番号を書くとそのエリアだけ）。table は上と同じ書き方で、5つ目に [最小,最大] を書くとその個数が出る。talkResult=秘宝を鑑定した時の鑑定士のセリフ",
+    "npc": "鑑定士の名前・見た目（Pixelmon の NPC のテクスチャ）・セリフ",
+    "置き方": "管理者がショップで /relicnpc place（向いている方向を向く）。消すのは /relicnpc remove"
+  },
+  "RELIC": {
+    "item": "kubejs:unidentified_relic",
+    "npc": {
+      "name": "鑑定士のゲンゾウ",
+      "skin": "pixelmon:textures/npc/battle/trainer_gym_ground_3.png",
+      "slim": false,
+      "talkNoItem": "未鑑定の遺物を手に持って、わしに見せてみい。しゃがんで見せれば、持っている分をまとめて見てやろう。",
+      "talkStart": "ふむ……どれどれ……",
+      "talkResult": "……これは！",
+      "talkFull": "持ち物がいっぱいじゃ。空きを1マス作ってから、見せておくれ。見ておらん分は減っておらんぞ。",
+      "talkStatue": "……ほう、これは珍しい。こだいのせきぞうだ。めったにお目にかかれんぞ。"
+    },
+    "fossils": [
+      ["pixelmon:helix_fossil", "かいのカセキ"], ["pixelmon:dome_fossil", "こうらのカセキ"], ["pixelmon:old_amber", "ひみつのコハク"],
+      ["pixelmon:root_fossil", "ねっこのカセキ"], ["pixelmon:claw_fossil", "ツメのカセキ"], ["pixelmon:skull_fossil", "ずがいのカセキ"],
+      ["pixelmon:armor_fossil", "たてのカセキ"], ["pixelmon:cover_fossil", "ふたのカセキ"], ["pixelmon:plume_fossil", "はねのカセキ"],
+      ["pixelmon:jaw_fossil", "アゴのカセキ"], ["pixelmon:sail_fossil", "ヒレのカセキ"],
+      ["pixelmon:bird_fossil", "カセキのトリ"], ["pixelmon:fish_fossil", "カセキのサカナ"], ["pixelmon:drake_fossil", "カセキのリュウ"], ["pixelmon:dino_fossil", "カセキのクビナガ"]
+    ],
+    "table": [
+      ["pixelmon:relic_copper", "こだいのどうか", 9, ""],
+      ["pixelmon:relic_silver", "こだいのぎんか", 9, ""],
+      ["pixelmon:relic_gold", "こだいのきんか", 5.5, ""],
+      ["pixelmon:relic_vase", "こだいのツボ", 2.3, ""],
+      ["pixelmon:relic_band", "こだいのうでわ", 0.5, ""],
+      ["#tm_ticket", "技マシンチケット", 6.5, ""],
+      ["kubejs:weapon_ticket", "武器チケット", 5.5, ""],
+      ["#book", "エンチャントの本", 3.5, ""],
+      ["#fossil", "ポケモンのカセキ", 8, ""],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_poke_ball]", "古代のモンスターボール", 16, "", [3, 6]],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_great_ball]", "古代のスーパーボール", 13, "", [2, 5]],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_ultra_ball]", "古代のハイパーボール", 8, "", [2, 4]],
+      ["kubejs:premium_weapon_ticket", "上武器チケット", 1, "announce"],
+      ["kubejs:artifact_ticket", "アーティファクトチケット", 1, "announce"],
+      ["kubejs:mobfarm_base_ticket", "モブファーム本体チケット", 1, "announce"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=master_ball]", "マスターボール", 0.1, "announce"],
+      ["kubejs:relic_decor_pot", "こだいの土器（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_pillar", "こだいの石柱（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_tablet", "こだいの石板（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_candlestick", "こだいの燭台（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_fossil", "化石の標本（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_gold_urn", "こだいの金のつぼ（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_sword", "岩にささった古代の剣（飾り）", 0.75, ""],
+      ["kubejs:relic_decor_mask", "こだいの仮面（飾り）", 0.75, ""],
+      ["kubejs:title_voucher_relic_1", "称号引換券「土まみれのロマン」", 3, "announce"],
+      ["kubejs:title_voucher_relic_2", "称号引換券「遺跡荒らし」", 1, "announce"],
+      ["kubejs:title_voucher_relic_3", "称号引換券「考古学者」", 0.1, "announce"]
+    ],
+    "rare": {
+      "item": "kubejs:unidentified_treasure",
+      "name": "未鑑定の秘宝",
+      "area": -1,
+      "chance": 0.05,
+      "talkResult": "……な、なんと！ これは秘宝ではないか！ 長いことこの仕事をしておるが、めったに見られんぞ。",
+      "table": [
+        ["kubejs:mobfarm_base_ticket", "モブファーム本体チケット", 16, "announce"],
+        ["kubejs:artifact_ticket", "アーティファクトチケット", 16, "announce"],
+        ["kubejs:dream_shard", "夢のカケラ", 16, "announce", [3, 5]],
+        ["pixelmon:poke_ball[pixelmon:poke_ball=master_ball]", "マスターボール", 5, "announce"],
+        ["kubejs:premium_weapon_ticket", "上武器チケット", 15, "announce"],
+        ["kubejs:shiny_pokemon_ticket", "色違いポケモン引換券", 5, "announce"],
+        ["kubejs:paradox_voucher", "パラドックス引換券", 3, "announce"],
+        ["kubejs:treasure_decor_statue", "黄金の像（飾り）", 4, "announce"],
+        ["kubejs:treasure_decor_crown", "秘宝の王冠（飾り）", 4, "announce"],
+        ["kubejs:treasure_decor_crystal", "星の水晶（飾り）", 4, "announce"],
+        ["kubejs:treasure_decor_orb", "虹色の宝珠（飾り）", 4, "announce"],
+        ["kubejs:treasure_decor_lantern", "深淵のランタン（飾り）", 4, "announce"],
+        ["kubejs:title_voucher_treasure_1", "称号引換券「秘宝の主」", 3, "announce"],
+        ["kubejs:title_voucher_treasure_2", "称号引換券「深淵に選ばれし者」", 1, "announce"]
+      ]
+    }
+  }
+}

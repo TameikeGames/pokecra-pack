@@ -1,0 +1,13 @@
+name = "LCompat"
+filename = "lcompat-1.21-0.1.2a.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QEwLNGMB/versions/LANeOUc6/lcompat-1.21-0.1.2a.jar"
+hash-format = "sha512"
+hash = "f4490fdd9f1b9abfda2981099d1f94d25a7ca524c443e45f2f91e9a7bdf2a970f77ec35531241452b2c6f5e6a3bcbe4859b23a857247aa2a63a1765c6a099ad6"
+
+[update]
+[update.modrinth]
+mod-id = "QEwLNGMB"
+version = "LANeOUc6"

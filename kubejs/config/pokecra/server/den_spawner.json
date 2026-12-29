@@ -1,0 +1,7 @@
+{
+  "_説明": "マックスレイド巣発生装置（pixelmon:den_spawner）をサバイバルでも使えるようにする設定。enabled=false でサバイバルでは使えなくなる。consume=true で1回使うと1個減る（クリエイティブは本体の動きのままで減らない）。",
+  "DEN": {
+    "enabled": true,
+    "consume": true
+  }
+}

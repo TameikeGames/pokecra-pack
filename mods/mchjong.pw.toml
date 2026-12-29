@@ -1,0 +1,13 @@
+name = "MChjong"
+filename = "mchjong-neoforge-1.21.1-0.14.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hJSGmT3A/versions/qapZ7Ydq/mchjong-neoforge-1.21.1-0.14.1.jar"
+hash-format = "sha512"
+hash = "49609f21e7af31d16dcddae6c8d65680c3acdd6dda66830b0c83c8558533067a1fd6a0177cb151196b447c6e41051a60170222d611a2e34d79b96df7d7089875"
+
+[update]
+[update.modrinth]
+mod-id = "hJSGmT3A"
+version = "qapZ7Ydq"

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/trophy_crimson"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/trophy_crimson",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/trophy_crimson",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/trophy_crimson",
+      "y": 270
+    }
+  }
+}

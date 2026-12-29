@@ -1,0 +1,147 @@
+{
+  "_説明": "自作の魚の一覧（tools/gen_pokecra_fish.ps1 が作る。手で書き換えない）。tier＝C よく釣れる / U すこし珍しい / R 珍しい / SR 幻。place＝その場所でだけ釣れる魚の、場所の名前。price＝出荷箱の値段（銅硬貨に直した数）。釣った魚の記録・図鑑・称号に使う",
+  "FISH_LIST": [
+    {
+      "id": "kubejs:fish_funa",
+      "name": "ためいけブナ",
+      "tier": "C",
+      "price": 1
+    },
+    {
+      "id": "kubejs:fish_dojo",
+      "name": "ぬまドジョウ",
+      "tier": "C",
+      "price": 1
+    },
+    {
+      "id": "kubejs:fish_haze",
+      "name": "かわハゼ",
+      "tier": "C",
+      "price": 1
+    },
+    {
+      "id": "kubejs:fish_medaka",
+      "name": "あおメダカ",
+      "tier": "C",
+      "price": 1
+    },
+    {
+      "id": "kubejs:fish_nijimasu",
+      "name": "にじマス",
+      "tier": "U",
+      "price": 6
+    },
+    {
+      "id": "kubejs:fish_yuyakegoi",
+      "name": "ゆうやけゴイ",
+      "tier": "U",
+      "price": 6
+    },
+    {
+      "id": "kubejs:fish_namazu",
+      "name": "つきよナマズ",
+      "tier": "U",
+      "price": 6
+    },
+    {
+      "id": "kubejs:fish_arowana",
+      "name": "ひすいアロワナ",
+      "tier": "R",
+      "price": 20
+    },
+    {
+      "id": "kubejs:fish_unagi",
+      "name": "おうごんウナギ",
+      "tier": "R",
+      "price": 20
+    },
+    {
+      "id": "kubejs:fish_sakuradai",
+      "name": "さくらダイ",
+      "tier": "R",
+      "price": 20
+    },
+    {
+      "id": "kubejs:fish_hoshiei",
+      "name": "ほしぞらエイ",
+      "tier": "SR",
+      "price": 200
+    },
+    {
+      "id": "kubejs:fish_nushi",
+      "name": "ためいけのヌシ",
+      "tier": "SR",
+      "price": 200
+    },
+    {
+      "id": "kubejs:fish_aji",
+      "name": "なみのりアジ",
+      "tier": "U",
+      "price": 6,
+      "place": "海"
+    },
+    {
+      "id": "kubejs:fish_chouchin",
+      "name": "しんかいチョウチン",
+      "tier": "R",
+      "price": 20,
+      "place": "深い海"
+    },
+    {
+      "id": "kubejs:fish_yamame",
+      "name": "せせらぎヤマメ",
+      "tier": "U",
+      "price": 6,
+      "place": "川"
+    },
+    {
+      "id": "kubejs:fish_piraruku",
+      "name": "みつりんピラルク",
+      "tier": "R",
+      "price": 20,
+      "place": "ジャングル"
+    },
+    {
+      "id": "kubejs:fish_tobihaze",
+      "name": "どろんこトビハゼ",
+      "tier": "U",
+      "price": 6,
+      "place": "沼地・マングローブ"
+    },
+    {
+      "id": "kubejs:fish_wakasagi",
+      "name": "こおりワカサギ",
+      "tier": "U",
+      "price": 6,
+      "place": "雪の降る土地"
+    },
+    {
+      "id": "kubejs:fish_oasis",
+      "name": "オアシスグッピー",
+      "tier": "U",
+      "price": 6,
+      "place": "砂漠・荒野"
+    },
+    {
+      "id": "kubejs:fish_mekura",
+      "name": "どうくつメクラウオ",
+      "tier": "R",
+      "price": 20,
+      "place": "洞窟"
+    },
+    {
+      "id": "kubejs:fish_iwana",
+      "name": "みねのイワナ",
+      "tier": "R",
+      "price": 20,
+      "place": "山"
+    },
+    {
+      "id": "kubejs:fish_coelacanth",
+      "name": "いかいシーラカンス",
+      "tier": "SR",
+      "price": 200,
+      "place": "資源ワールド"
+    }
+  ]
+}

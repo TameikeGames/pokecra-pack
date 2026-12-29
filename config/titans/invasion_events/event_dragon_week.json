@@ -1,0 +1,11 @@
+{
+  "name": "Era of Dragons",
+  "enabled": false,
+  "startTimeMillis": 0,
+  "endTimeMillis": 0,
+  "targetInvaders": ["rayquaza"],
+  "spawnChanceMultiplier": 3.0,
+  "globalDamageMultiplier": 1.0,
+  "globalWeatherLock": "none",
+  "announcementMessage": "&c[EVENT] Dragons fill the sky. Be prepared."
+}

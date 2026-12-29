@@ -1,0 +1,26 @@
+{
+  "_説明": "モブの結晶の交換所（server_scripts/t3_crystal_exchange.js）。claude-balance-final.md a52b563 の交換表。items は [キー, アイテムID, 個数, 結晶の必要数, 表示名]。技マシンは世代を選べる（tm1〜tm9、どれも10個）",
+  "TX": {
+    "enabled": true,
+    "crystal": "kubejs:t3_mob_crystal",
+    "items": [
+      ["furniture", "kubejs:furniture_ticket", 1, 5, "家具チケット"],
+      ["cosmetic", "kubejs:cosmetic_ticket", 1, 5, "装飾品チケット"],
+      ["doll", "kubejs:doll_ticket", 1, 8, "人形チケット"],
+      ["tm1", "kubejs:tm_ticket_gen1", 1, 10, "技マシンチケット・第1世代"],
+      ["tm2", "kubejs:tm_ticket_gen2", 1, 10, "技マシンチケット・第2世代"],
+      ["tm3", "kubejs:tm_ticket_gen3", 1, 10, "技マシンチケット・第3世代"],
+      ["tm4", "kubejs:tm_ticket_gen4", 1, 10, "技マシンチケット・第4世代"],
+      ["tm5", "kubejs:tm_ticket_gen5", 1, 10, "技マシンチケット・第5世代"],
+      ["tm6", "kubejs:tm_ticket_gen6", 1, 10, "技マシンチケット・第6世代"],
+      ["tm7", "kubejs:tm_ticket_gen7", 1, 10, "技マシンチケット・第7世代"],
+      ["tm8", "kubejs:tm_ticket_gen8", 1, 10, "技マシンチケット・第8世代"],
+      ["tm9", "kubejs:tm_ticket_gen9", 1, 10, "技マシンチケット・第9世代"],
+      ["permit", "lantern_rush:permit", 1, 15, "採掘許可証"],
+      ["pack", "kubejs:card_pack_rare", 1, 20, "レア捕獲カードパック"],
+      ["upgrade", "kubejs:mobfarm_upgrade_ticket", 1, 30, "ファーム強化チケット"],
+      ["fox", "kubejs:t3_exchange_fox", 1, 50, "結晶を抱く白狐のぬいぐるみ"],
+      ["globe", "kubejs:t3_exchange_globe", 1, 100, "星巡りの結晶天球儀"]
+    ]
+  }
+}

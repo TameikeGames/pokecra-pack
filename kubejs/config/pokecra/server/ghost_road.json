@@ -1,0 +1,49 @@
+{
+  "_説明": {
+    "GR": "読むのは MOD「pokecra_core」。書きかえたら /pokecra reload ／ 挑戦に使う手持ちの数（先頭から） ／ retryPerDay: 切断やバトルエラーで途中で終わった時に、1日に何回やり直せるか（部門ごと。0 = 何度でも） ／ 参加賞：この数のターン以上続いた（0 = ターン数の条件なし。2026-12-08 に撤廃） ／ 参加賞：挑戦した4匹の合計レベルがこれ以上【仮】 ／ 月初めの NPC のレベル ／ 締めの日のこの時刻（日本時間）からは受け付けない ／ ゴーストの見た目（ゴーストジムリーダー） ／ smartLead: ゴーストが挑戦者の手持ちを見て、相性のいいポケモンから順に出す（false で元の順番のまま） ／ 毎日0時：ゴーストの持ち主へのデイリーチケット（[等, 重み]）【仮】 ／ 賞金首：倒したゴーストの人抜き数 → 絆コインのおまけ（大きい順に見る）【仮】 ／ 期間の優勝の報酬（部門ごと） ／ 上のトロフィーはショップで自分で交換 ／ ゆびをふるマッチも同じ",
+    "GR_DEPTS": "部門 ／ 中のメモ: ルールは ghost_road_rules.json"
+  },
+  "GR": {
+    "teamSize": 4,
+    "retryPerDay": 0,
+    "prizeMinTurns": 0,
+    "prizeMinLevelSum": 200,
+    "prizeItem": "kubejs:bond_coin",
+    "npcLevel": 50,
+    "npcSpecies": [
+      "Rattata",
+      "Pidgey",
+      "Caterpie",
+      "Weedle",
+      "Zubat",
+      "Geodude",
+      "Magikarp",
+      "Sentret",
+      "Bidoof",
+      "Lillipup",
+      "Wooper",
+      "Hoothoot",
+      "Spearow",
+      "Poochyena",
+      "Zigzagoon",
+      "Starly"
+    ],
+    "closeHour": 23,
+    "npcSkin": "pixelmon:textures/npc/battle/leader_gym_ghost_1.png",
+    "smartLead": true,
+    "dailyTickets": 2,
+    "dailyTicketOdds": [[3, 70], [2, 25], [1, 5]],
+    "bounty": [[20, 10], [10, 5], [5, 2]],
+    "champReward": {
+      "gachi": [
+        { "item": "kubejs:trophy_copper", "count": 1, "name": "銅のトロフィー" },
+        { "item": "kubejs:poke_soul", "count": 5, "name": "ポケソウル×5" }
+      ],
+      "limit": [{ "item": "kubejs:poke_soul", "count": 2, "name": "ポケソウル×2" }]
+    }
+  },
+  "GR_DEPTS": {
+    "gachi": { "name": "ガチマッチ", "npcName": "月初のトレーナー", "weekly": false },
+    "limit": { "name": "リミットマッチ", "npcName": "週初のトレーナー", "weekly": true }
+  }
+}

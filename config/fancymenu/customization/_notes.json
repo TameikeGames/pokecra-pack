@@ -1,0 +1,56 @@
+vscode syntax highlighting thinks this is some kind of unholy json file so i'll let it believe that
+system does NOT automatically pay mind to specificity; higher priority events go further down the line? wait, no, that's not true maybe. 
+to-do-- prioritize based on length, perhaps (do a bit of math and re-sort the json before the async step?)
+
+for extra layouts: prefix with x-. they should also automatically disable themselves (reference "extra layout setup" blocks in existing extra layouts)
+
+==automatically followed by layers in 0parallaxlayers==
+source image: layerXImage (0-9)
+posX/Y: parallax math we no longer need :)
+
+==useful shortcuts==
+{"placeholder":"getvariable","values":{"name":""}} <-- access variable
+{"placeholder":"getvariable","values":{"name":"eventsSrc"}} <-- points to source json file
+{"placeholder":"json","values":{"json_path":"$.events.<OBJECT REFERENCE>","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}} <-- get json info
+{"placeholder":"getvariable","values":{"name":"eventG{"placeholder":"getvariable","values":{"name":"eventsIndexGBoss"}}"}} <--get variable by index
+
+layer{"placeholder":"getvariable","values":{"name":"layersIndex"}}Image:events/{"placeholder":"json","values":{"json_path":"$.events[{"placeholder":"getvariable","values":{"name":"eventIndex"}}].name","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}}/{"placeholder":"getvariable","values":{"name":"time"}}/{"placeholder":"json","values":{"json_path":"$.events[{"placeholder":"getvariable","values":{"name":"eventIndex"}}].layers[{"placeholder":"getvariable","values":{"name":"layersIndex"}}].image","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}}
+
+backgroundColor:events/{"placeholder":"json","values":{"json_path":"$.events[{"placeholder":"getvariable","values":{"name":"eventIndex"}}].name","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}}
+
+backgroundTint:{"placeholder":"json","values":{"json_path":"$.events[{"placeholder":"getvariable","values":{"name":"eventIndex"}}].menuTint.background","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}}
+
+layer{"placeholder":"getvariable","values":{"name":"layerCount"}}Image:empty.png
+eventsLength:{"placeholder":"calc","values":{"expression":"{"placeholder":"json","values":{"json_path":"$.events.length()","source":"{"placeholder":"getvariable","values":{"name":"eventsSrc"}}"}}","decimal":"true"}}
+
+==variables==
+menuPalette: directory to point to for menu assets (ooooh we can totally change them ooooh)
+menuTint: tint to apply to menu text and logo
+backgroundTint: tint to apply to the menu background
+stage: setup stage, determines what parts of the ticker will run
+event: active event
+eventIndex: active event index
+eventsSrc: json url
+events: event array
+eventsLength: event arrays length
+layersIndex: layer count index (for loop)
+layersLength: layer count max
+=goblin vars==:
+eventsIndexGX: goblin event index
+eventsMaxGX: goblin max range
+monthStartGX: goblin month start 
+monthEndGX: goblin month end 
+dayStartGX: goblin day start
+dayStartGX: goblin day end
+examinedEventGX: goblin examined event name (currently in loop)
+monthEventsGX: month events array
+eventGX: goblin event (compared at the end of async to get final event)
+goblinRange: interval for goblins to count in
+==goblin boss (determines the relevant season from async goblins)==
+masterEventsIndexGBoss: index for gboss loop
+eventsIndexGBoss: index we access the main events array with
+
+==log template==
+inner month, within months and days! day & month: {"placeholder":"getvariable","values":{"name":"day"}} {"placeholder":"getvariable","values":{"name":"month"}} 
+days {"placeholder":"getvariable","values":{"name":"dayStartG1"}} {"placeholder":"getvariable","values":{"name":"dayEndG1"}} 
+months {"placeholder":"getvariable","values":{"name":"monthStartG1"}} {"placeholder":"getvariable","values":{"name":"monthEndG1"}}

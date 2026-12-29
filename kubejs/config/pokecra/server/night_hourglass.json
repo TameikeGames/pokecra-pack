@@ -1,0 +1,9 @@
+{
+  "_説明": {
+    "NIGHT_LOCK_MS": "朝にできない時間（2分）",
+    "NIGHT_TIME": "夜の時刻（13000=日没直後 / 14000=夜 / 18000=真夜中）"
+  },
+  "NIGHT_ITEM": "kubejs:night_hourglass",
+  "NIGHT_LOCK_MS": 120000,
+  "NIGHT_TIME": 14000
+}

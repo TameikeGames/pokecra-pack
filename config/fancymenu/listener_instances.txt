@@ -1,0 +1,25 @@
+type = listener_instances
+
+listener_instance {
+  listener_instance_identifier = 5ec31eea-1408-4af1-a1ba-fa78e658537c-1766799306309
+  listener_provider_identifier = keyboard_key_released
+  listener_instance_action_script_identifier = c007947e-8747-4f3d-9796-73b06c51de92-1766799306309
+  [executable_action_instance:47343ceb-3241-400f-8cb9-93ea5f648efa-1766799336882][action_type:set_variable] = releasedKey:$$key_name
+  [executable_action_instance:e60a0286-75c9-422e-9a38-f1a7c182dad5-1766799429034][action_type:print_to_log] = toggle debug  {"placeholder":"getvariable","values":{"name":"debug"}}
+  [executable_action_instance:8015fd97-af11-4d25-bdb0-ab571abebfce-1766799552525][action_type:set_variable] = debug:false
+  [executable_block:31bd7ab8-b8d5-4ad6-a304-a5c33068b057-1766799546921][type:if] = [executables:8015fd97-af11-4d25-bdb0-ab571abebfce-1766799552525;][appended:4e681661-9435-4d70-bf52-82811a2b6d96-1766799570665]
+  [executable_action_instance:09c2298a-8260-4edd-880d-eedb1bd515f5-1766799572555][action_type:set_variable] = debug:true
+  [executable_block:4e681661-9435-4d70-bf52-82811a2b6d96-1766799570665][type:else] = [executables:09c2298a-8260-4edd-880d-eedb1bd515f5-1766799572555;]
+  [if_executable_block_body:31bd7ab8-b8d5-4ad6-a304-a5c33068b057-1766799546921] = 560ec2b8-f1cb-4370-8035-b41e95338c7a-1766799531641
+  [loading_requirement_container_meta:560ec2b8-f1cb-4370-8035-b41e95338c7a-1766799531641] = [groups:][instances:032decac-f21b-4d39-a68f-cedf874547c9-1766799532584;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:032decac-f21b-4d39-a68f-cedf874547c9-1766799532584] = debug:true
+  [if_executable_block_collapsed:31bd7ab8-b8d5-4ad6-a304-a5c33068b057-1766799546921] = false
+  [executable_block:d591c74e-3dad-44ca-b1b3-6d5858e06a06-1766799423855][type:if] = [executables:e60a0286-75c9-422e-9a38-f1a7c182dad5-1766799429034;31bd7ab8-b8d5-4ad6-a304-a5c33068b057-1766799546921;]
+  [if_executable_block_body:d591c74e-3dad-44ca-b1b3-6d5858e06a06-1766799423855] = a73d2a4f-3a50-41ac-aea5-13524d41fedd-1766799411211
+  [loading_requirement_container_meta:a73d2a4f-3a50-41ac-aea5-13524d41fedd-1766799411211] = [groups:][instances:92f4dd9f-74d3-4132-9793-e63201cb1a58-1766799412236;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:92f4dd9f-74d3-4132-9793-e63201cb1a58-1766799412236] = releasedKey:`
+  [if_executable_block_collapsed:d591c74e-3dad-44ca-b1b3-6d5858e06a06-1766799423855] = false
+  [executable_action_instance:1c15d059-a289-4198-a69e-13bee0b124bc-1766799386791][action_type:set_variable] = releasedKey:none
+  [executable_block:c007947e-8747-4f3d-9796-73b06c51de92-1766799306309][type:generic] = [executables:47343ceb-3241-400f-8cb9-93ea5f648efa-1766799336882;d591c74e-3dad-44ca-b1b3-6d5858e06a06-1766799423855;1c15d059-a289-4198-a69e-13bee0b124bc-1766799386791;]
+}
+

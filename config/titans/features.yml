@@ -1,0 +1,64 @@
+# Titans Feature Toggles
+# Set a switch to false to completely disable that feature.
+
+# Optional global default. Set enabled: false to turn every feature off unless a switch below overrides it.
+enabled: true
+
+# Command Surfaces
+admin_commands: true
+player_commands: true
+economy: true
+leaderboards: true
+damage_logs: true
+boss_timers: true
+boss_teleport: true
+
+# Core Systems
+boss_spawning: true
+manual_boss_spawns: true
+boss_scheduler: true
+boss_join: true
+battle_rules: true
+invaders: true
+invader_scheduler: true
+invader_status: true
+invader_leaderboards: true
+invasion_events: true
+panic_system: true
+punishments: true
+reward_system: true
+party_system: true
+party_invites: true
+party_chat: true
+rank_system: true
+mastery: true
+shop_system: true
+bestiary: true
+bounties: true
+multipliers: true
+webhooks: true
+support_tracking: true
+
+# Boss Mechanics
+boss_shields: true
+field_effects: true
+corruption: true
+cinematics: true
+minions: true
+hazards: true
+phases: true
+pylons: true
+spawn_conditions: true
+
+# Quality of Life
+qol_radar: true
+qol_health_milestones: true
+qol_dynamic_boss_bars: true
+qol_despawn_warnings: true
+qol_clickable_invites: true
+qol_shared_bounties: true
+qol_damage_holograms: true
+qol_loot_log: true
+qol_rank_celebration: true
+qol_bounty_reminders: true
+

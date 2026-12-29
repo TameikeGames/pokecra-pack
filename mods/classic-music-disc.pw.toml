@@ -1,0 +1,13 @@
+name = "Classic Music Disc"
+filename = "classical_music_disc-0.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oRraXCmh/versions/EVB22VXy/classical_music_disc-0.5-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "5b9470f97acff6180a8ec10e08aa36f8f0d05c56740da101946a1f338751d00cc5e1efe62ed06baf0743892b89d12696557aa27b5b93624fa799f44e3fc80d46"
+
+[update]
+[update.modrinth]
+mod-id = "oRraXCmh"
+version = "EVB22VXy"

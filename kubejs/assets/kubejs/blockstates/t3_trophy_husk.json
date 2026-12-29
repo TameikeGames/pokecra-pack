@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/t3/t3_trophy_husk"
+    },
+    "facing=east": {
+      "model": "kubejs:block/t3/t3_trophy_husk",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/t3/t3_trophy_husk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/t3/t3_trophy_husk",
+      "y": 270
+    }
+  }
+}

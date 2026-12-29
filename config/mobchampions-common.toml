@@ -1,0 +1,189 @@
+[color]
+	#Color used for uncommon champions.
+	uncommonColor = "#00F403"
+	#Color used for rare champions.
+	rareColor = "#3600FF"
+	#Color used for epic champions.
+	epicColor = "#EF00F4"
+	#Color used for legendary champions.
+	legendaryColor = "#F49000"
+
+[mobdeath]
+	#If true, fireworks will spawn when a champion is killed by player.
+	fireworksOnDeath = true
+	#Minimum champion rank required to trigger fireworks on death.
+	#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+	fireworksMinimumRank = "LEGENDARY"
+
+[spawning]
+	#If true, baby variants of entities will not spawn as champions.
+	disableBabyChampions = true
+	#If true, a message will be broadcast to players in the configurable range when a champion spawns.
+	enableSpawnMessage = false
+	#Minimum champion rank required to trigger a spawn message.
+	#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+	spawnMessageMinimumRank = "LEGENDARY"
+	#Radius around the champion spawn point to check for players to send the spawn message to.
+	#Range: 0 ~ 256
+	spawnMessageRange = 64
+	#Relative weight for a normal or common mob to spawn.
+	#Range: 0 ~ 5000
+	commonMobWeight = 330
+	#Relative weight for uncommon champions to spawn.
+	#Range: 0 ~ 100
+	uncommonWeight = 0
+	#Relative weight for rare champions to spawn.
+	#Range: 0 ~ 100
+	rareWeight = 0
+	#Relative weight for epic champions to spawn.
+	#Range: 0 ~ 100
+	epicWeight = 0
+	#Relative weight for legendary champions to spawn.
+	#Range: 0 ~ 100
+	legendaryWeight = 0
+	#Whitelist of entities that can spawn as champions.
+	#If the whitelist is empty, the mod is effectively disabled.
+	#Entity types must be in the format modid:entity_name
+	championWhitelist = ["minecraft:bogged", "minecraft:cave_spider", "minecraft:zombie", "minecraft:zombified_piglin", "minecraft:skeleton", "minecraft:creeper", "minecraft:spider", "minecraft:enderman", "minecraft:husk", "minecraft:stray", "minecraft:wither_skeleton", "minecraft:drowned", "minecraft:pillager"]
+	#Blacklist of spawn types that prevent champions from spawning.
+	#Spawn types must be one of: [NATURAL, CHUNK_GENERATION, SPAWNER, STRUCTURE, BREEDING, MOB_SUMMONED, JOCKEY, EVENT, CONVERSION, REINFORCEMENT, TRIGGERED, BUCKET, SPAWN_EGG, COMMAND, DISPENSER, PATROL, TRIAL_SPAWNER]
+	spawnTypeBlacklist = ["BREEDING", "BUCKET", "CHUNK_GENERATION", "DISPENSER", "PATROL", "SPAWNER", "STRUCTURE", "TRIAL_SPAWNER"]
+
+	[spawning.stats]
+		#Difficulty settings level applied to uncommon champions. Higher means stronger champions.
+		#Range: 1 ~ 10
+		uncommonDifficulty = 5
+		#Difficulty settings level applied to rare champions. Higher means stronger champions.
+		#Range: 1 ~ 10
+		rareDifficulty = 6
+		#Difficulty settings level applied to epic champions. Higher means stronger champions.
+		#Range: 1 ~ 10
+		epicDifficulty = 7
+		#Difficulty settings level applied to legendary champions. Higher means stronger champions.
+		#Range: 1 ~ 10
+		legendaryDifficulty = 8
+
+	[spawning.effects]
+		#Minimum champion rank required to apply the glowing effect.
+		#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+		glowingEffectMinimumRank = "LEGENDARY"
+		#Duration in seconds for the glowing effect applied to champions.
+		#Set to 0 to disable. Set to -1 for infinite duration.
+		#Range: -1 ~ 60
+		glowingEffectDuration = 20
+		#Minimum champion rank required to apply the infested effect.
+		#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+		infestedEffectMinimumRank = "EPIC"
+		#Chance for the infested effect to be applied to eligible champions.
+		#Range: 0.0 ~ 1.0
+		infestedEffectChance = 0.35
+		#Minimum champion rank required to apply the weaving effect.
+		#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+		weavingEffectMinimumRank = "RARE"
+		#Chance for the weaving effect to be applied to eligible champions.
+		#Range: 0.0 ~ 1.0
+		weavingEffectChance = 0.6
+		#Minimum champion rank required to apply the wind charged effect.
+		#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+		windChargedEffectMinimumRank = "EPIC"
+		#Chance for the wind charged effect to be applied to eligible champions.
+		#Range: 0.0 ~ 1.0
+		windChargedEffectChance = 0.2
+		#Minimum champion rank required to apply the fire resistance effect.
+		#Allowed Values: COMMON, UNCOMMON, RARE, EPIC, LEGENDARY
+		fireResistanceEffectMinimumRank = "UNCOMMON"
+		#Chance for the fire resistance effect to be applied to eligible champions.
+		#This is added so players can't cheese kill fire-based damage against champions.
+		#Range: 0.0 ~ 1.0
+		fireResistanceEffectChance = 1.0
+		#Multiplier applied to all effect chances for legendary champions.
+		#Range: 0.0 ~ 1.0
+		legendaryEffectBonusMultiplier = 0.5
+		#Multiplier applied to the explosion radius of creeper champions by rank.
+		#For example, a value of 0.25 will double the explosion radius of a legendary (rank 4) creeper.
+		#Range: 0.0 ~ 1.0
+		creeperExplosionRadiusMultiplier = 0.25
+
+	[spawning.equipment]
+		#Chance for uncommon champions to spawn with standard weapons.
+		#Range: 0.0 ~ 1.0
+		uncommonStandardWeaponSpawnChance = 0.05
+		#Chance for rare champions to spawn with standard weapons.
+		#Range: 0.0 ~ 1.0
+		rareStandardWeaponSpawnChance = 0.1
+		#Chance for epic champions to spawn with standard weapons.
+		#Range: 0.0 ~ 1.0
+		epicStandardWeaponSpawnChance = 0.2
+		#Chance for legendary champions to spawn with standard weapons.
+		#Range: 0.0 ~ 1.0
+		legendaryStandardWeaponSpawnChance = 0.35
+		#Chance for uncommon champions to spawn with lootable weapons.
+		#Range: 0.0 ~ 1.0
+		uncommonLootableWeaponSpawnChance = 0.02
+		#Chance for rare champions to spawn with lootable weapons.
+		#Range: 0.0 ~ 1.0
+		rareLootableWeaponSpawnChance = 0.03
+		#Chance for epic champions to spawn with lootable weapons.
+		#Range: 0.0 ~ 1.0
+		epicLootableWeaponSpawnChance = 0.05
+		#legendarylootableweaponspawnchance
+		#Range: 0.0 ~ 1.0
+		legendaryLootableWeaponSpawnChance = 0.1
+		#Format: <rarity>-<weight>-<modid:item_name>
+		#Rarity: 1 (Uncommon), 2 (Rare), 3 (Epic), 4 (Legendary)
+		#Weight: Integer value representing the relative chance of selection
+		#Example: 2-50-minecraft:diamond_sword
+		weaponList = ["1-20-simplyswords:iron_longsword", "1-20-simplyswords:iron_twinblade", "1-20-simplyswords:iron_rapier", "1-20-simplyswords:iron_katana", "1-20-simplyswords:iron_sai", "1-20-simplyswords:iron_spear", "1-20-simplyswords:iron_glaive", "1-20-simplyswords:iron_warglaive", "1-20-simplyswords:iron_cutlass", "1-20-simplyswords:iron_claymore", "2-10-simplyswords:iron_longsword", "2-10-simplyswords:iron_twinblade", "2-10-simplyswords:iron_rapier", "2-10-simplyswords:iron_katana", "2-10-simplyswords:iron_sai", "2-10-simplyswords:iron_spear", "2-10-simplyswords:iron_glaive", "2-10-simplyswords:iron_warglaive", "2-10-simplyswords:iron_cutlass", "2-10-simplyswords:iron_claymore", "2-20-simplyswords:diamond_longsword", "2-20-simplyswords:diamond_twinblade", "2-20-simplyswords:diamond_rapier", "2-20-simplyswords:diamond_katana", "2-20-simplyswords:diamond_sai", "2-20-simplyswords:diamond_spear", "2-20-simplyswords:diamond_glaive", "2-20-simplyswords:diamond_warglaive", "2-20-simplyswords:diamond_cutlass", "2-20-simplyswords:diamond_claymore", "3-10-simplyswords:diamond_longsword", "3-10-simplyswords:diamond_twinblade", "3-10-simplyswords:diamond_rapier", "3-10-simplyswords:diamond_katana", "3-10-simplyswords:diamond_sai", "3-10-simplyswords:diamond_spear", "3-10-simplyswords:diamond_glaive", "3-10-simplyswords:diamond_warglaive", "3-10-simplyswords:diamond_cutlass", "3-10-simplyswords:diamond_claymore", "3-20-simplyswords:netherite_longsword", "3-20-simplyswords:netherite_twinblade", "3-20-simplyswords:netherite_rapier", "3-20-simplyswords:netherite_katana", "3-20-simplyswords:netherite_sai", "3-20-simplyswords:netherite_spear", "3-20-simplyswords:netherite_glaive", "3-20-simplyswords:netherite_warglaive", "3-20-simplyswords:netherite_cutlass", "3-20-simplyswords:netherite_claymore", "4-20-simplyswords:netherite_longsword", "4-20-simplyswords:netherite_twinblade", "4-20-simplyswords:netherite_rapier", "4-20-simplyswords:netherite_katana", "4-20-simplyswords:netherite_sai", "4-20-simplyswords:netherite_spear", "4-20-simplyswords:netherite_glaive", "4-20-simplyswords:netherite_warglaive", "4-20-simplyswords:netherite_cutlass", "4-20-simplyswords:netherite_claymore", "4-1-simplyswords:watcher_claymore", "4-1-simplyswords:brimstone_claymore", "4-1-simplyswords:watching_warglaive", "4-1-simplyswords:toxic_longsword", "4-1-simplyswords:storms_edge", "4-1-simplyswords:stormbringer", "4-1-simplyswords:sword_on_a_stick", "4-1-simplyswords:bramblethorn", "4-1-simplyswords:magic_estoc", "4-1-simplyswords:mjolnir", "4-1-simplyswords:emberblade", "4-1-simplyswords:hearthflame", "4-1-simplyswords:twisted_blade", "4-1-simplyswords:twilight", "4-1-simplyswords:soulkeeper", "4-1-simplyswords:soulstealer", "4-1-simplyswords:soulrender", "4-1-simplyswords:soulpyre", "4-1-simplyswords:frostfall", "4-1-simplyswords:molten_edge", "4-1-simplyswords:livyatan", "4-1-simplyswords:icewhisper", "4-1-simplyswords:arcanethyst", "4-1-simplyswords:thunderbrand", "4-1-simplyswords:slumbering_lichblade", "4-1-simplyswords:waking_lichblade", "4-1-simplyswords:awakened_lichblade", "4-1-simplyswords:shadowsting", "4-1-simplyswords:harbinger", "4-1-simplyswords:sunfire", "4-1-simplyswords:dormant_relic", "4-1-simplyswords:tainted_relic", "4-1-simplyswords:righteous_relic", "4-1-simplyswords:whisperwind", "4-1-simplyswords:emberlash", "4-1-simplyswords:waxweaver", "4-1-simplyswords:hiveheart", "4-1-simplyswords:stars_edge", "4-1-simplyswords:wickpiercer"]
+		#Chance for uncommon champions to spawn with standard armor.
+		#Range: 0.0 ~ 1.0
+		uncommonStandardArmorSpawnChance = 0.01
+		#Chance for rare champions to spawn with standard armor.
+		#Range: 0.0 ~ 1.0
+		rareStandardArmorSpawnChance = 0.03
+		#Chance for epic champions to spawn with standard armor.
+		#Range: 0.0 ~ 1.0
+		epicStandardArmorSpawnChance = 0.05
+		#Chance for legendary champions to spawn with standard armor.
+		#Range: 0.0 ~ 1.0
+		legendaryStandardArmorSpawnChance = 0.2
+		#Chance for uncommon champions to spawn with upgraded loot table armor.
+		#Range: 0.0 ~ 1.0
+		uncommonLootableArmorSpawnChance = 0.02
+		#Chance for rare champions to spawn with upgraded loot table armor.
+		#Range: 0.0 ~ 1.0
+		rareLootableArmorSpawnChance = 0.03
+		#Chance for epic champions to spawn with upgraded loot table armor.
+		#Range: 0.0 ~ 1.0
+		epicLootableArmorSpawnChance = 0.05
+		#Chance for legendary champions to spawn with upgraded loot table armor.
+		#Range: 0.0 ~ 1.0
+		legendaryLootableArmorSpawnChance = 0.1
+		#Format: <rarity>-<weight>-<modid:item_name>
+		#Rarity: 1 (Uncommon), 2 (Rare), 3 (Epic), 4 (Legendary)
+		#Weight: Integer value representing the relative chance of selection
+		#Example: 3-30-minecraft:diamond_chestplate
+		armorList = ["1-10-minecraft:golden_helmet", "1-10-minecraft:leather_helmet", "1-10-minecraft:golden_chestplate", "1-10-minecraft:leather_chestplate", "1-10-minecraft:golden_leggings", "1-10-minecraft:leather_leggings", "1-10-minecraft:golden_boots", "1-10-minecraft:leather_boots", "2-20-minecraft:chainmail_helmet", "2-10-minecraft:iron_helmet", "2-20-minecraft:chainmail_chestplate", "2-10-minecraft:iron_chestplate", "2-20-minecraft:chainmail_leggings", "2-10-minecraft:iron_leggings", "2-20-minecraft:chainmail_boots", "2-10-minecraft:iron_boots", "3-10-minecraft:diamond_helmet", "3-20-minecraft:iron_helmet", "3-10-minecraft:diamond_chestplate", "3-20-minecraft:iron_chestplate", "3-10-minecraft:diamond_leggings", "3-20-minecraft:iron_leggings", "3-10-minecraft:diamond_boots", "3-20-minecraft:iron_boots", "4-80-minecraft:diamond_helmet", "4-40-minecraft:netherite_helmet", "4-10-minecraft:diamond_chestplate", "4-5-minecraft:netherite_chestplate", "4-60-minecraft:diamond_leggings", "4-30-minecraft:netherite_leggings", "4-100-minecraft:diamond_boots", "4-50-minecraft:netherite_boots"]
+
+[experience]
+	#Experience multiplier applied to uncommon champions.
+	#Range: 0.0 ~ 50.0
+	uncommonExperienceMultiplier = 2.0
+	#Experience multiplier applied to rare champions.
+	#Range: 0.0 ~ 50.0
+	rareExperienceMultiplier = 5.0
+	#Experience multiplier applied to epic champions.
+	#Range: 0.0 ~ 50.0
+	epicExperienceMultiplier = 11.0
+	#Experience multiplier applied to legendary champions.
+	#Range: 0.0 ~ 50.0
+	legendaryExperienceMultiplier = 20.0
+
+[lootdrops]
+	#Chance for champions wielding standard weapons to drop them on death.
+	#Range: 0.0 ~ 1.0
+	standardWeaponDropChance = 0.0
+	#Chance for champions wearing standard armor to drop it on death.
+	#Range: 0.0 ~ 1.0
+	standardArmorDropChance = 0.0
+	#Set to false to prevent champions from dropping elytra.
+	allowElytraDrops = false

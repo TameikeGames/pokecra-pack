@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/trophy_netherite"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/trophy_netherite",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/trophy_netherite",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/trophy_netherite",
+      "y": 270
+    }
+  }
+}

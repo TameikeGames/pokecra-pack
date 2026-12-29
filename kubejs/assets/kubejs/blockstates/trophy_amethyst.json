@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/trophy_amethyst"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/trophy_amethyst",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/trophy_amethyst",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/trophy_amethyst",
+      "y": 270
+    }
+  }
+}

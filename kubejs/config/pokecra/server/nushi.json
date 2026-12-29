@@ -1,0 +1,94 @@
+{
+  "_説明": "MOD の独自ぬし。useModNushi を true にすると、今までのぬしの代わりにこちらが出る（出る時間・エリア・宝箱は danger_zones.json の nushi のまま。MOD 0.19.0 以上が必要）。時間は秒、距離はブロック。spawnWeight は自然に出る割合（0 は出ない）。damageTaken は、ふだん受けるダメージの割合（小さいほど硬い。1 でそのまま）。weakSec / weakMultiplier は、弱点がさらされる秒数（巨人の叩きつけの後。獣は壁にぶつけた時で charge.stunSec）とダメージの倍率。rewardMinDamage 以上のダメージを与えた人には、とどめでなくても討伐数が付く。minions はどのぬしにも共通の「手下のエリート」（倒しても何も落とさない）",
+  "NUSHI": {
+    "useModNushi": true,
+    "weakSec": 2.5,
+    "weakMultiplier": 2,
+    "damageTaken": 0.325,
+    "rewardMinDamage": 20,
+    "minions": {
+      "types": [
+        "minecraft:husk",
+        "minecraft:skeleton"
+      ],
+      "name": "§6ぬしの精鋭",
+      "intervalSec": 18,
+      "firstSec": 5,
+      "rageInterval": 0.6,
+      "count": 2,
+      "max": 6,
+      "health": 40,
+      "attackMultiplier": 1.6,
+      "speedMultiplier": 1.15
+    },
+    "grass_giant": {
+      "name": "草の岩の巨人",
+      "spawnWeight": 1,
+      "health": 1024,
+      "attack": 18,
+      "rageHp": 0.5,
+      "resetSec": 20,
+      "punchCooldownSec": 2.5,
+      "slamCooldownSec": 9,
+      "slamRadius": 7,
+      "slamMultiplier": 1.2
+    },
+    "magma_giant": {
+      "name": "溶岩の巨人",
+      "spawnWeight": 1,
+      "health": 1024,
+      "attack": 18,
+      "rageHp": 0.5,
+      "resetSec": 20,
+      "punchCooldownSec": 2.5,
+      "slamCooldownSec": 9,
+      "slamRadius": 7,
+      "slamMultiplier": 1.2,
+      "burnSec": 4,
+      "exclude": [
+        "thunder"
+      ],
+      "skills": [
+        {
+          "id": "eruption",
+          "name": "噴火",
+          "weight": 3,
+          "warnSec": 1.5,
+          "radius": 2.5,
+          "damage": 10
+        },
+        {
+          "id": "breath",
+          "name": "火炎の息",
+          "weight": 3,
+          "warnSec": 1.2,
+          "sec": 2,
+          "range": 9,
+          "damage": 4
+        }
+      ]
+    },
+    "horned_beast": {
+      "name": "角の獣",
+      "spawnWeight": 1,
+      "health": 870.4,
+      "attack": 16,
+      "rageHp": 0.5,
+      "resetSec": 20,
+      "punchCooldownSec": 2,
+      "slamCooldownSec": 10,
+      "slamRadius": 6,
+      "slamMultiplier": 1,
+      "exclude": [
+        "thunder",
+        "pull"
+      ],
+      "charge": {
+        "cooldownSec": 8,
+        "damage": 22,
+        "distance": 24,
+        "stunSec": 2.5
+      }
+    }
+  }
+}

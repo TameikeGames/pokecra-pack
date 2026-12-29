@@ -1,0 +1,20 @@
+webhook:
+  url: ""
+  enabled: false
+
+boss:
+  spawn:
+    title: ":dragon: A Titan has spawned!"
+    description: "**Name:** {boss_name}\n**Species:** {species}\n**Level:** {level}\n**HP:** {hp}\n**Location:** {world} {x}, {y}, {z}\n⚠ Recommended Party: {recommended_party}+ players"
+
+  defeat:
+    title: ":trophy: Titan Defeated!"
+    description: "**Boss:** {boss_name}\n**Top Damage:** {top_damage}\n**Best Support:** {top_support}\n**First Hit:** {first_hit}\n**Last Hit:** {last_hit}\n**Total Participants:** {participants}"
+
+  despawn:
+    title: ":x: Titan Despawned!"
+    description: "Boss {boss_name} despawned after {duration} minutes."
+
+reward:
+  title: ":gift: Rewards Distributed!"
+  description: "**Boss:** {boss_name}\n**Player:** {player}\n**Participants:**\n{reward_list}"

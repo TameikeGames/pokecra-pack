@@ -1,0 +1,13 @@
+name = "Multiplayer Spawners"
+filename = "Multiplayer Spawners - NeoForge - 1.21.1 - 2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ltl1ms4K/versions/Rq6IrgTw/Multiplayer%20Spawners%20-%20NeoForge%20-%201.21.1%20-%202.0.2.jar"
+hash-format = "sha512"
+hash = "fdc4ed5f48e6394a2c86f1301d8e70da0ae10ec96d237d2028e1c00a92be8de15757b8958a0dc8ed6d7970c9e74fe0d49acb4d92c510e621e711934bf75f67c5"
+
+[update]
+[update.modrinth]
+mod-id = "ltl1ms4K"
+version = "Rq6IrgTw"

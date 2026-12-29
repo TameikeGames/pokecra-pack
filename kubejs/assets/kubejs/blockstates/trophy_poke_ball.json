@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/trophy_poke_ball"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/trophy_poke_ball",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/trophy_poke_ball",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/trophy_poke_ball",
+      "y": 270
+    }
+  }
+}

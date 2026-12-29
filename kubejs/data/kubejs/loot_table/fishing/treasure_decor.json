@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_bowl",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_cooler",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_buoy",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_gyotaku",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_trophy",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_decor_nushi",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}

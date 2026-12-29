@@ -1,0 +1,29 @@
+{
+  "_説明": "ロビーの司書リラ（enchant_librarian.js）の、価値の高いエンチャント本を出にくくする設定。rates＝選ばれた時にそのまま出る確率（1.0未満）。外れたら、rates にない本から選び直す。0 にすると出なくなる。enabled=false で元の出方に戻る。数字を変えたら /reload で反映。",
+  "LIBRARIAN": {
+    "enabled": true,
+    "rates": {
+      "minecraft:mending": 0.1,
+      "lightmanscurrency:money_mending": 0.1,
+      "minecraft:swift_sneak": 0.1,
+      "minecraft:fortune": 0.25,
+      "jlme:advanced_sharpness": 0.15,
+      "jlme:advanced_smite": 0.2,
+      "jlme:advanced_bane_of_arthropods": 0.2,
+      "jlme:supreme_sharpness": 0.05,
+      "jlme:supreme_smite": 0.08,
+      "jlme:supreme_bane_of_arthropods": 0.08,
+      "jlme:advanced_efficiency": 0.1,
+      "jlme:advanced_fortune": 0.1,
+      "jlme:advanced_looting": 0.1,
+      "jlme:advanced_protection": 0.1,
+      "jlme:advanced_power": 0.15,
+      "jlme:advanced_feather_falling": 0.15,
+      "jlme:advanced_blast_protection": 0.2,
+      "jlme:advanced_fire_protection": 0.2,
+      "jlme:advanced_projectile_protection": 0.2,
+      "jlme:advanced_luck_of_the_sea": 0.15,
+      "jlme:advanced_lure": 0.15
+    }
+  }
+}

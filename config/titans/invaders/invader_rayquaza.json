@@ -1,0 +1,126 @@
+{
+  "name": "Sky Ruler Rayquaza",
+  "species": "rayquaza",
+  "palette": "shiny",
+  "form": "none",
+  "teleportable": true,
+  "teleportPos": {
+    "world": "minecraft:overworld",
+    "x": 100.0, "y": 200.0, "z": 100.0,
+    "yaw": 0.0, "pitch": 0.0
+  },
+  "maxPlayer": 50,
+  "bossDespawn": 30,
+  "playerJoinCooldown": 60,
+  "maxJoinDistance": 150,
+  "xpPerDmg": 2.5,
+  "lastHitXp": 500,
+  "topDamageXp": 1000,
+  "requireRank": false,
+  "minRank": "pro",
+  "levelCap": 200,
+  "raiseToLevelCap": true,
+  "bossStats": {
+    "growth": 300,
+    "level": 200,
+    "hp": 150000,
+    "attack": 600,
+    "defence": 400,
+    "speed": 500,
+    "specialAttack": 600,
+    "specialDefence": 400,
+    "ability": "Air Lock",
+    "shieldNumber": 2,
+    "shieldRandom": false,
+    "shields": [
+      {
+        "hpThreshold": 75,
+        "type": "Dragon",
+        "shieldHp": 20000,
+        "breakable": true
+      },
+      {
+        "hpThreshold": 30,
+        "type": "Sky",
+        "multiplier": 0.2,
+        "breakable": false
+      }
+    ],
+    "moves": ["Dragon Ascent", "Extreme Speed", "Dragon Dance", "Outrage"]
+  },
+  "useRewardTiers": false,
+  "rewardTier": "legendary_tier",
+  "hidePokemons": false,
+  "kickOnDynamax": true,
+  "rewardList": [
+    {
+      "condition": "LAST_HIT",
+      "rewards": [{ "probability": 100.0, "commands": ["give {player} diamond 10"] }]
+    },
+    {
+      "condition": "TOP_DAMAGE",
+      "rewards": [{ "probability": 100.0, "commands": ["give {player} netherite_ingot 5"] }]
+    }
+  ],
+  "banHeldItems": ["focus_sash", "focus_band"],
+  "banAbilities": ["Wonder Guard"],
+  "banMoves": ["Sheer Cold", "Guillotine", "Horn Drill", "Fissure"],
+  "banPokemons": ["Shedinja"],
+  "battleClauses": ["Sleep Clause", "Species Clause"],
+  "overrideOverlayText": ["&6&lThe Sky Ruler is here!", "&ePrepare for judgment."],
+  "useSprite": true,
+  "showScoreboard": true,
+  "fee": { "enabled": false, "amount": 0 },
+  "cooldown": { "enabled": true, "seconds": 7200 },
+  "spawnConditions": [
+    { "id": "capture_1_legendary", "type": "CAPTURE", "target": "LEGENDARY", "chance": 25.0 }
+  ],
+  "atmosphere": {
+    "weather": "THUNDER",
+    "time": "none",
+    "spawnSound": "minecraft:entity.ender_dragon.growl",
+    "victorySound": "minecraft:ui.toast.challenge_complete",
+    "failureSound": "minecraft:entity.wither.spawn"
+  },
+  "scaling": { "enabled": true, "hpPerPlayer": 15000, "statsPerPlayer": 0.05 },
+  "announcements": {
+    "enableChat": true,
+    "enableTitle": true,
+    "chat": [
+      "&8&m-----------------------------------------",
+      "&d&l[INVADER] &6The skies turn black as a primal force descends!",
+      "&eSky Ruler Rayquaza &fhas invaded the server!",
+      "&7Defeat it within 30 minutes or face the silence of the skies.",
+      "&8&m-----------------------------------------"
+    ],
+    "title": {
+      "main": "&d&lRAYQUAZA INVADES",
+      "sub": "&eThe Sky Ruler has arrived!",
+      "fadeIn": 20, "stay": 100, "fadeOut": 20
+    }
+  },
+  "punishment": {
+    "enabled": true,
+    "thresholdPercent": 10,
+    "durationMinutes": 60,
+    "activePunishments": ["DELAYED_LEGENDARY_SPAWNS", "NO_SHINY_SPAWNS", "NO_MOUNT_FLYING"],
+    "legendarySpawnMultiplier": 0.1,
+    "shinySpawnMultiplier": 0.0,
+    "expMultiplier": 0.5,
+    "shopPriceMultiplier": 2.0,
+    "catchRateMultiplier": 0.5,
+    "titanStatMultiplier": 1.5,
+    "battleLossMultiplier": 3.0
+  },
+  "defenseRewards": {
+    "enabled": true,
+    "sellPriceMultiplier": 2.0,
+    "legendarySpawnMultiplier": 3.0,
+    "shinySpawnMultiplier": 5.0,
+    "expMultiplier": 2.0,
+    "shopPriceMultiplier": 0.5,
+    "catchRateMultiplier": 2.0,
+    "titanStatMultiplier": 0.7,
+    "battleLossMultiplier": 0.2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "_説明": "☆5マックスレイドを倒した時のお祝い（2026-12-24）。minStars＝この☆以上で全体のチャットに出す。chat＝チャットの文（{names}＝倒した人たち、{stars}＝☆の数、{boss}＝ボスの名前）。first＝その人の初めての撃破の時に本人へ出す文、count＝2回目からの文（{n}＝通算の回数）。sound＝全員に鳴らす音。称号は title_unlocks.json の「星を落とせし者」「星5の覇者」「五つ星の英雄」。数字や文を変えたら /reload で反映。",
+  "RAID_FEST": {
+    "enabled": true,
+    "minStars": 5,
+    "chat": "【⭐マックスレイド】 {names} が ☆{stars}の「{boss}」を倒しました！",
+    "first": "初めての☆5撃破、おめでとう！",
+    "count": "☆5撃破は、これで通算{n}回目！",
+    "sound": "minecraft:entity.firework_rocket.large_blast"
+  }
+}

@@ -1,0 +1,8 @@
+name = "はじめてのダーツ"
+filename = "beginners_darts-neoforge-1.21.1-0.1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/beginners_darts-neoforge-1.21.1-0.1.0-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "c464ddd6e1a7256e17747a67f3fd174df7774eb52bd58639f017ad5d0c86447af808eb5adbc6dc2c229f15c17d82e8a78527057119210e454f29921ff23b1d38"

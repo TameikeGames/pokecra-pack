@@ -1,0 +1,7 @@
+{
+  "_説明": "マックスレイドの☆の出やすさ（2026-12-23）。Pixelmon 9.3.16 は config/pixelmon/raids.yml の den-star-weights を読まないので、ここで決める。weights＝☆1〜☆5の重み（合計は100でなくてよい）。その場所に出られるポケモンがいない☆は、残りの☆に割りふる。enabled=false で Pixelmon のもとの出方に戻る。数字を変えたら /reload で反映。",
+  "RAID_STARS": {
+    "enabled": true,
+    "weights": [40, 30, 18, 9, 3]
+  }
+}

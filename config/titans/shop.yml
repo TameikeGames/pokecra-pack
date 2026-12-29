@@ -1,0 +1,41 @@
+# Titans Shop Configuration
+# Use {player} in commands as a placeholder.
+# reset_interval_seconds: -1 means never resets. 86400 is 24 hours.
+
+# Price threshold to trigger a confirmation GUI
+confirmation_threshold: 5000
+
+items:
+  - id: "example_orb"
+    category: "Special"
+    display_item: "pixelmon:blue_orb"
+    enchanted: true
+    name: "&#36D1DC:#5B86E5:bPrimal Tide Orb"
+    lore:
+      - "&7A mysterious orb pulsing with"
+      - "&7ancient oceanic energy."
+      - ""
+    price: 500
+    player_limit: 1
+    global_limit: 10
+    reset_interval_seconds: 86400
+    commands:
+      - "give {player} pixelmon:blue_orb 1"
+      - "msg {player} &aYou purchased a Primal Tide Orb!"
+
+  - id: "damage_booster_1hr"
+    category: "Boosters"
+    display_item: "minecraft:blaze_powder"
+    name: "&#FF4B2B:#FF416C:bTitan Damage Booster (1hr)"
+    lore:
+      - "&7Infuse your team with power!"
+      - "&fEffect: &e+20% Damage to Titans"
+      - "&fDuration: &a60 Minutes"
+      - ""
+    price: 1000
+    player_limit: -1
+    global_limit: -1
+    reset_interval_seconds: -1
+    commands:
+      - "titanmultiplier player {player} 1.2 60"
+      - "msg {player} &6&l[!] &aYour 1.2x Damage Booster has been activated for 60 minutes!"

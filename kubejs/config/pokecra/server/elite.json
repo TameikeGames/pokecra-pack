@@ -1,0 +1,12 @@
+{
+  "_説明": "MOD のエリートの特殊行動とオーラ（MOD 0.18.0 以上）。どれをエリートにするかは danger_zones.json。cooldownSec は行動の間隔（アンコモン・レア・エピック・レジェンダリー）。レジェンダリーは体力が legendaryRageHp を切ると間隔が legendaryRageRate 倍。webSec はクモの糸で遅くなる秒数、waterDamage はドラウンドの水の弾、callCount はゾンビピグリンが呼ぶ数（呼ばれた仲間は何も落とさない）",
+  "ELITE": {
+    "enabled": true,
+    "cooldownSec": [12, 10, 8, 7],
+    "legendaryRageHp": 0.4,
+    "legendaryRageRate": 0.6,
+    "webSec": 4,
+    "waterDamage": 5,
+    "callCount": 2
+  }
+}

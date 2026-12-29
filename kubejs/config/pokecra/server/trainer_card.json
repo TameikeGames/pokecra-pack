@@ -1,0 +1,65 @@
+{
+  "_説明": {
+    "TC_SECTIONS": "トレーナーカードに出す記録。title=見出し、rows=[表示名, 種類, 名前, 単位]",
+    "種類": "stat=Minecraft・Pixelmon の統計（名前は title_unlocks の stat と同じ）／count=ポケクラ独自の記録（title_unlocks の count と同じ。+ でつなぐと合計）／titles=持っている称号の数／dex=図鑑（捕まえた種類）",
+    "単位": "time=時間と分（統計の play_time 用）／km=キロメートル（統計の ～_one_cm 用）／それ以外はそのまま数字のうしろに付ける",
+    "TC_GIVE_ON_LOGIN": "true ならログインした時に1回だけ全員に配る",
+    "TC_DEX_TOTAL": "図鑑の全部の数（「〇 / この数」と出す）",
+    "TC_NEXT_TITLES": "「あと少しの称号」を何個出すか（0 なら出さない）。数で決まる称号（count・stat）だけが対象"
+  },
+  "TC_GIVE_ON_LOGIN": true,
+  "TC_DEX_TOTAL": 1025,
+  "TC_NEXT_TITLES": 3,
+  "TC_SECTIONS": [
+    { "title": "🕒 基本", "rows": [
+      ["ログイン時間", "stat", "play_time", "time"],
+      ["死亡回数", "stat", "deaths", "回"],
+      ["歩いた距離", "stat", "walk_one_cm", "km"],
+      ["釣った回数", "stat", "fish_caught", "回"],
+      ["釣った珍しい魚", "count", "fish_rare", "匹"],
+      ["釣った幻の魚", "count", "fish_sr", "匹"],
+      ["釣った伝説の魚", "count", "fish_legend", "匹"],
+      ["ポケストップを回した", "stat", "pokestops_spun", "回"]
+    ] },
+    { "title": "⚪ ポケモン", "rows": [
+      ["図鑑（捕まえた種類）", "dex", "", "種"],
+      ["捕まえた", "stat", "pixelmon_caught", "匹"],
+      ["色違いを捕まえた", "stat", "shiny_pixelmon_caught", "匹"],
+      ["伝説を捕まえた", "stat", "legendary_pixelmon_caught", "匹"],
+      ["幻を捕まえた", "stat", "mythical_pixelmon_caught", "匹"],
+      ["タマゴをかえした", "stat", "eggs_hatched", "個"],
+      ["進化させた", "stat", "pixelmon_evolved", "回"],
+      ["プレイヤーと交換した", "stat", "pixelmon_traded_with_players", "回"]
+    ] },
+    { "title": "⚔ バトル", "rows": [
+      ["野生バトルの勝利", "stat", "wild_pixelmon_battles_won", "回"],
+      ["トレーナーに勝った", "stat", "trainers_defeated", "回"],
+      ["プレイヤーとの対戦", "stat", "player_battles_fought", "回"],
+      ["プレイヤーとの対戦の勝利", "stat", "player_battles_won", "回"],
+      ["目の前が真っ暗になった", "stat", "black_outs", "回"],
+      ["ボスを倒した", "stat", "bosses_defeated", "回"],
+      ["マックスレイドの勝利", "stat", "max_raid_battles_won", "回"],
+      ["☆5マックスレイドの勝利", "stat", "five_star_max_raid_battles_won", "回"],
+      ["ゴーストロードの優勝", "count", "gr_champ_gachi+gr_champ_limit+gr_champ_metronome", "回"]
+    ] },
+    { "title": "🎁 ポケクラ", "rows": [
+      ["称号", "titles", "", "個"],
+      ["ふしぎなおくりもの", "count", "gifts", "回"],
+      ["通信した相手", "count", "gift_partners", "人"],
+      ["モブ討伐", "count", "kills", "体"],
+      ["チャンピオン討伐", "count", "champ_kills", "体"],
+      ["ジャックポット", "count", "jackpots", "回"],
+      ["使ったチケット", "count", "tickets", "枚"],
+      ["手に入れたポケソウル", "count", "souls", "個"],
+      ["採掘場で遊んだ", "count", "dig_plays", "回"],
+      ["カジノで勝った", "count", "casino_wins", "回"],
+      ["カジノの1回の最高勝ち", "count", "casino_best_win", "枚"]
+    ] },
+    { "title": "🧭 資源ワールド探索", "rows": [
+      ["鑑定した遺物", "count", "relics", "個"],
+      ["ぬしの討伐", "count", "nushi_kills", "回"],
+      ["閉じた裂け目", "count", "rifts", "回"],
+      ["倒したたからウサギ", "count", "enc_chest", "匹"]
+    ] }
+  ]
+}

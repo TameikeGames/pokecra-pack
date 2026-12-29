@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 20,
+  "values": {
+    "minecraft:oak_log": 160,
+    "minecraft:stripped_oak_log": 160,
+    "minecraft:stripped_oak_wood": 213,
+    "minecraft:spruce_log": 160,
+    "minecraft:stripped_spruce_log": 160,
+    "minecraft:stripped_spruce_wood": 213,
+    "minecraft:birch_log": 160,
+    "minecraft:stripped_birch_log": 160,
+    "minecraft:stripped_birch_wood": 213,
+    "minecraft:jungle_log": 160,
+    "minecraft:stripped_jungle_log": 160,
+    "minecraft:stripped_jungle_wood": 213,
+    "minecraft:acacia_log": 160,
+    "minecraft:stripped_acacia_log": 160,
+    "minecraft:stripped_acacia_wood": 213,
+    "minecraft:dark_oak_log": 160,
+    "minecraft:stripped_dark_oak_log": 160,
+    "minecraft:stripped_dark_oak_wood": 213,
+    "minecraft:mangrove_log": 160,
+    "minecraft:stripped_mangrove_log": 160,
+    "minecraft:stripped_mangrove_wood": 213,
+    "minecraft:cherry_log": 160,
+    "minecraft:stripped_cherry_log": 160,
+    "minecraft:stripped_cherry_wood": 213,
+    "minecraft:crimson_stem": 160,
+    "minecraft:warped_stem": 160,
+    "minecraft:stripped_crimson_stem": 160,
+    "minecraft:stripped_warped_stem": 160,
+    "minecraft:stripped_crimson_hyphae": 213,
+    "minecraft:stripped_warped_hyphae": 213,
+    "minecraft:cobblestone": 20,
+    "minecraft:cobbled_deepslate": 20,
+    "minecraft:dirt": 20,
+    "minecraft:sand": 20,
+    "minecraft:red_sand": 20,
+    "minecraft:gravel": 20,
+    "minecraft:netherrack": 20,
+    "minecraft:wheat": 40,
+    "minecraft:sugar_cane": 40,
+    "minecraft:bamboo": 40,
+    "minecraft:kelp": 40,
+    "minecraft:string": 100,
+    "minecraft:leather": 100,
+    "minecraft:feather": 100,
+    "minecraft:bone": 100,
+    "minecraft:clay_ball": 100,
+    "minecraft:slime_ball": 100,
+    "minecraft:copper_ingot": 100,
+    "minecraft:coal": 150,
+    "minecraft:redstone": 200,
+    "minecraft:lapis_lazuli": 250,
+    "minecraft:iron_ingot": 1000,
+    "minecraft:quartz": 1200,
+    "minecraft:gold_ingot": 2000,
+    "minecraft:amethyst_shard": 2200,
+    "minecraft:iron_sword": 2500,
+    "minecraft:iron_pickaxe": 3500,
+    "minecraft:ender_pearl": 4000,
+    "minecraft:emerald": 5000,
+    "minecraft:blaze_rod": 6000,
+    "minecraft:iron_block": 9000,
+    "minecraft:diamond": 10000,
+    "minecraft:gold_block": 18000,
+    "minecraft:diamond_sword": 20500,
+    "minecraft:diamond_pickaxe": 30500,
+    "minecraft:diamond_boots": 40000,
+    "minecraft:emerald_block": 45000,
+    "minecraft:diamond_helmet": 50000,
+    "minecraft:netherite_scrap": 60000,
+    "minecraft:diamond_leggings": 70000,
+    "minecraft:diamond_chestplate": 80000,
+    "minecraft:diamond_block": 90000,
+    "minecraft:netherite_ingot": 248000,
+    "minecraft:netherite_sword": 280000,
+    "minecraft:netherite_pickaxe": 290000,
+    "minecraft:netherite_chestplate": 350000,
+    "minecraft:nether_star": 500000
+  },
+  "automaticValues": {
+    "enabled": false,
+    "fallbackValue": 1000,
+    "namespaceFallbackValues": {
+      "minecraft": 100
+    },
+    "excludedItems": []
+  },
+  "upgrader": {
+    "returnBasisPoints": 9000,
+    "maximumChanceBasisPoints": 9000,
+    "enchantedBooks": [
+      {
+        "enchantments": {
+          "minecraft:mending": 1
+        },
+        "value": 80000
+      },
+      {
+        "enchantments": {
+          "minecraft:sharpness": 5
+        },
+        "value": 60000
+      },
+      {
+        "enchantments": {
+          "minecraft:unbreaking": 3
+        },
+        "value": 40000
+      },
+      {
+        "enchantments": {
+          "minecraft:efficiency": 5
+        },
+        "value": 60000
+      },
+      {
+        "enchantments": {
+          "minecraft:fortune": 3
+        },
+        "value": 60000
+      },
+      {
+        "enchantments": {
+          "minecraft:silk_touch": 1
+        },
+        "value": 50000
+      },
+      {
+        "enchantments": {
+          "minecraft:looting": 3
+        },
+        "value": 60000
+      },
+      {
+        "enchantments": {
+          "minecraft:protection": 4
+        },
+        "value": 50000
+      }
+    ]
+  },
+  "tradeUp": {
+    "requiredUnits": 5,
+    "maximumUnitRatioBasisPoints": 12500,
+    "returnBasisPoints": 7100,
+    "maximumRewardRatioBasisPoints": 40000,
+    "rewardCount": 6
+  },
+  "cases": [
+    {
+      "id": "common_case",
+      "name": "Common case",
+      "priceItem": "gamblingitems:key_common",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:coal",
+          "count": 8,
+          "weight": 380
+        },
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 16,
+          "weight": 260
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 3,
+          "weight": 200
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 2,
+          "weight": 110
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 1,
+          "weight": 45
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "count": 1,
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "id": "uncommon_case",
+      "name": "Uncommon case",
+      "priceItem": "gamblingitems:key_uncommon",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4,
+          "weight": 350
+        },
+        {
+          "item": "minecraft:quartz",
+          "count": 5,
+          "weight": 250
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 4,
+          "weight": 200
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 1,
+          "weight": 130
+        },
+        {
+          "item": "minecraft:iron_block",
+          "count": 3,
+          "weight": 60
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "count": 1,
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "id": "rare_case",
+      "name": "Rare case",
+      "priceItem": "gamblingitems:key_rare",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 6,
+          "weight": 330
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 2,
+          "weight": 260
+        },
+        {
+          "item": "minecraft:emerald",
+          "count": 5,
+          "weight": 200
+        },
+        {
+          "item": "minecraft:diamond_pickaxe",
+          "count": 1,
+          "weight": 140
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "count": 1,
+          "weight": 60
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 1,
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "id": "epic_case",
+      "name": "Epic case",
+      "priceItem": "gamblingitems:key_epic",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:diamond",
+          "count": 5,
+          "weight": 320
+        },
+        {
+          "item": "minecraft:diamond_chestplate",
+          "count": 1,
+          "weight": 260
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "count": 1,
+          "weight": 220
+        },
+        {
+          "item": "minecraft:netherite_scrap",
+          "count": 3,
+          "weight": 150
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 1,
+          "weight": 45
+        },
+        {
+          "item": "minecraft:nether_star",
+          "count": 1,
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "id": "legendary_case",
+      "name": "Legendary case",
+      "priceItem": "gamblingitems:key_legendary",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:diamond_block",
+          "count": 2,
+          "weight": 340
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 1,
+          "weight": 280
+        },
+        {
+          "item": "minecraft:netherite_sword",
+          "count": 1,
+          "weight": 200
+        },
+        {
+          "item": "minecraft:netherite_chestplate",
+          "count": 1,
+          "weight": 130
+        },
+        {
+          "item": "minecraft:nether_star",
+          "count": 1,
+          "weight": 45
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 4,
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "id": "mythic_case",
+      "name": "Mythic case",
+      "priceItem": "gamblingitems:key_mythic",
+      "priceCount": 1,
+      "rewards": [
+        {
+          "item": "minecraft:netherite_chestplate",
+          "count": 1,
+          "weight": 330
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 2,
+          "weight": 260
+        },
+        {
+          "item": "minecraft:nether_star",
+          "count": 1,
+          "weight": 200
+        },
+        {
+          "item": "minecraft:nether_star",
+          "count": 2,
+          "weight": 150
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 8,
+          "weight": 55
+        },
+        {
+          "item": "minecraft:nether_star",
+          "count": 5,
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "crash": {
+    "minimumStake": 1000,
+    "returnBasisPoints": 9500,
+    "maximumMultiplier": 5000,
+    "growthBasisPoints": 10200,
+    "bettingTicks": 60,
+    "resultTicks": 100
+  },
+  "roulette": {
+    "minimumStake": 1000,
+    "bettingTicks": 200,
+    "spinTicks": 120,
+    "resultTicks": 60
+  },
+  "blackjack": {
+    "minimumStake": 1000,
+    "dealerDelayTicks": 12,
+    "resultTicks": 60
+  },
+  "caseBattle": {
+    "lobbyTicks": 1200,
+    "roundTicks": 40,
+    "resultTicks": 120
+  },
+  "bingo": {
+    "cardPrice": 1000,
+    "returnBasisPoints": 9000,
+    "bettingTicks": 100,
+    "drawTicks": 40,
+    "resultTicks": 120
+  },
+  "slotMachine": {
+    "minimumStake": 1000,
+    "returnBasisPoints": 10000,
+    "spinTicks": 40,
+    "resultTicks": 60
+  },
+  "currency": {
+    "enabled": true,
+    "items": {
+      "kubejs:copper_casino_chip": 1,
+      "kubejs:iron_casino_chip": 10,
+      "kubejs:gold_casino_chip": 100,
+      "kubejs:emerald_casino_chip": 1000,
+      "kubejs:diamond_casino_chip": 10000,
+      "kubejs:netherite_casino_chip": 100000
+    },
+    "games": [
+      "crash",
+      "roulette",
+      "blackjack",
+      "bingo",
+      "slotMachine"
+    ]
+  }
+}

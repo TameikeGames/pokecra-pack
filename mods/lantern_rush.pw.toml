@@ -1,0 +1,8 @@
+name = "Lantern Rush"
+filename = "lantern_rush-neoforge-1.21.1-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/lantern_rush-neoforge-1.21.1-0.1.0.jar"
+hash-format = "sha512"
+hash = "bc7ee9607b84db83da0fc3c413d762d68dbf4f65ec5f2f4ef71d83b7cd8d63c89f45dcc18e6db692d49c6205913d64b22edf86c1eeaa81f78bf14045fd9d37c5"

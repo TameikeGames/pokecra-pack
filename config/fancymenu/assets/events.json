@@ -1,0 +1,790 @@
+{
+	"COMMENT":"remember to sort based on priority! items further down the list will take precedence",
+	"events": [
+		{
+			"COMMENT":"dummy event makes some checks easier",
+			"name": "dummy",
+			"type": "parallax",
+			"monthStart": 0,
+			"dayStart": 0,
+			"monthEnd": 0,
+			"dayEnd": 0
+		},
+
+
+		{
+			"name": "season-winter",
+			"type": "parallax",
+			"monthStart": 12,
+			"dayStart": 1,
+			"monthEnd": 12,
+			"dayEnd": 31,
+			"backgroundTintday": "#26334e",
+			"backgroundTintnight":"#26334e",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 0
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.2
+				},
+				{
+					"name": "far_snowball",
+					"image": "far_snowball.png",
+					"sensitivityX": 1
+				},
+				{
+					"name": "midground",
+					"image": "midground.png",
+					"sensitivityX": 0.9
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.5
+				},
+				{
+					"name": "snow",
+					"image": "people/snow.gif",
+					"sensitivityX": 0.2
+				},
+				{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 180,
+				"y": 320,
+				"parent":4,
+				"facing": "right"
+			}
+		},
+		{
+			"name": "season-spring",
+			"type": "parallax",
+			"monthStart": 3,
+			"dayStart": 19,
+			"monthEnd": 6,
+			"dayEnd": 20,
+			"backgroundTintday": "#0b1c25",
+			"backgroundTintnight":"#071720",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"extraLayout": "x-spring",
+			"layers": [
+				{
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 0.8
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.2
+				},
+				{
+					"name": "midground",
+					"image": "midground_anim.apng",
+					"sensitivityX": 1
+				},				
+				{
+					"name": "lilypads",
+					"image": "lilypads.png",
+					"sensitivityX": 1
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.8
+				}
+			],
+			"customizeButton": {
+				"x":130,
+				"y": 100,
+				"parent":2,
+				"facing": "left",
+				"sensitivityX": 10000,
+				"sensitivityY": 60
+			}
+		},
+		{
+			"name": "season-summer",
+			"type": "panorama",
+			"monthStart": 6,
+			"dayStart": 20,
+			"monthEnd": 9,
+			"dayEnd": 22,
+			"backgroundTintday": "#000000",
+			"backgroundTintnight":"#000000",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"extraLayout": "x-summer",
+			"layers": [
+				{
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 30000,
+					"sensitivityY": 30000
+				}			
+			],
+			"customizeButton": {
+				"x": 100,
+				"y": 100,
+				"parent":0,
+				"facing": "right",
+				"sensitivityX": 10000,
+				"sensitivityY": 60
+			}
+		},
+		{
+			"name": "season-fall",
+			"type": "parallax",
+			"monthStart": 9,
+			"dayStart": 22,
+			"monthEnd": 12,
+			"dayEnd": 1,
+			"backgroundTintday": "#3e1a22",
+			"backgroundTintnight":"#1e1024",
+			"menuPalette": "fall",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 0.2
+				},
+				{
+					"name": "midground",
+					"image": "midground_anim.apng",
+					"sensitivityX": 1.4
+				},		
+				{
+					"name": "particles",
+					"image": "dustsparkle.apng",
+					"sensitivityX": 1.8
+				},						
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 3
+				},
+				{
+					"name": "flame_crop",
+					"image": "people/flame_crop.gif",
+					"sensitivityX": 1.4
+				},
+								{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 330,
+				"y": 290,
+				"parent":1,
+				"facing": "left"
+			}
+		},
+		{
+			"name": "season-winter",
+			"type": "parallax",
+			"monthStart": 1,
+			"dayStart": 1,
+			"monthEnd": 3,
+			"dayEnd": 19,
+			"backgroundTintday": "#26334e",
+			"backgroundTintnight":"#26334e",
+			"menuPalette": "tint",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"toolbar":"#ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 0
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.2
+				},
+				{
+					"name": "far_snowball",
+					"image": "far_snowball.png",
+					"sensitivityX": 1
+				},
+				{
+					"name": "midground",
+					"image": "midground.png",
+					"sensitivityX": 0.9
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.5
+				},
+				{
+					"name": "snow",
+					"image": "people/snow.gif",
+					"sensitivityX": 0.2
+				},
+				{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 180,
+				"y": 320,
+				"parent":4,
+				"facing": "right"
+			}
+		},
+
+
+		{
+			"name": "season-summer-cherries",
+			"type": "parallax",
+			"monthStart": 7,
+			"dayStart": 15,
+			"monthEnd": 7,
+			"dayEnd": 30,
+			"backgroundTintday": "#6d8f7c",
+			"backgroundTintnight":"#1d273c",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 2
+				},
+				{
+					"name": "farback_foliage",
+					"image": "farback_foliage.png",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "farback_trees",
+					"image": "farback_trees.png",
+					"sensitivityX": 1.2
+				},
+				{
+					"name": "midground_house",
+					"image": "midground_house.png",
+					"sensitivityX": 1
+				},		
+				{
+					"name": "midground_walk",
+					"image": "midground_walk.png",
+					"sensitivityX": 0.8
+				},						
+				{
+					"name": "rice_foreground",
+					"image": "rice_foreground.png",
+					"sensitivityX": 0.6
+				},
+				{
+					"name": "cutiefly_foreground",
+					"image": "cutiefly_foreground.png",
+					"sensitivityX": 0.4
+				},
+								{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 400,
+				"y": 200,
+				"parent":4,
+				"facing": "left",
+				"sensitivityX": 10,
+				"sensitivityY": 0
+			}
+		},
+
+		
+		{
+			"name": "solstice-summer",
+			"type": "parallax",
+			"monthStart": 6,
+			"dayStart": 16,
+			"monthEnd": 6,
+			"dayEnd": 22,
+			"backgroundTintday": "#080808",
+			"backgroundTintnight":"#080808",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{		
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 2
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "midground",
+					"image": "midground_anim.gif",
+					"sensitivityX": 1
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.5
+				},
+								{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 0.8
+				}
+			],
+			"customizeButton": {
+				"x": 210,
+				"y": 205,
+				"parent":2,
+				"facing": "right"
+			}
+		},
+		{
+			"name": "solstice-fall",
+			"type": "parallax",
+			"monthStart": 10,
+			"dayStart": 1,
+			"monthEnd": 10,
+			"dayEnd": 10,
+			"backgroundTintday": "#9ca248",
+			"backgroundTintnight":"#373d2a",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{		
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 0,
+					"sensitivityY": 8000
+				},
+				{
+					"name": "far_background",
+					"image": "far_background.png",
+					"sensitivityX": 0.8,
+					"sensitivityY": 150
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 0.6,
+					"sensitivityY": 150
+				},
+				{
+					"name": "midground",
+					"image": "midground.png",
+					"sensitivityX": 0.4,
+					"sensitivityY": 100
+				},
+																{
+					"name": "leaves",
+					"image": "leaves.gif",
+					"sensitivityX": 0.3,
+					"sensitivityY": 50
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.1,
+					"sensitivityY": 30
+				},
+								{
+					"name": "blockers",
+					"image": "blockers.png",
+					"sensitivityX": 1,
+					"sensitivityY": 8000
+				}
+			],
+			"customizeButton": {
+				"x": 310,
+				"y": 250,
+				"parent":3,
+				"facing": "right",
+				"sensitivityX": 100,
+				"sensitivityY": 100
+			}
+		},
+		{
+			"name": "solstice-winter",
+			"type": "parallax",
+			"monthStart": 12,
+			"dayStart": 21,
+			"monthEnd": 12,
+			"dayEnd": 28,
+			"backgroundTintday": "#4c3d3e",
+			"backgroundTintnight":"#201b29",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{		
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.4
+				},
+				{
+					"name": "midground",
+					"image": "midground.png",
+					"sensitivityX": 1.1
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 0.5
+				}
+			],
+			"customizeButton": {
+				"x": 310,
+				"y": 290,
+				"parent":1,
+				"facing": "right"
+			}
+		},
+		{
+			"name": "solstice-spring",
+			"type": "parallax",
+			"monthStart": 3,
+			"dayStart": 20,
+			"monthEnd": 3,
+			"dayEnd": 28,
+			"backgroundTintday": "#53a5d8",
+			"backgroundTintnight":"#101935",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{		
+					"name": "sky",
+					"image": "sky.png",
+					"sensitivityX": 1.8
+				},
+				{
+					"name": "background",
+					"image": "background.png",
+					"sensitivityX": 1.2
+				},
+				{
+					"name": "midground",
+					"image": "midground_anim.apng",
+					"sensitivityX": 1
+				},
+				{
+					"name": "foreground",
+					"image": "foreground_anim.apng",
+					"sensitivityX": 0.8
+				},
+				{
+					"name": "shaymin",
+					"image": "shaymin.png",
+					"sensitivityX": 0.6
+				},
+				{
+					"name": "blocker",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 110,
+				"y": 220,
+				"parent":2,
+				"facing": "right",
+				"sensitivityX": 100
+			}
+		},
+
+		
+		{
+			"name": "town-ghost",
+			"type": "parallax",
+			"monthStart": 10,
+			"dayStart": 25,
+			"monthEnd": 11,
+			"dayEnd": 1,
+			"backgroundTintday": "#1a1818",
+			"backgroundTintnight":"#030306",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+							{		
+					"name": "background",
+					"image": "g.png",
+					"sensitivityX": 3
+				},
+				{		
+					"name": "background",
+					"image": "f.png",
+					"sensitivityX": 2.5
+				},
+				{
+					"name": "foreground",
+					"image": "e.png",
+					"sensitivityX": 2
+				},
+				{
+					"name": "blocker",
+					"image": "d.png",
+					"sensitivityX": 1.8
+				},
+								{
+					"name": "blocker",
+					"image": "c.png",
+					"sensitivityX": 1.5
+				},
+								{
+					"name": "blocker",
+					"image": "b.png",
+					"sensitivityX": 1.3
+				},
+								{
+					"name": "blocker",
+					"image": "a.png",
+					"sensitivityX": 1
+				},
+												{
+					"name": "blocker",
+					"image": "block.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 230,
+				"y": 240,
+				"parent":4,
+				"facing": "right"
+			}
+		},
+		{
+			"name": "holiday-valentines",
+			"type": "parallax",
+			"monthStart": 2,
+			"dayStart": 8,
+			"monthEnd": 2,
+			"dayEnd": 14,
+			"backgroundTintday": "#e2c8c7",
+			"backgroundTintnight":"#262d52",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{		
+					"name": "background",
+					"image": "background.gif",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "foreground",
+					"image": "foreground.png",
+					"sensitivityX": 1
+				},
+				{
+					"name": "blocker",
+					"image": "blockers.png",
+					"sensitivityX": 1
+				}
+			],
+			"customizeButton": {
+				"x": 80,
+				"y": 150,
+				"parent":0,
+				"facing": "right",
+				"sensitivityX": 100,
+				"sensitivityY": 100
+			}
+		},
+		
+		{
+			"name": "misc-cyclizar",
+			"type": "parallax",
+			"extraLayout": "x-cyclizar",
+			"monthStart": 5,
+			"dayStart": 17,
+			"monthEnd": 5,
+			"dayEnd": 30,
+			"backgroundTintday": "#4d6b64",
+			"backgroundTintnight":"#000330",
+			"menuPalette": "summer",
+			"menuTint":{
+				"logo":"#ffffff",
+				"accent":"#ffffff",
+				"background":"ffffff",
+				"text":"#ffffff"
+			},
+			"layers": [
+				{
+					"name": "",
+					"image": "9.png",
+					"sensitivityX": 3
+				},
+				{
+					"name": "",
+					"image": "8b.png",
+					"sensitivityX": 2
+				},
+				{
+					"name": "",
+					"image": "8.png",
+					"sensitivityX": 1.3
+				},
+				{
+					"name": "",
+					"image": "7.png",
+					"sensitivityX": 1.5
+				},
+				{
+					"name": "",
+					"image": "6.png",
+					"sensitivityX": 1.3
+				},
+				{
+					"name": "",
+					"image": "5.png",
+					"sensitivityX": 1.1
+				},
+				{
+					"name": "",
+					"image": "4.png",
+					"sensitivityX": 0.9
+				},
+				{
+					"name": "",
+					"image": "3.png",
+					"sensitivityX": 0.7
+				},
+				{
+					"name": "",
+					"image": "2.png",
+					"sensitivityX": 0.4
+				},
+				{
+					"name": "",
+					"image": "1.png",
+					"sensitivityX": 0.3
+				}
+			],
+			"customizeButton": {
+				"x": 230,
+				"y": 100,
+				"parent":7,
+				"facing": "left"
+			}
+		},
+	],
+	"attic":[
+		{
+			"COMMENT":"menus that are currently out of rotation"
+		},
+		{
+			"name": "town-steel",
+			"type": "parallax",
+			"monthStart": 9,
+			"dayStart": 19,
+			"monthEnd": 10,
+			"dayEnd": 10,
+			"backgroundColor": "g.png",
+			"menuPalette": "summer",
+			"layers": [
+							{		
+					"name": "background",
+					"image": "back.png",
+					"sensitivityX": 1.2
+				},
+				{		
+					"name": "background",
+					"image": "front.png",
+					"sensitivityX": 0.8
+				}
+			],
+			"customizeButton": {
+				"x": 20,
+				"y": 140,
+				"parent":0,
+				"facing": "right",
+				"sensitivityX": 40,
+				"sensitivityY": 40
+			}
+		}
+	]
+}

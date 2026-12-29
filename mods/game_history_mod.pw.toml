@@ -1,0 +1,8 @@
+name = "Game History Mod"
+filename = "game_history_mod-neoforge-0.5.0-alpha.3.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/game_history_mod-neoforge-0.5.0-alpha.3.jar"
+hash-format = "sha512"
+hash = "45d5901a956694ce113270373aa1bb6e1f9cbf9f185d83597efb9823755123bd6009b791f7ba76b125a19e5083a65a0235d6416fcb81c4c54c04ef38bd20dd9c"

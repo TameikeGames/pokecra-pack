@@ -1,0 +1,14 @@
+{
+  "_説明": {
+    "ARC_MEDAL_PRICE": "メダル1枚 = 銅硬貨5枚分",
+    "ARC_COIN_VALUE": "手に持ったコイン → 1枚あたりの銅換算"
+  },
+  "ARC_MEDAL": "minigamesarcade:arcade_token",
+  "ARC_MEDAL_PRICE": 5,
+  "ARC_COIN_VALUE": {
+    "lightmanscurrency:coin_copper": 1,
+    "lightmanscurrency:coin_iron": 10,
+    "lightmanscurrency:coin_gold": 100,
+    "lightmanscurrency:coin_emerald": 1000
+  }
+}

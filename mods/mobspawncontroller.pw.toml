@@ -1,0 +1,13 @@
+name = "MobSpawnController"
+filename = "mobspawncontroller-neoforge-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R9uLhV4F/versions/iZPYSzTJ/mobspawncontroller-neoforge-1.21.1-1.5.0.jar"
+hash-format = "sha512"
+hash = "a8a02f49a0d0cfebff6bc7c2ba3dba3bb3832ffc9572be8e70a8c9f8979d81ac9dc22265a3904805dffc53797563d00dace5d3b3e358636d94ab7f00d2626758"
+
+[update]
+[update.modrinth]
+mod-id = "R9uLhV4F"
+version = "iZPYSzTJ"

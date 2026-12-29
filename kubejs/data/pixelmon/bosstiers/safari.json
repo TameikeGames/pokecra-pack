@@ -1,0 +1,39 @@
+{
+  "id": "safari",
+  "name": "おやぶん",
+  "canRandomlySpawn": false,
+  "weight": 0,
+  "color": { "r": 255, "g": 170, "b": 0, "a": 255 },
+  "modelScaleFactor": 1.4,
+  "isMega": false,
+  "megaStoneObtainChance": 0,
+  "megaStoneRepeatChance": 0,
+  "alwaysPalette": "",
+  "levelMultiplier": 1,
+  "extraLevels": 5,
+  "dropSets": [
+    {
+      "chance": 1,
+      "quantity": 1,
+      "drops": [
+        { "weight": 6, "name": "", "item": "pixelmon:l_exp_candy", "commands": [], "ephemeral": false },
+        { "weight": 4, "name": "", "item": "pixelmon:rare_candy", "commands": [], "ephemeral": false }
+      ]
+    },
+    {
+      "chance": 1,
+      "quantity": 1,
+      "drops": [
+        { "weight": 1, "name": "", "item": "pixelmon:leftovers", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:quick_claw", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:shell_bell", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:focus_sash", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:life_orb", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:choice_band", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:choice_scarf", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:hyper_potion", "commands": [], "ephemeral": false },
+        { "weight": 1, "name": "", "item": "pixelmon:max_revive", "commands": [], "ephemeral": false }
+      ]
+    }
+  ]
+}

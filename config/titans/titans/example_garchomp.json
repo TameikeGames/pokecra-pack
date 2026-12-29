@@ -1,0 +1,83 @@
+{
+  "name": "Garchomp",
+  "maxPlayer": 20,
+  "bossDespawn": 30,
+  "form": "mega",
+  "palette": "default",
+  "species": "garchomp",
+  "teleportable": true,
+  "teleportPos": { "world": "minecraft:overworld", "x": -200, "y": 70, "z": -150, "yaw": 0, "pitch": 0 },
+  "playerJoinCooldown": 30,
+  "maxJoinDistance": 80,
+  "fee": { "enabled": false, "amount": 7500 },
+  "cooldown": { "enabled": false, "seconds": 3600 },
+  "bossStats": {
+    "growth": 130,
+    "level": 100,
+    "hp": 8000,
+    "attack": 170,
+    "defence": 120,
+    "speed": 102,
+    "specialAttack": 90,
+    "specialDefence": 100,
+    "ability": "Sand Force",
+    "shieldNumber": 2,
+    "shieldRandom": true,
+    "shields": [
+      { "hpThreshold": 60, "type": "ROCK", "multiplier": 0.30, "breakable": false },
+      { "hpThreshold": 25, "type": "GROUND", "multiplier": 0.10, "breakable": true, "shieldHp": 2500 }
+    ],
+    "moves": [ "Earthquake", "Dragon Claw", "Stone Edge", "Crunch" ]
+  },
+  "kickOnDynamax": false,
+  "rewardList": [
+    {
+      "condition": "LAST_HIT",
+      "rewards": [
+        { "probability": 100.0, "commands": [ "minecraft:give {player} pixelmon:xl_exp_candy 2", "eco give {player} 6500" ] }
+      ]
+    },
+    {
+      "condition": "FIRST_HIT",
+      "rewards": [
+        { "probability": 100.0, "commands": [ "minecraft:give {player} pixelmon:rare_candy 1", "eco give {player} 1500" ] }
+      ]
+    },
+    {
+      "condition": "TOP_DAMAGE",
+      "rank": "1-3",
+      "rewards": [
+        { "probability": 100.0, "commands": [ "minecraft:give {player} pixelmon:xl_exp_candy 3", "eco give {player} 13000" ] }
+      ]
+    },
+    {
+      "condition": "PARTICIPATION",
+      "rewards": [
+        { "probability": 100.0, "commands": [ "minecraft:give {player} pixelmon:medium_exp_candy 1" ] }
+      ]
+    },
+    {
+      "condition": "MIN_DAMAGE",
+      "threshold": 1800,
+      "rewards": [
+        { "probability": 100.0, "commands": [ "eco give {player} 3500" ] }
+      ]
+    },
+    {
+      "condition": "RANDOM_LUCK",
+      "rewards": [
+        { "probability": 10.0, "commands": [ "pcrates givekey LegendaryCrate {player} 1" ] }
+      ]
+    },
+    {
+      "condition": "GLOBAL_BROADCAST",
+      "rewards": [
+        { "probability": 100.0, "commands": [ "broadcast &6A Titan boss has been defeated by brave trainers!" ] }
+      ]
+    }
+  ],
+  "banHeldItems": [ "rocky_helmet" ],
+  "banAbilities": [ "Imposter", "Aftermath" ],
+  "banMoves": [ "Endeavor", "Pain Split", "Perish Song", "Infestation", "Nature's Madness", "Super Fang", "Sheer Cold", "Leech Seed", "Whirlpool", "Horn Drill", "Power Swap", "Guard Swap", "Spiky Shield", "Imprison", "Destiny Bond", "Poison Gas", "Roar", "Whirlwind", "Spore", "Stun Spore", "Toxic", "Yawn" ],
+  "banPokemons": [ "Rayquaza" ]
+}

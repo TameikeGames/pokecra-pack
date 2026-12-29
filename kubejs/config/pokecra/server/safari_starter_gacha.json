@@ -1,0 +1,473 @@
+{
+  "_説明": "サファリダンジョン「ポケモンスターターガチャ」の設定。全9世代×9体＝計81体から safari_ranks.json 準拠のランク重みで Lv.25〜40（高レベルほど低確率、S/Aはさらに控えめ）を排出。10体リリースで無料1回。持ち込んだスターターは通常持ち帰り不可（挑戦中限定のレア印消費時のみ1匹移動）。",
+  "_調整方法": "costCount は有料1回の枚数（整数1以上）。rankWeights はランクごとの重み。合計100ならそのまま％。同ランク内は均等。levelWeights はレベル別の重み。rankMaxLevelOffset で上限を補正し、対象レベル内で再計算。保存後に管理者が /pokecra reload を実行し、受付を開き直す。",
+  "STARTER_GACHA": {
+    "enabled": true,
+    "costCoin": "lightmanscurrency:coin_gold",
+    "costName": "金コイン",
+    "costCount": 1,
+    "rankWeights": {
+      "S": 2,
+      "A": 5,
+      "B": 9,
+      "C": 14,
+      "D": 18,
+      "E": 24,
+      "F": 28
+    },
+    "levelWeights": {
+      "25": 14,
+      "26": 13,
+      "27": 12,
+      "28": 11,
+      "29": 10,
+      "30": 9,
+      "31": 7,
+      "32": 6,
+      "33": 5,
+      "34": 4,
+      "35": 3,
+      "36": 2,
+      "37": 1.5,
+      "38": 1,
+      "39": 1,
+      "40": 0.5
+    },
+    "rankMaxLevelOffset": {
+      "S": -3,
+      "A": -2,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0
+    },
+    "bringCount": 2,
+    "minLevel": 25,
+    "maxLevel": 40,
+    "maxStorage": 60,
+    "canTakeHome": false,
+    "resetStarterAfterRun": true,
+    "releaseRefundCopper": {
+      "S": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0
+    },
+    "pool": [
+      {
+        "species": "Dragonite",
+        "gen": 1,
+        "rank": "S"
+      },
+      {
+        "species": "Gyarados",
+        "gen": 1,
+        "rank": "A"
+      },
+      {
+        "species": "Slowbro",
+        "gen": 1,
+        "rank": "B"
+      },
+      {
+        "species": "Pikachu",
+        "gen": 1,
+        "rank": "C"
+      },
+      {
+        "species": "Bulbasaur",
+        "gen": 1,
+        "rank": "C"
+      },
+      {
+        "species": "Eevee",
+        "gen": 1,
+        "rank": "D"
+      },
+      {
+        "species": "Abra",
+        "gen": 1,
+        "rank": "E"
+      },
+      {
+        "species": "Magnemite",
+        "gen": 1,
+        "rank": "E"
+      },
+      {
+        "species": "Pidgey",
+        "gen": 1,
+        "rank": "F"
+      },
+      {
+        "species": "Tyranitar",
+        "gen": 2,
+        "rank": "S"
+      },
+      {
+        "species": "Ampharos",
+        "gen": 2,
+        "rank": "A"
+      },
+      {
+        "species": "Heracross",
+        "gen": 2,
+        "rank": "B"
+      },
+      {
+        "species": "Cyndaquil",
+        "gen": 2,
+        "rank": "C"
+      },
+      {
+        "species": "Skarmory",
+        "gen": 2,
+        "rank": "C"
+      },
+      {
+        "species": "Azumarill",
+        "gen": 2,
+        "rank": "D"
+      },
+      {
+        "species": "Wooper",
+        "gen": 2,
+        "rank": "E"
+      },
+      {
+        "species": "Mareep",
+        "gen": 2,
+        "rank": "E"
+      },
+      {
+        "species": "Hoothoot",
+        "gen": 2,
+        "rank": "F"
+      },
+      {
+        "species": "Metagross",
+        "gen": 3,
+        "rank": "S"
+      },
+      {
+        "species": "Gardevoir",
+        "gen": 3,
+        "rank": "A"
+      },
+      {
+        "species": "Flygon",
+        "gen": 3,
+        "rank": "B"
+      },
+      {
+        "species": "Mudkip",
+        "gen": 3,
+        "rank": "C"
+      },
+      {
+        "species": "Breloom",
+        "gen": 3,
+        "rank": "C"
+      },
+      {
+        "species": "Sableye",
+        "gen": 3,
+        "rank": "D"
+      },
+      {
+        "species": "Ralts",
+        "gen": 3,
+        "rank": "E"
+      },
+      {
+        "species": "Aron",
+        "gen": 3,
+        "rank": "E"
+      },
+      {
+        "species": "Shroomish",
+        "gen": 3,
+        "rank": "F"
+      },
+      {
+        "species": "Garchomp",
+        "gen": 4,
+        "rank": "S"
+      },
+      {
+        "species": "Gliscor",
+        "gen": 4,
+        "rank": "A"
+      },
+      {
+        "species": "Luxray",
+        "gen": 4,
+        "rank": "B"
+      },
+      {
+        "species": "Staraptor",
+        "gen": 4,
+        "rank": "C"
+      },
+      {
+        "species": "Gastrodon",
+        "gen": 4,
+        "rank": "C"
+      },
+      {
+        "species": "Pachirisu",
+        "gen": 4,
+        "rank": "D"
+      },
+      {
+        "species": "Croagunk",
+        "gen": 4,
+        "rank": "E"
+      },
+      {
+        "species": "Snover",
+        "gen": 4,
+        "rank": "E"
+      },
+      {
+        "species": "Shinx",
+        "gen": 4,
+        "rank": "F"
+      },
+      {
+        "species": "Volcarona",
+        "gen": 5,
+        "rank": "S"
+      },
+      {
+        "species": "Chandelure",
+        "gen": 5,
+        "rank": "A"
+      },
+      {
+        "species": "Excadrill",
+        "gen": 5,
+        "rank": "B"
+      },
+      {
+        "species": "Ferrothorn",
+        "gen": 5,
+        "rank": "C"
+      },
+      {
+        "species": "Amoonguss",
+        "gen": 5,
+        "rank": "C"
+      },
+      {
+        "species": "Zorua",
+        "gen": 5,
+        "rank": "D"
+      },
+      {
+        "species": "Drilbur",
+        "gen": 5,
+        "rank": "E"
+      },
+      {
+        "species": "Timburr",
+        "gen": 5,
+        "rank": "E"
+      },
+      {
+        "species": "Litwick",
+        "gen": 5,
+        "rank": "F"
+      },
+      {
+        "species": "Greninja",
+        "gen": 6,
+        "rank": "S"
+      },
+      {
+        "species": "Noivern",
+        "gen": 6,
+        "rank": "A"
+      },
+      {
+        "species": "Talonflame",
+        "gen": 6,
+        "rank": "B"
+      },
+      {
+        "species": "Froakie",
+        "gen": 6,
+        "rank": "C"
+      },
+      {
+        "species": "Klefki",
+        "gen": 6,
+        "rank": "C"
+      },
+      {
+        "species": "Honedge",
+        "gen": 6,
+        "rank": "D"
+      },
+      {
+        "species": "Skrelp",
+        "gen": 6,
+        "rank": "E"
+      },
+      {
+        "species": "Pancham",
+        "gen": 6,
+        "rank": "E"
+      },
+      {
+        "species": "Fletchling",
+        "gen": 6,
+        "rank": "F"
+      },
+      {
+        "species": "Incineroar",
+        "gen": 7,
+        "rank": "S"
+      },
+      {
+        "species": "Golisopod",
+        "gen": 7,
+        "rank": "A"
+      },
+      {
+        "species": "Mimikyu",
+        "gen": 7,
+        "rank": "B"
+      },
+      {
+        "species": "Rowlet",
+        "gen": 7,
+        "rank": "C"
+      },
+      {
+        "species": "Lycanroc",
+        "gen": 7,
+        "rank": "C"
+      },
+      {
+        "species": "Wishiwashi",
+        "gen": 7,
+        "rank": "D"
+      },
+      {
+        "species": "Mareanie",
+        "gen": 7,
+        "rank": "E"
+      },
+      {
+        "species": "Salandit",
+        "gen": 7,
+        "rank": "E"
+      },
+      {
+        "species": "Rockruff",
+        "gen": 7,
+        "rank": "F"
+      },
+      {
+        "species": "Dragapult",
+        "gen": 8,
+        "rank": "S"
+      },
+      {
+        "species": "Corviknight",
+        "gen": 8,
+        "rank": "A"
+      },
+      {
+        "species": "Grimmsnarl",
+        "gen": 8,
+        "rank": "B"
+      },
+      {
+        "species": "Scorbunny",
+        "gen": 8,
+        "rank": "C"
+      },
+      {
+        "species": "Indeedee",
+        "gen": 8,
+        "rank": "C"
+      },
+      {
+        "species": "Morpeko",
+        "gen": 8,
+        "rank": "D"
+      },
+      {
+        "species": "Rookidee",
+        "gen": 8,
+        "rank": "E"
+      },
+      {
+        "species": "Snom",
+        "gen": 8,
+        "rank": "E"
+      },
+      {
+        "species": "Impidimp",
+        "gen": 8,
+        "rank": "F"
+      },
+      {
+        "species": "Gholdengo",
+        "gen": 9,
+        "rank": "S"
+      },
+      {
+        "species": "Tinkaton",
+        "gen": 9,
+        "rank": "A"
+      },
+      {
+        "species": "Garganacl",
+        "gen": 9,
+        "rank": "B"
+      },
+      {
+        "species": "Clodsire",
+        "gen": 9,
+        "rank": "C"
+      },
+      {
+        "species": "Maushold",
+        "gen": 9,
+        "rank": "C"
+      },
+      {
+        "species": "Pawmo",
+        "gen": 9,
+        "rank": "D"
+      },
+      {
+        "species": "Charcadet",
+        "gen": 9,
+        "rank": "E"
+      },
+      {
+        "species": "Tinkatink",
+        "gen": 9,
+        "rank": "E"
+      },
+      {
+        "species": "Nacli",
+        "gen": 9,
+        "rank": "F"
+      }
+    ],
+    "takehomeItemCarryOut": false,
+    "releasePerFreePull": 10,
+    "freeStarters": ["Pikachu", "Snorlax"],
+    "freeLevel": 25,
+    "announceRanks": ["S"]
+  }
+}

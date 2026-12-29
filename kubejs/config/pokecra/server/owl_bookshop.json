@@ -1,0 +1,37 @@
+{
+  "_説明": "ふくろうの本屋（MOD pokecra_core の NPC「ふくろう書房 ホロじい」）の設定。値段は銅コイン換算（鉄10・金100・エメラルド1000・ダイヤ10000・ネザライト100000）。毎日 resetHour 時（日本時間）に、目玉1冊と、ふつうの本 normalCount 冊が並ぶ。棚は全員同じで、1人が1日に買えるのは各1冊。",
+  "_目玉": "featured から weight の重みで1冊選ぶ。price は最高レベルの時の値段で、レベルが低いとその分安い（price × レベル ÷ 最高レベル を priceStep ごとに切り上げ）。",
+  "_ふつうの本": "村人が売る種類のうち、呪い・featured・exclude を除いた中から等確率。normalPrice が最高レベルの時の値段。",
+  "_反映": "/pokecra reload か /reload で読み直す。今日の棚は変わらず、次の入れ替えから効く。すぐ変えるなら /pokecra owl reroll（全員の購入ずみも消える）。",
+  "BOOKSHOP": {
+    "enabled": true,
+    "resetHour": 5,
+    "normalCount": 5,
+    "normalPrice": 1000,
+    "priceStep": 100,
+    "featured": [
+      {"id": "minecraft:mending", "weight": 0.1, "price": 5000},
+      {"id": "lightmanscurrency:money_mending", "weight": 0.1, "price": 5000},
+      {"id": "minecraft:swift_sneak", "weight": 0.1, "price": 5000},
+      {"id": "minecraft:fortune", "weight": 0.25, "price": 4000},
+      {"id": "jlme:advanced_sharpness", "weight": 0.15, "price": 6000},
+      {"id": "jlme:advanced_smite", "weight": 0.2, "price": 5000},
+      {"id": "jlme:advanced_bane_of_arthropods", "weight": 0.2, "price": 5000},
+      {"id": "jlme:supreme_sharpness", "weight": 0.05, "price": 20000},
+      {"id": "jlme:supreme_smite", "weight": 0.08, "price": 20000},
+      {"id": "jlme:supreme_bane_of_arthropods", "weight": 0.08, "price": 20000},
+      {"id": "jlme:advanced_efficiency", "weight": 0.1, "price": 6000},
+      {"id": "jlme:advanced_fortune", "weight": 0.1, "price": 10000},
+      {"id": "jlme:advanced_looting", "weight": 0.1, "price": 10000},
+      {"id": "jlme:advanced_protection", "weight": 0.1, "price": 7500},
+      {"id": "jlme:advanced_power", "weight": 0.15, "price": 6000},
+      {"id": "jlme:advanced_feather_falling", "weight": 0.15, "price": 4000},
+      {"id": "jlme:advanced_blast_protection", "weight": 0.2, "price": 4000},
+      {"id": "jlme:advanced_fire_protection", "weight": 0.2, "price": 4000},
+      {"id": "jlme:advanced_projectile_protection", "weight": 0.2, "price": 4000},
+      {"id": "jlme:advanced_luck_of_the_sea", "weight": 0.15, "price": 4000},
+      {"id": "jlme:advanced_lure", "weight": 0.15, "price": 4000}
+    ],
+    "exclude": []
+  }
+}

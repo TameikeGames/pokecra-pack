@@ -1,0 +1,11 @@
+{
+  "__comment": "ダンジョンのツボ。胴・肩・首・口の4段。絵は tools/gen_safari_props.ps1",
+  "parent": "block/block",
+  "textures": { "particle": "kubejs:block/safari_pot_side", "s": "kubejs:block/safari_pot_side", "t": "kubejs:block/safari_pot_top" },
+  "elements": [
+    { "from": [3, 0, 3], "to": [13, 10, 13], "faces": { "north": { "uv": [0, 0, 10, 10], "texture": "#s" }, "south": { "uv": [0, 0, 10, 10], "texture": "#s" }, "east": { "uv": [0, 0, 10, 10], "texture": "#s" }, "west": { "uv": [0, 0, 10, 10], "texture": "#s" }, "up": { "uv": [10, 10, 16, 16], "texture": "#s" }, "down": { "uv": [10, 10, 16, 16], "texture": "#s" } } },
+    { "from": [4, 10, 4], "to": [12, 12, 12], "faces": { "north": { "uv": [0, 10, 8, 12], "texture": "#s" }, "south": { "uv": [0, 10, 8, 12], "texture": "#s" }, "east": { "uv": [0, 10, 8, 12], "texture": "#s" }, "west": { "uv": [0, 10, 8, 12], "texture": "#s" }, "up": { "uv": [10, 10, 16, 16], "texture": "#s" } } },
+    { "from": [5, 12, 5], "to": [11, 13, 11], "faces": { "north": { "uv": [10, 0, 16, 1], "texture": "#s" }, "south": { "uv": [10, 0, 16, 1], "texture": "#s" }, "east": { "uv": [10, 0, 16, 1], "texture": "#s" }, "west": { "uv": [10, 0, 16, 1], "texture": "#s" } } },
+    { "from": [4, 13, 4], "to": [12, 15, 12], "faces": { "north": { "uv": [0, 12, 8, 14], "texture": "#s" }, "south": { "uv": [0, 12, 8, 14], "texture": "#s" }, "east": { "uv": [0, 12, 8, 14], "texture": "#s" }, "west": { "uv": [0, 12, 8, 14], "texture": "#s" }, "up": { "uv": [0, 0, 16, 16], "texture": "#t" }, "down": { "uv": [10, 10, 16, 16], "texture": "#s" } } }
+  ]
+}

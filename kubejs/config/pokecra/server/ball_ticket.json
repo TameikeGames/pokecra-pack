@@ -1,0 +1,34 @@
+{
+  "_説明": {
+    "BT": "ボールチケット（右クリックでボールが出る）。masterChance = マスターボールが出る確率（0.005 = 0.5%）。1枚で出るのは1個。balls = 出るボール [ID, 名前]（重みはすべて同じ）。dropCount = ドロップで出るチケットの枚数 [最小,最大]（エリア2まで。pixelmon_level_rewards.json の ball の枠）"
+  },
+  "BT": {
+    "masterChance": 0.005,
+    "dropCount": [1, 2],
+    "master": ["pixelmon:poke_ball[pixelmon:poke_ball=master_ball]", "マスターボール"],
+    "balls": [
+      ["pixelmon:poke_ball[pixelmon:poke_ball=poke_ball]", "モンスターボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=great_ball]", "スーパーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ultra_ball]", "ハイパーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=heavy_ball]", "ヘビーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=dusk_ball]", "ダークボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=lure_ball]", "ルアーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=friend_ball]", "フレンドボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=luxury_ball]", "ゴージャスボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=net_ball]", "ネットボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=level_ball]", "レベルボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=nest_ball]", "ネストボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=safari_ball]", "サファリボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=premier_ball]", "プレミアボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=quick_ball]", "クイックボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_poke_ball]", "古代のモンスターボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_great_ball]", "古代のスーパーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=ancient_ultra_ball]", "古代のハイパーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=timer_ball]", "タイマーボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=repeat_ball]", "リピートボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=moon_ball]", "ムーンボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=love_ball]", "ラブボール"],
+      ["pixelmon:poke_ball[pixelmon:poke_ball=fast_ball]", "スピードボール"]
+    ]
+  }
+}

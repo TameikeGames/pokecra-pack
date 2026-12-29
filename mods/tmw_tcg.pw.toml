@@ -1,0 +1,8 @@
+name = "TMW TCG"
+filename = "tmw_tcg-neoforge-1.21.1-0.1.0-SNAPSHOT-fix13.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/tmw_tcg-neoforge-1.21.1-0.1.0-SNAPSHOT-fix13.jar"
+hash-format = "sha512"
+hash = "6471425c4d3fa10c9ebbaebaa71b48b3fa1339a734d886ea218d230acaa3fb6663e450117deca3c35928db1643d0c443f27a7990eb4548da759daeb58ee5a21e"

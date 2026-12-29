@@ -1,0 +1,12 @@
+{
+  "_説明": "水槽（2026-12-08）。capS / capL＝水槽S・Lに入る魚の数。bigOnlyL＝大きくて水槽Lにしか入らない魚。legends＝Stardew Fishing の伝説の魚を入れられるか（入れられるのは水槽Lだけ）。swimEvery＝魚が動きを変える間隔（tick）。nearLimit＝まわり24ブロックの中に泳がせておける魚の数の上限（重くならないように）。sparkle＝金サイズの魚が入っている水槽に舞う金色の粒。every＝何tickごとに出すか、count＝1回に出す粒の数、color＝色（赤・緑・青を 0〜1 で）、scale＝粒の大きさ",
+  "FISH_TANK": {
+    "capS": 1,
+    "capL": 1,
+    "bigOnlyL": ["kubejs:fish_arowana", "kubejs:fish_unagi", "kubejs:fish_hoshiei", "kubejs:fish_nushi", "kubejs:fish_piraruku", "kubejs:fish_coelacanth"],
+    "legends": true,
+    "swimEvery": 80,
+    "nearLimit": 40,
+    "sparkle": { "enabled": true, "every": 6, "count": 3, "color": [1.0, 0.82, 0.25], "scale": 0.8 }
+  }
+}

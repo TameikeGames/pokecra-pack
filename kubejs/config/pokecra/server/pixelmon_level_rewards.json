@@ -1,0 +1,91 @@
+{
+  "_説明": {
+    "PLR": "ポケモンを倒したときの報酬（2026-12-12 作り直し）。partyBonus2/3 = 2人・3人以上のパーティでドロップ率に掛ける倍率。levelBands = コインだけ、倒したポケモンのレベル帯ごとの確率（上から順に minLevel 以上なら使う。gold/iron/copper が null ならそのコインは出ない。chance の確率で min〜max 枚。金→鉄→銅の順に1種類だけ）。hatBagWeights = 帽子袋のレアリティ（合計100）。assistTicketChance = パーティ仲間ごとのチケットのおこぼれ（コインのおこぼれは廃止）、sharedRareChance = コイン以外のアイテムが出た時に、範囲内のパーティ全員に同じものが渡る確率。",
+    "drop": "アイテムのドロップ。1体倒すごとに、いるエリアの rate（%）で1回だけ抽選に当たり、当たったら groups の重みで種類（ball=ボールチケット（個数は ball_ticket.json の dropCount）/ common〜legend=チケット等のレアリティ / card=捕獲カード）を1つ選び、その中の表から重みで1つ選ぶ。ボールが出るのはエリア2まで（エリア3・4は groups に ball がない）。資源ワールドの外では何も出ない。敵モブ（資源ワールドの敵対モブ）とポケモンで同じ表を使う（ポケモンは PLR.drop、敵モブは coin_drops.js から plrRollDrop を呼ぶ）。champMult = エリートの敵モブのときに rate に掛ける倍率（ランク1〜4）。areas は エリア0,1,2… の順。",
+    "lists": "レアリティごとの表 [ID, 名前, 重み, 省略可: mob=敵モブだけ / pokemon=ポケモンだけ]（夢のカケラは敵モブ、ポケソウルはポケモンだけ）。#tm_ticket = 技マシンチケット（第1〜9世代からさらに抽選）、帽子袋はレアリティごとに別の行（コモン=common、アンコモン=uncommon、レア=rare、エピック=super。2026-12-12）。レアリティ：common=家具・装飾品・人形 / uncommon=武器・技マシン・進化アイテム・バトルアイテム / rare=採掘許可証・モブファーム本体・強化 / super=ダンジョン入場券・上武器・ポケソウル・アーティファクトチケット / legend=パラドックス引換券・色違い引換券",
+    "areas.ball": "ボールの枠はボールチケットが出る（ball_ticket.json）。エリア3・4は groups に ball がない",
+    "areas.cards": "捕獲カードパックの表 [パックのキー, 重み]（uncommon / rare。レジェンダリーは出ない。中身は card_packs.json）"
+  },
+  "PLR": {
+    "partyBonus2": 1.15,
+    "partyBonus3": 1.2,
+    "levelBands": [
+      { "minLevel": 60, "gold": { "chance": 0.06, "min": 1, "max": 1 }, "iron": { "chance": 0.3, "min": 1, "max": 3 }, "copper": { "chance": 1, "min": 3, "max": 9 } },
+      { "minLevel": 40, "gold": { "chance": 0.02, "min": 1, "max": 1 }, "iron": { "chance": 0.15, "min": 1, "max": 3 }, "copper": { "chance": 0.8, "min": 2, "max": 6 } },
+      { "minLevel": 20, "gold": null, "iron": { "chance": 0.15, "min": 1, "max": 2 }, "copper": { "chance": 0.6, "min": 2, "max": 4 } },
+      { "minLevel": 0, "gold": null, "iron": null, "copper": { "chance": 0.35, "min": 1, "max": 3 } }
+    ],
+    "hatBagWeights": { "common": 60, "uncommon": 28, "rare": 10, "epic": 2 },
+    "assistTicketChance": 0.3,
+    "sharedRareChance": 0.2,
+    "drop": {
+      "champMult": { "1": 1.5, "2": 2, "3": 3, "4": 4 },
+      "mobRare": [
+        ["lantern_rush:permit", "採掘許可証", 45],
+        ["kubejs:mobfarm_base_ticket", "モブファーム本体チケット", 15],
+        ["kubejs:mobfarm_upgrade_ticket", "モブファーム強化チケット", 40],
+        ["simplehats:hatbag_rare", "レアの帽子袋", 5]
+      ],
+      "lists": {
+        "common": [
+          ["kubejs:furniture_ticket", "家具チケット", 40],
+          ["kubejs:cosmetic_ticket", "装飾品チケット", 40],
+          ["kubejs:doll_ticket", "人形チケット", 40],
+          ["simplehats:hatbag_common", "コモンの帽子袋", 6]
+        ],
+        "uncommon": [
+          ["kubejs:weapon_ticket", "武器チケット", 25],
+          ["#tm_ticket", "技マシンチケット", 40],
+          ["kubejs:evolution_item_ticket", "進化アイテムチケット", 15],
+          ["kubejs:battle_item_ticket", "バトルアイテムチケット", 15],
+          ["simplehats:hatbag_uncommon", "アンコモンの帽子袋", 6]
+        ],
+        "rare": [
+          ["lantern_rush:permit", "採掘許可証", 40],
+          ["kubejs:mobfarm_base_ticket", "モブファーム本体チケット", 30],
+          ["kubejs:mobfarm_upgrade_ticket", "モブファーム強化チケット", 30],
+          ["simplehats:hatbag_rare", "レアの帽子袋", 5]
+        ],
+        "super": [
+          ["kubejs:safari_ticket", "ダンジョン入場券", 30],
+          ["kubejs:premium_weapon_ticket", "上武器チケット", 25],
+          ["kubejs:poke_soul", "ポケソウル", 45, "pokemon"],
+          ["kubejs:dream_shard", "夢のカケラ", 45, "mob"],
+          ["kubejs:artifact_ticket", "アーティファクトチケット", 20],
+          ["simplehats:hatbag_epic", "エピックの帽子袋", 8]
+        ],
+        "legend": [
+          ["kubejs:paradox_voucher", "パラドックス引換券", 1],
+          ["kubejs:shiny_pokemon_ticket", "色違いポケモン引換券", 1]
+        ]
+      },
+      "areas": [
+        {
+          "rate": 7.2,
+          "groups": { "ball": 546, "common": 126, "card": 28, "rare": 20 },
+          "cards": [["uncommon", 100]]
+        },
+        {
+          "rate": 8.4,
+          "groups": { "ball": 576, "common": 112, "uncommon": 80, "card": 32, "rare": 40 },
+          "cards": [["uncommon", 90], ["rare", 10]]
+        },
+        {
+          "rate": 8.4,
+          "groups": { "ball": 440, "common": 80, "uncommon": 120, "rare": 120, "card": 80 },
+          "cards": [["uncommon", 70], ["rare", 30]]
+        },
+        {
+          "rate": 8.6,
+          "groups": { "uncommon": 2933, "rare": 3534, "card": 1733, "super": 400 },
+          "cards": [["uncommon", 40], ["rare", 60]]
+        },
+        {
+          "rate": 10.8,
+          "groups": { "uncommon": 2895, "rare": 4484, "card": 2368, "super": 1053 },
+          "cards": [["uncommon", 20], ["rare", 80]]
+        }
+      ]
+    }
+  }
+}

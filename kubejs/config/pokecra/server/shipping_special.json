@@ -1,0 +1,9 @@
+{
+  "_説明": {
+    "SHIPSP_VALUE": "カード1枚のポイント。SHIPSP_UNIT ポイントで夢のカケラ1個"
+  },
+  "SHIPSP_CARD": "easy_mob_farm:mob_capture_card",
+  "SHIPSP_SHARD": "kubejs:dream_shard",
+  "SHIPSP_VALUE": { "c": 1, "b": 2, "a": 4 },
+  "SHIPSP_UNIT": 4
+}

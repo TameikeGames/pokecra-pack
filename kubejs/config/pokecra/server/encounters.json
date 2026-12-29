@@ -1,0 +1,206 @@
+{
+  "_説明": {
+    "しくみ": "資源ワールド（危険度エリアの対象のワールド）で、エリア minArea 以上にいる人の近くで、ときどきなにかが起きる。エリアごとの数字は [エリア0, エリア1, エリア2, エリア3, エリア4] の順",
+    "avgSec": "1人あたり、平均して何秒に1回起きるか（資源ワールドの対象エリアにいる時間だけ数える）。決まった間隔ではなく、すぐ次が来ることも、長く来ないこともある（2026-12-09）。minGapSec=前の遭遇から最低これだけ空ける、maxGapSec=どんなに運が悪くてもこの秒数で次が来る",
+    "events": "起きる内容。weight=出やすさ、minArea=このエリアから出る、maxArea=このエリアまで出る（書かなければいちばん奥まで）。チケット名の3つ目の数字は出やすさ。エリア4は危険すぎて人が立ち入らないので、三姉妹とチケット屋は maxArea 3",
+    "gamble": "運試し屋（NPC）。話しかけると［左の箱］［右の箱］が出て、どちらか一方が当たり。winChance=当たる確率（0.5=半々）、relic=当たった時の未鑑定の遺物の個数。1人1回。range=この近さにいないと選べない",
+    "smith": "旅の鍛冶屋（NPC）。物を手に持って話しかけると、その物の耐久が最大耐久の ratio ぶん戻る（0.3=30%）。1人1回。傷んでいない物・耐久のない物では回数は減らない",
+    "zakka": "旅の雑貨屋（NPC）。飾り（startup_scripts/relic_decor.js の zakka_*）を、price 枚の coin で、items の中からランダムで1つ売る（何が出るかは買うまでわからない）。1人1回。items=[アイテムID, 名前, 出やすさ]",
+    "tmman": "わざマシンおじさん（NPC）。わざマシンを2つ持っていて（世代はばらばら・中身はランダム）、好きなほうを1つくれる。1人1回",
+    "pokemon": "ポケモンが近くに現れる。rareChance の確率で rare（めずらしい）から、外れたら common（ハズレ）から1匹（Pixelmon の英語名）。レベルは、そのエリアの上限から lvlDown までの間。shiny=色違いになる確率（ハズレでも色違いはありうる）。dist=出る場所までの距離",
+    "coinrain": "コインの雨。radius=降る広さ、iron=鉄コインの枚数 [最小,最大]、gold=金コインの枚数（小数は確率）。地面に落ちるので、だれでも拾える",
+    "ambush": "伏兵。count=いっきに湧く敵モブの数 [最小,最大]、dist=起きた人から何ブロックの所に湧くか、eliteChance=1体ごとにエリート（アンコモンかレア）になる確率、mobs=湧くモブ（同じ名前を何回も書くと出やすくなる）",
+    "goldchest": "金のたからウサギ（めったに出ない）。書き方は chest と同じ。rabbitType=ウサギの色（2=金色）。ticket=倒した人に tickets のどれかが出る確率。倒すと全体にお知らせ",
+    "npcLifeSec": "遭遇した NPC が消えるまでの秒数",
+    "nearRange": "報酬がもらえる・知らせが届く「近く」の広さ（ブロック）。leaveRange=全員がこれより離れると、襲撃・裂け目は失敗",
+    "chest": "逃げる宝箱モブ。lifeSec 秒で逃げる。iron/gold=倒した人のコイン [最小,最大]、relic=未鑑定の遺物の個数（小数は確率。1.5=1個＋50%でもう1個）",
+    "star": "流れ星。dist=落ちる場所までの距離 [最小,最大]、relic=落ちている遺物の個数",
+    "raid": "小さな襲撃。count=敵の数、elite=そのうちエリートにする数、limitSec=この秒数で倒しきれないと失敗。報酬は、襲撃が起きた人と、その人と同じパーティで「パーティの範囲」（モブ討伐と同じ。coin_drops.json の partyRange）にいる人に。パーティでない人は近くにいてももらえない",
+    "rift": "異界の裂け目。waves 回の波をしのぐ。restSec=波の間の休み。relic/gold=報酬、bonus=おまけ（bonusTickets のどれか）が出る確率、rare=レア（rareTickets のどれか）が出る確率。報酬は襲撃と同じで、起きた人と、その人のパーティの範囲にいる同じパーティの人に",
+    "sisters": "星降り三姉妹。同じ人からは1日1回、ふしぎなおくりもの（中身はショップのふしぎなおくりものと同じ）",
+    "shop": "チケット屋。kinds=1回に並ぶ種類の数 [最小,最大]。items=[並び始めるエリア, アイテムID, 名前, 支払うコインのID, 枚数, 出やすさ]。在庫は全部1個ずつ。#tm_ticket は技マシンチケット（世代はランダム）"
+  },
+  "ENC": {
+    "enabled": true,
+    "avgSec": 420,
+    "minGapSec": 60,
+    "maxGapSec": 1200,
+    "minArea": 1,
+    "npcLifeSec": 180,
+    "nearRange": 24,
+    "leaveRange": 48,
+    "events": [
+      { "id": "chest",     "weight": 20, "minArea": 1 },
+      { "id": "star",      "weight": 17, "minArea": 2 },
+      { "id": "ambush",    "weight": 15, "minArea": 1 },
+      { "id": "tmman",     "weight": 13, "minArea": 1, "maxArea": 3 },
+      { "id": "gamble",    "weight": 12, "minArea": 1, "maxArea": 3 },
+      { "id": "raid",      "weight": 11, "minArea": 2 },
+      { "id": "rift",      "weight": 10, "minArea": 2 },
+      { "id": "pokemon",   "weight": 9,  "minArea": 1 },
+      { "id": "coinrain",  "weight": 8,  "minArea": 1 },
+      { "id": "sister",    "weight": 7,  "minArea": 1, "maxArea": 3 },
+      { "id": "zakka",     "weight": 6,  "minArea": 1, "maxArea": 3 },
+      { "id": "smith",     "weight": 5,  "minArea": 1, "maxArea": 3 },
+      { "id": "shop",      "weight": 4,  "minArea": 1, "maxArea": 3 },
+      { "id": "goldchest", "weight": 2,  "minArea": 3 }
+    ],    "gamble": {
+      "name": "運試し屋",
+      "skin": "pixelmon:textures/npc/battle/leader_gym_ghost_1.png",
+      "slim": false,
+      "range": 10,
+      "winChance": 0.5,
+      "relic": [0, 2, 2, 4, 4],
+      "talk": "さあさあ運試し。箱は2つ、当たりは1つ。右か、左か、選びな。",
+      "talkWin": "おっ、ツイてるねぇ。持っていきな。",
+      "talkLose": "ざんねん、ハズレだ。また会えたらな。",
+      "talkDone": "1人1回きりだよ。また会えたらな。"
+    },
+    "smith": {
+      "name": "旅の鍛冶屋",
+      "skin": "pixelmon:textures/npc/battle/trainer_gym_steel_2.png",
+      "slim": false,
+      "ratio": 0.3,
+      "talk": "よし、直しておいたぞ。大事に使えよ。",
+      "talkNoItem": "直してほしい道具か防具を、手に持って話しかけてくれ。",
+      "talkFull": "それは傷んでないな。直したい物を手に持ってくれ。",
+      "talkDone": "1人1つまでだ。また会えたらな。"
+    },
+    "zakka": {
+      "name": "旅の雑貨屋",
+      "skin": "pixelmon:textures/npc/utility/hairdresser_dandy.png",
+      "slim": false,
+      "range": 10,
+      "coin": "lightmanscurrency:coin_emerald",
+      "price": 1,
+      "talk": "やあ、旅の雑貨屋だよ。あちこちの地方で集めた飾りを売っているんだ。何が出るかはお楽しみ。1つだけ、どうだい？",
+      "talkBuy": "まいどあり！ 大事に飾っておくれ。",
+      "talkPoor": "おや、エメラルドコインが足りないようだね。",
+      "talkDone": "1人1つまでなんだ。また旅の途中で会おう。",
+      "items": [
+        ["kubejs:zakka_ball_clock", "ボールの置き時計", 12],
+        ["kubejs:zakka_candy_jar", "ふしぎなアメのびん", 12],
+        ["kubejs:zakka_berry_basket", "きのみのかご", 12],
+        ["kubejs:zakka_egg_incubator", "タマゴのふ化器", 12],
+        ["kubejs:zakka_hourglass", "アンティークの砂時計", 12],
+        ["kubejs:zakka_gramophone", "古い蓄音機", 9],
+        ["kubejs:zakka_pokedex", "古い型の図鑑", 9],
+        ["kubejs:zakka_badge_case", "ジムバッジのケース", 9],
+        ["kubejs:zakka_heal_machine", "回復マシンの模型", 9],
+        ["kubejs:zakka_ball_shelf", "ボールのコレクション台", 4]
+      ]
+    },
+    "tmman": {
+      "name": "わざマシンおじさん",
+      "skin": "pixelmon:textures/npc/battle/trainer_gym_ground_3.png",
+      "slim": false,
+      "range": 10,
+      "talk": "わしはわざマシンおじさん。今日は2つ持っておる。好きなほうをやろう。",
+      "talkGive": "うむ、大事に使うんじゃぞ。",
+      "talkDone": "1人1つじゃ。また会えたらな。"
+    },
+    "pokemon": {
+      "dist": [6, 12],
+      "lvlDown": 5,
+      "shiny": [0, 0.02, 0.03, 0.05, 0.08],
+      "rareChance": [0, 0.4, 0.45, 0.5, 0.6],
+      "rare": ["Dratini", "Larvitar", "Bagon", "Beldum", "Gible", "Deino", "Goomy", "Dreepy", "Axew", "Riolu", "Eevee", "Lapras", "Snorlax", "Togepi", "Zorua", "Mimikyu", "Rotom", "Larvesta", "Ralts", "Scyther", "Absol"],
+      "common": ["Magikarp", "Bidoof", "Rattata", "Pidgey", "Zubat", "Caterpie", "Weedle", "Wurmple", "Geodude", "Trubbish", "Zigzagoon", "Sentret", "Patrat", "Wooper", "Psyduck"]
+    },
+    "goldchest": {
+      "type": "minecraft:rabbit",
+      "name": "金のたからウサギ",
+      "rabbitType": 2,
+      "hp": 40,
+      "speed": 0.8,
+      "lifeSec": 60,
+      "iron": [[0, 0], [12, 20], [16, 28], [22, 36], [30, 48]],
+      "gold": [[0, 0], [3, 5], [4, 7], [6, 10], [8, 14]],
+      "relic": [0, 4, 6, 8, 10],
+      "ticket": [0, 0.3, 0.4, 0.5, 0.7],
+      "tickets": [["#tm_ticket", "技マシンチケット", 30], ["kubejs:weapon_ticket", "武器チケット", 30], ["kubejs:evolution_item_ticket", "進化アイテムチケット", 20], ["kubejs:premium_weapon_ticket", "上武器チケット", 10], ["kubejs:artifact_ticket", "アーティファクトチケット", 10]]
+    },
+    "coinrain": {
+      "radius": 4,
+      "iron": [[0, 0], [4, 8], [6, 12], [9, 16], [12, 22]],
+      "gold": [0, 0.2, 0.5, 1, 1.5]
+    },
+    "ambush": {
+      "mobs": ["minecraft:zombie", "minecraft:husk", "minecraft:skeleton", "minecraft:stray", "minecraft:spider", "minecraft:zombie", "minecraft:husk"],
+      "count": [5, 8],
+      "dist": [5, 10],
+      "eliteChance": [0, 0.05, 0.08, 0.12, 0.18]
+    },
+    "chest": {
+      "type": "minecraft:rabbit",
+      "name": "たからウサギ",
+      "hp": 30,
+      "speed": 0.5,
+      "lifeSec": 90,
+      "iron": [[0, 0], [3, 6], [5, 9], [7, 12], [10, 16]],
+      "gold": [[0, 0], [0, 1], [1, 2], [1, 3], [2, 4]],
+      "relic": [0, 1, 2, 3, 4]
+    },
+    "star": {
+      "dist": [20, 40],
+      "relic": [0, 2, 2, 4, 4]
+    },
+    "raid": {
+      "mobs": ["minecraft:husk", "minecraft:spider", "minecraft:husk", "minecraft:pillager", "minecraft:vindicator"],
+      "count": [0, 4, 5, 6, 8],
+      "elite": [0, 1, 1, 2, 2],
+      "limitSec": 180,
+      "iron": [[0, 0], [3, 6], [5, 8], [6, 10], [8, 14]],
+      "gold": [[0, 0], [0, 1], [1, 1], [1, 2], [2, 3]],
+      "relic": [0, 1, 2, 2, 3]
+    },
+    "rift": {
+      "mobs": ["minecraft:husk", "minecraft:spider", "minecraft:vindicator", "minecraft:pillager", "minecraft:witch", "minecraft:enderman"],
+      "waves": 3,
+      "restSec": 10,
+      "count": [0, 0, 5, 6, 8],
+      "elite": [0, 0, 1, 2, 3],
+      "limitSec": 150,
+      "relic": [0, 0, 4, 6, 8],
+      "gold": [[0, 0], [0, 0], [1, 2], [2, 3], [3, 5]],
+      "bonus": [0, 0, 0.2, 0.3, 0.4],
+      "rare": [0, 0, 0, 0, 0.05],
+      "bonusTickets": [["#tm_ticket", "技マシンチケット", 1], ["kubejs:weapon_ticket", "武器チケット", 1]],
+      "rareTickets": [["kubejs:premium_weapon_ticket", "上武器チケット", 1], ["kubejs:artifact_ticket", "アーティファクトチケット", 1]]
+    },
+    "sisters": {
+      "group": "星降り三姉妹",
+      "talkDone": "また明日、星の降るころに会いましょう。",
+      "list": [
+        { "id": "akari",  "name": "アカリ", "skin": "pixelmon:textures/npc/battle/trainer_gym_fairy_2.png", "slim": true, "talk": "わたしはアカリ。夜空から、ふしぎなおくりものを届けに来たの。妹たちにも会えたかな？" },
+        { "id": "hikari", "name": "ヒカリ", "skin": "pixelmon:textures/npc/battle/trainer_gym_fairy_3.png", "slim": true, "talk": "ヒカリだよ！ 旅人さん、こんな奥までよく来たね。はい、これあげる！" },
+        { "id": "kirari", "name": "キラリ", "skin": "pixelmon:textures/npc/battle/trainer_gym_fairy_4.png", "slim": true, "talk": "……キラリ。お姉ちゃんたちには、ないしょ。これ、どうぞ。" }
+      ]
+    },
+    "shop": {
+      "name": "チケット屋",
+      "skin": "pixelmon:textures/npc/battle/trainer_gym_steel_2.png",
+      "slim": false,
+      "talk": "いらっしゃい。こんな所まで来る物好きには、いい物を見せてやろう。どれも1個きりだ。",
+      "kinds": [2, 4],
+      "buyRange": 8,
+      "items": [
+        [1, "#tm_ticket", "技マシンチケット", "lightmanscurrency:coin_gold", 5, 100],
+        [1, "kubejs:furniture_ticket", "家具チケット", "lightmanscurrency:coin_gold", 2, 100],
+        [1, "kubejs:doll_ticket", "人形チケット", "lightmanscurrency:coin_gold", 2, 100],
+        [1, "kubejs:cosmetic_ticket", "装飾品チケット", "lightmanscurrency:coin_gold", 2, 100],
+        [2, "kubejs:evolution_item_ticket", "進化アイテムチケット", "lightmanscurrency:coin_gold", 6, 100],
+        [2, "kubejs:battle_item_ticket", "バトルアイテムチケット", "lightmanscurrency:coin_gold", 6, 100],
+        [2, "lantern_rush:permit", "採掘許可証", "lightmanscurrency:coin_gold", 7, 100],
+        [2, "kubejs:safari_ticket", "ダンジョン入場券", "lightmanscurrency:coin_emerald", 8, 100],
+        [2, "kubejs:weapon_ticket", "武器チケット", "lightmanscurrency:coin_gold", 5, 100],
+        [3, "kubejs:artifact_ticket", "アーティファクトチケット", "lightmanscurrency:coin_emerald", 2, 10],
+        [3, "kubejs:premium_weapon_ticket", "上武器チケット", "lightmanscurrency:coin_emerald", 1, 10],
+        [3, "kubejs:mobfarm_base_ticket", "モブファーム本体チケット", "lightmanscurrency:coin_emerald", 3, 10],
+        [3, "kubejs:mobfarm_upgrade_ticket", "モブファーム強化チケット", "lightmanscurrency:coin_emerald", 1, 10],
+        [1, "kubejs:poke_soul", "ポケソウル", "lightmanscurrency:coin_emerald", 1, 1],
+        [1, "kubejs:dream_shard", "夢のカケラ", "lightmanscurrency:coin_emerald", 1, 1]
+      ]
+    }
+  }
+}

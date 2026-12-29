@@ -1,0 +1,32 @@
+[
+  {
+    "id": "49972714-6167-44d1-a88f-6ea0bee9fd4e",
+    "name": "r",
+    "entries": [
+      {
+        "key": "key.lightmanscurrency.open_wallet",
+        "title": "財布を開く"
+      },
+      {
+        "key": "key.backpacked.open_backpack",
+        "title": "Open Backpack"
+      },
+      {
+        "key": "key.ftbchunks.add_waypoint",
+        "title": "ウェイポイントのクイック追加"
+      },
+      {
+        "key": "accessories.key.open_accessories_screen",
+        "title": "Open Accessories Screen"
+      },
+      {
+        "key": "key.journeymap.fullscreen_waypoints",
+        "title": "Waypoint Manager"
+      },
+      {
+        "key": "key.ftbchunks.map",
+        "title": "マップを開く"
+      }
+    ]
+  }
+]

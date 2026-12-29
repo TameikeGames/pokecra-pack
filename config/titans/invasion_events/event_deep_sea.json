@@ -1,0 +1,11 @@
+{
+  "name": "The Deep Sea Week",
+  "enabled": false,
+  "startTimeMillis": 0,
+  "endTimeMillis": 0,
+  "targetInvaders": ["kyogre"],
+  "spawnChanceMultiplier": 5.0,
+  "globalDamageMultiplier": 0.8,
+  "globalWeatherLock": "RAIN",
+  "announcementMessage": "&b[EVENT] The oceans rise! Kyogre sightings have drastically increased."
+}

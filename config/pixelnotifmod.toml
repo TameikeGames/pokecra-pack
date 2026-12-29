@@ -1,0 +1,23 @@
+["Pokemon Notification Settings"]
+	#Enable shiny Pokémon spawn notifications
+	enableShinyNotifications = true
+	#Enable legendary Pokémon spawn notifications
+	enableLegendaryNotifications = true
+	#Enable boss Pokémon spawn notifications
+	enableBossNotifications = true
+	#Enable Ultra Beast spawn notifications
+	enableUltraBeastNotifications = true
+
+["Detection Range Settings"]
+	#Notification detection range (blocks), default is 120 blocks
+	# Default: 120
+	# Range: 10 ~ 500
+	notificationRange = 120
+
+["Special Event Notification Settings"]
+	#Enable Zygarde Cell/Core spawn notifications
+	enableZygardeNotifications = true
+	#Enable Master Ball reward chest notifications
+	enableMasterChestNotifications = false
+	#Enable legendary den spawn notifications
+	enableDenNotifications = true

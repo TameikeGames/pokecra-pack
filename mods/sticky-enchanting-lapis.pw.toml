@@ -1,0 +1,13 @@
+name = "Sticky Enchanting Lapis"
+filename = "stickyenchantinglapis-1.21.1-1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tH1zAs3C/versions/UY3wLKk0/stickyenchantinglapis-1.21.1-1.6.jar"
+hash-format = "sha512"
+hash = "0daf5c75c7ac32a9aff1a6adc2ef8cbb014d234f50380c3ebc02f83594c85e1163fca8c73e7a200924c264eac2cb16130f0d24e26d5eda085518b5edd6934475"
+
+[update]
+[update.modrinth]
+mod-id = "tH1zAs3C"
+version = "UY3wLKk0"

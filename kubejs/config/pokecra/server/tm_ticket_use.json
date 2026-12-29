@@ -1,0 +1,16 @@
+{
+  "_説明": {
+    "KJS_TM_TICKET_POOLS": "世代 → 抽選プール [アイテムID, 最小番号, 最大番号]"
+  },
+  "KJS_TM_TICKET_POOLS": {
+    "1": [["pixelmon:tm_gen1", 1, 50]],
+    "2": [["pixelmon:tm_gen2", 1, 50]],
+    "3": [["pixelmon:tm_gen3", 1, 50]],
+    "4": [["pixelmon:tm_gen4", 1, 92]],
+    "5": [["pixelmon:tm_gen5", 1, 95]],
+    "6": [["pixelmon:tm_gen6", 1, 101]],
+    "7": [["pixelmon:tm_gen7", 1, 100]],
+    "8": [["pixelmon:tm_gen8", 0, 99], ["pixelmon:tr_gen8", 0, 99]],
+    "9": [["pixelmon:tm_gen9", 1, 229]]
+  }
+}

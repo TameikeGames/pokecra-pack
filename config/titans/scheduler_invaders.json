@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "minIntervalMinutes": 60,
+  "maxIntervalMinutes": 180,
+  "spawnChance": 0.5,
+  "whitelistInvaders": [],
+  "blacklistInvaders": [],
+  "scaleChanceWithPanic": true,
+  "announceNextAttempt": false
+}

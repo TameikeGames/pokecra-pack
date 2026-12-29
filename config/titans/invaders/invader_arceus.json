@@ -1,0 +1,82 @@
+{
+  "name": "Divine Invader Arceus",
+  "species": "arceus",
+  "palette": "shiny",
+  "form": "none",
+  "teleportable": true,
+  "teleportPos": { "world": "minecraft:overworld", "x": 0.0, "y": 250.0, "z": 0.0, "yaw": 0.0, "pitch": 0.0 },
+  "maxPlayer": 100,
+  "bossDespawn": 60,
+  "playerJoinCooldown": 0,
+  "maxJoinDistance": 500,
+  "xpPerDmg": 5.0,
+  "lastHitXp": 1000,
+  "topDamageXp": 2500,
+  "requireRank": false,
+  "levelCap": 500,
+  "raiseToLevelCap": true,
+  "bossStats": {
+    "growth": 400,
+    "level": 300,
+    "hp": 500000,
+    "attack": 500, "defence": 500, "speed": 500, "specialAttack": 500, "specialDefence": 500,
+    "ability": "Multitype",
+    "shieldNumber": 3,
+    "shieldRandom": false,
+    "shields": [
+      { "hpThreshold": 90, "type": "Divine", "multiplier": 0.05, "breakable": false }
+    ],
+    "moves": ["Judgment", "Recover", "Extreme Speed", "Cosmic Power"]
+  },
+  "useRewardTiers": false,
+  "hidePokemons": true,
+  "kickOnDynamax": true,
+  "rewardList": [
+    {
+      "condition": "LAST_HIT",
+      "rewards": [{ "probability": 100.0, "commands": ["give {player} nether_star 1"] }]
+    }
+  ],
+  "banPokemons": ["Rayquaza", "Mewtwo", "Giratina", "Dialga", "Palkia"],
+  "banHeldItems": ["focus_sash", "focus_band", "air_balloon"],
+  "fee": { "enabled": true, "amount": 10000 },
+  "cooldown": { "enabled": false },
+  "spawnConditions": [
+    { "id": "defeat_1_boss", "type": "DEFEAT", "target": "BOSS", "chance": 10.0 }
+  ],
+  "atmosphere": {
+    "weather": "CLEAR",
+    "time": "DAY",
+    "spawnSound": "minecraft:entity.evoker.prepare_summon",
+    "victorySound": "minecraft:ui.toast.challenge_complete",
+    "failureSound": "minecraft:entity.lightning_bolt.thunder"
+  },
+  "scaling": { "enabled": true, "hpPerPlayer": 50000, "statsPerPlayer": 0.1 },
+  "announcements": {
+    "enableChat": true,
+    "enableTitle": true,
+    "chat": [
+      "&4&l&m-----------------------------------------",
+      "&c&l[EMERGENCY] &fThe creator has deemed this world unworthy!",
+      "&f&lDivine Invader Arceus &7has appeared to reset the balance!",
+      "&cFailure to defeat it will result in a divine era of scarcity.",
+      "&4&l&m-----------------------------------------"
+    ],
+    "title": { "main": "&f&lDIVINE JUDGMENT", "sub": "&cArceus has descended!" }
+  },
+  "punishment": {
+    "enabled": true,
+    "thresholdPercent": 0,
+    "durationMinutes": 180,
+    "activePunishments": ["REDUCED_EXP_GAIN", "LOWERED_SELL_PRICES", "NO_LEGENDARY_SPAWNS", "BLOCKED_EVOLUTION", "GLOBAL_MINING_FATIGUE"],
+    "expMultiplier": 0.1,
+    "sellPriceMultiplier": 0.1,
+    "legendarySpawnMultiplier": 0.0
+  },
+  "defenseRewards": {
+    "enabled": true,
+    "expMultiplier": 4.0,
+    "sellPriceMultiplier": 3.0,
+    "catchRateMultiplier": 5.0
+  }
+}

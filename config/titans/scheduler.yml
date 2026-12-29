@@ -1,0 +1,12 @@
+enabled: false
+interval_minutes: 20.5
+
+bosses:
+  - id: "example_togedemaru"
+    chance: 30.0
+  - id: "example_rayquaza"
+    chance: 10.0
+  - id: "example_metagross"
+    chance: 25.0
+  - id: "example_gyarados"
+    chance: 35.0

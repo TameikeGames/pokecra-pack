@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/relic_decor/relic_decor_candlestick" },
+    "facing=east": { "model": "kubejs:block/relic_decor/relic_decor_candlestick", "y": 90 },
+    "facing=south": { "model": "kubejs:block/relic_decor/relic_decor_candlestick", "y": 180 },
+    "facing=west": { "model": "kubejs:block/relic_decor/relic_decor_candlestick", "y": 270 }
+  }
+}

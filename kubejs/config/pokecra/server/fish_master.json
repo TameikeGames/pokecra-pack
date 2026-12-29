@@ -1,0 +1,18 @@
+{
+  "_説明": "釣りマスター（釣り小屋の NPC）。2026-12-08。name＝名前、skin＝見た目（Pixelmon の NPC のテクスチャ）、slim＝細い腕の体型か、range＝この距離より近くにいないと売り買いできない。goldReward＝金サイズの魚1匹と交換するもの [アイテムID, 個数, 名前]。rainbowReward / talkRainbow＝虹サイズの魚の分（2026-12-09）。魚の買い取りの値段は出荷箱と同じ（tools/gen_pokecra_fish.ps1 の値段。銀サイズは fish_size.json の silverPrice 倍）。talk◯◯＝セリフ",
+  "FISH_MASTER": {
+    "name": "釣りマスターのウシオ",
+    "skin": "pixelmon:textures/steve/oldfisherman.png",
+    "slim": false,
+    "range": 8,
+    "goldReward": [["kubejs:dream_shard", 1, "夢のカケラ"]],
+    "rainbowReward": [["kubejs:dream_shard", 3, "夢のカケラ"]],
+    "talkRainbow": "な、なんと……虹色に光っとる！ 長年釣りをしてきたが、こんな魚は初めて見た。とっておきを奮発しよう！",
+    "talkSell": "おう、いい魚を持っとるな。その場で買い取ってやるぞ。",
+    "talkSold": "まいど！ また釣れたら持ってこい。",
+    "talkNothing": "魚を釣ったら持ってこい。出荷箱と同じ値段で、その場で買い取ってやる。金サイズの大物なら、とっておきと交換だ。",
+    "talkGold": "おお……！ こいつは金サイズじゃないか。わしに譲ってくれるなら、とっておきをやろう。",
+    "talkHoldGold": "金サイズの魚は、手に持ってわしに見せてくれ。とっておきと交換してやる。",
+    "talkGoldDone": "いい魚だ……大事に飾らせてもらうぞ。ほれ、約束のものだ。"
+  }
+}

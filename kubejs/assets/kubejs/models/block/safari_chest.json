@@ -1,0 +1,10 @@
+{
+  "__comment": "ダンジョンの宝箱。胴・ふた・錠前（北向きが正面）。絵は tools/gen_safari_props.ps1",
+  "parent": "block/block",
+  "textures": { "particle": "kubejs:block/safari_chest", "c": "kubejs:block/safari_chest" },
+  "elements": [
+    { "from": [1, 0, 2], "to": [15, 10, 14], "faces": { "north": { "uv": [0, 0, 7, 5], "texture": "#c" }, "south": { "uv": [0, 0, 7, 5], "texture": "#c" }, "east": { "uv": [7, 0, 13, 5], "texture": "#c" }, "west": { "uv": [7, 0, 13, 5], "texture": "#c" }, "down": { "uv": [0, 7, 7, 13], "texture": "#c" } } },
+    { "from": [1, 10, 2], "to": [15, 14, 14], "faces": { "north": { "uv": [0, 5, 7, 7], "texture": "#c" }, "south": { "uv": [0, 5, 7, 7], "texture": "#c" }, "east": { "uv": [7, 5, 13, 7], "texture": "#c" }, "west": { "uv": [7, 5, 13, 7], "texture": "#c" }, "up": { "uv": [0, 7, 7, 13], "texture": "#c" } } },
+    { "from": [7, 7, 1], "to": [9, 11, 2], "faces": { "north": { "uv": [13, 0, 14, 2], "texture": "#c" }, "east": { "uv": [13, 0, 13.25, 2], "texture": "#c" }, "west": { "uv": [13, 0, 13.25, 2], "texture": "#c" }, "up": { "uv": [13, 0, 14, 0.25], "texture": "#c" }, "down": { "uv": [13, 1.75, 14, 2], "texture": "#c" } } }
+  ]
+}

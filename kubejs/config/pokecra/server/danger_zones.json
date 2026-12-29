@@ -1,0 +1,309 @@
+{
+  "_説明": {
+    "しくみ": "資源ワールドの中心からの距離でエリア0〜4に分ける。奥ほど敵モブが強くなり、野生ポケモンのレベル上限・コイン・宝箱のコインが上がる。敵の強さは湧いた時に1回だけ決める",
+    "enabled": "DZ に \"enabled\": false を書くと、エリアの仕組みがまるごと止まる（ふだんは書かなくてよい）",
+    "dims": "対象のワールド（ディメンションID）。resouce_world はつづり違いだが、本番のワールドがこの名前なので、次のワイプまで消さない（2026-12-25 運営決定）",
+    "otherDims": "資源ワールドのほかに、エリアを付けるワールド（ネザー・エンド）。maxDist＝エリア0〜3の外側の境目（4つ）。center＝中心。needCaught＝入るのに要る図鑑の捕獲数（0で制限なし。1度満たせばずっと入れる）。敵の強さ・関門・ポケモンの上限は areas と共通。コインの上乗せ・宝箱・遺物・追加の抽選などの報酬は、資源ワールドと同じ表で付く。敵の落とし物は消さない（コインに替えるのは資源ワールドだけ）。ぬしと遭遇は資源ワールドだけ。chestRate＝そのワールドの宝箱の、コインの上乗せ分と遺物の確率に掛ける数（書かなければ1）",
+    "grandfather": "true なら、前にネザー・エンドへ入ったことがある人は、図鑑の数が足りなくても入れる（進捗で見分ける。はじめてのログインで1回だけ）",
+    "center": "中心の [X, Z]。ゲーム内で /dangerzone center を打つと、その場所が中心になる（こちらが優先。/dangerzone center reset で元に戻る）",
+    "areas": "内側から順に書く。maxDist=中心からその距離まで（最後のエリアは null＝それより外ぜんぶ）。pokeMax=野生ポケモンのレベル上限。hp/atk=敵モブの体力・攻撃の倍率。speed=速さに足す割合（0.05=+5%）。armorChance=防具を着てくる確率。armorPiece=着てくる時に各部位（頭・胴・脚・足）を着る確率。armorMaterials=素材の出やすさ。coin=敵モブを倒した時のコインの倍率。chestCoin=宝箱のコインの倍率。deathDura=デスした時に減る耐久（最大耐久に対する割合。0.2=20%）。shinyMult=色違いの出やすさの倍率。color=エリア名の色",
+    "armorMobs": "防具を着せるモブ",
+    "pokeLowBias": "野生ポケモンのレベルを決め直す時、低いレベルの出やすさ。1=どれも同じ、大きいほど低い方に寄る",
+    "pokeClampDown": "true なら、エリアの上限より高いレベルで湧いたポケモンを上限まで下げる",
+    "pokeSkipLegendary": "true なら、伝説・幻のポケモンのレベルは変えない",
+    "pokeSweepSec": "この秒数ごとに資源ワールドの野生ポケモンを見回り、今いるエリアの上限より高ければ上限まで下げる（奥のエリアから来たポケモンなど。pokeClampDown が true の時だけ。0 ならやらない）。pokeSweepLog＝下げた時にサーバーログへ書くか",
+    "shinyBase": "色違いの元の確率（Pixelmon の shiny-rate と同じ数にする）",
+    "elite": "エリア（areas の中の elite）ごとの、エリートモブ（Mob Champions）になる確率（%）。[アンコモン, レア, エピック, レジェンダリー]。Mob Champions の設定（config/mobchampions-common.toml）の重みは 0 にしてあり、エリートにするかどうかはここだけで決まる",
+    "eliteOther": "資源ワールド以外（ネザー・エンドなど）でエリートになる確率（%）。前と同じ",
+    "eliteMobs": "エリートになるモブ",
+    "eliteSkipSpawnTypes": "この湧き方のモブはエリートにしない（スポナーなど）",
+    "eliteRelicChance": "資源ワールドでエリートを倒した時、未鑑定の遺物が出る確率。[アンコモン, レア, エピック, レジェンダリー]",
+    "chestRelic": "エリア（areas の中の chestRelic）ごとの、宝箱をはじめて開けた時に未鑑定の遺物が1個入る確率",
+    "mobRelic": "エリア（areas の中の mobRelic）ごとの、敵モブを倒した時に未鑑定の遺物が1個出る確率（0.005 = 0.5%）",
+    "spawnerRelicMultiplier": "スポナー産のモブを倒した時の、未鑑定の遺物が出る確率の倍率（通常の遺物とエリート追加の遺物それぞれに1回ずつ掛かる。1.0で等倍＝元に戻す。2026-12-20 試験値0.5）",
+    "eliteRareMult": "エリートを倒して出た遺物が「未鑑定の秘宝」になる確率を何倍にするか（秘宝が出るエリアでだけ効く。relic.json の rare.chance に掛ける）",
+    "gate": "エリアの関門（2026-12-08）。need＝[エリア0で倒す数, エリア1で…]。エリアNで敵モブをその数だけ倒すと、エリアN+1に入れるようになる（人ごと。パーティの仲間には入らない）。countSpawner＝スポナーから湧いたモブも数えるか。pushDist＝歩いて境目を越えた時に押し戻す距離の上限（これより遠くから来た＝ワープ等は、資源ワールドの入り口へ送る）。入り口は /dangerzone gate entrance で登録。全員やり直しは /dangerzone gate reset（資源ワールドをリセットした時に打つ）。wall＝境目の膜（パーティクル）。range＝境目に何ブロックまで近づくと見えるか、step＝点の間隔、height＝上下の広がり、count＝1点あたりの粒の数、scale＝粒の大きさ、lockedColor＝まだ入れない境目の色、openColor＝入れる境目の色（[赤,緑,青] 0.0〜1.0。必ず小数で書く）",
+    "noNpcArea": "このエリアから奥は「危険すぎて人が立ち入らない」ので、NPC を出さない（Pixelmon の NPC と noNpcTypes のモブ。前からいる分も、読み込まれた時に消える）。遭遇イベントの三姉妹・チケット屋も出ない（encounters.json の maxArea）。管理者がコマンドで置いた NPC は消えない。やめる時は 99",
+    "noNpcTypes": "noNpcArea から奥で出さないモブ（Pixelmon の NPC のほかに）",
+    "nushi": "ぬし。area=出るエリア。intervalMin=何分ごとに出るか。lifeMin=何分で去るか。firstDelayMin=はじめて動かした時、最初の1体までの分。distMin〜distMax=そのエリアにいる人から何ブロック離して出すか。hp=体力、atk=攻撃力、scale=大きさ、speed=速さに足す割合。倒した人への直接の報酬はなし（報酬は chest の宝箱）。champion＝Mob Champions のレジェンダリーにする（体力などがさらに上がり、特殊能力が付く）。resistance＝耐性の強さ（0＝耐性I、1＝耐性II で受けるダメージ40%減、-1＝なし）。skills＝特殊攻撃（2026-12-11）：戦いが始まると intervalSec 秒ごとに list から重みで1つ。range＝ねらう範囲。体力が rageHp を切ると怒って、間かくが rageInterval 倍になり、力と速さが上がる。slam＝warnSec 秒後にまわり range ブロックの地面にいる人に damage と打ち上げ、thunder＝ねらった場所に warnSec 秒後に雷、minions＝手下を count 体（まわりに max 体まで）、pull＝minDist より遠い人を引き寄せる、roar＝弱体化と鈍足を sec 秒、heal＝最大体力の ratio だけ回復（rageOnly＝怒っている時だけ）。倒した人と同じパーティで、パーティの範囲（coin_drops.json の partyRange）にいる人にも、同じ数だけ配る（パーティでない人には配らない）。chest＝ぬしを倒した場所に Lootr のチェストを置く（lifeMin 分で消える。中身はその場所のエリアの tables のルートテーブル kubejs/data/pokecra/loot_table/nushi_chest_<エリア>.json：未鑑定の遺物（エリア2＝1〜2個・エリア3＝2〜3個・エリア4＝1〜2個。5%は未鑑定の秘宝）と金コイン1〜3・鉄コイン5〜7・7%でレジェンダリーのチケット枠。開けた人ごとに別の中身）。倒した時は座標と倒した人を全体にお知らせ。leaveRange・leaveSec=一度でも攻撃されたあと、leaveRange ブロック以内に生きている人が leaveSec 秒いなければ消える（デスして戻ってくる戦い方の防止）。antiAir=空や高い所にいる人への遠距離攻撃（range=届く距離、minHeight=ぬしよりこれだけ高い所にいる人をねらう、intervalSec=何秒ごと、warnSec=知らせてから当てるまでの秒数、damage=ダメージ、dismount=乗り物・ポケモンから降ろすか）。mobs=ぬしになるモブ（どれか1つ）"
+  },
+  "DZ": {
+    "dims": [
+      "resource:resource_world",
+      "resource:resouce_world"
+    ],
+    "center": [
+      0,
+      0
+    ],
+    "otherDims": {
+      "minecraft:the_nether": { "label": "ネザー", "needCaught": 50, "center": [0, 0], "maxDist": [150, 350, 750, 1200] },
+      "minecraft:the_end": { "label": "エンド", "needCaught": 200, "center": [0, 0], "maxDist": [200, 900, 1300, 1700], "chestRate": 0.5 }
+    },
+    "grandfather": true,
+    "pokeLowBias": 2.5,
+    "pokeClampDown": true,
+    "pokeSkipLegendary": true,
+    "pokeSweepSec": 5,
+    "pokeSweepLog": true,
+    "shinyBase": 8192,
+    "armorMobs": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:bogged",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin"
+    ],
+    "areas": [
+      {
+        "maxDist": 350,
+        "color": "green",
+        "pokeMax": 30,
+        "hp": 1.0,
+        "atk": 1.0,
+        "speed": 0.0,
+        "armorChance": 0.0,
+        "armorPiece": 0.0,
+        "armorMaterials": {},
+        "coin": 1.0,
+        "chestCoin": 1.0,
+        "deathDura": 0.0,
+        "shinyMult": 1.0,
+        "elite": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "chestRelic": 0,
+        "mobRelic": 0
+      },
+      {
+        "maxDist": 800,
+        "color": "yellow",
+        "pokeMax": 38,
+        "hp": 1.3,
+        "atk": 1.2,
+        "speed": 0.0,
+        "armorChance": 0.0,
+        "armorPiece": 0.0,
+        "armorMaterials": {},
+        "coin": 1.1,
+        "chestCoin": 1.1,
+        "deathDura": 0.05,
+        "shinyMult": 1.0,
+        "elite": [
+          2,
+          0.6,
+          0.2,
+          0.05
+        ],
+        "chestRelic": 0.2,
+        "mobRelic": 0.01
+      },
+      {
+        "maxDist": 1800,
+        "color": "gold",
+        "pokeMax": 45,
+        "hp": 2.0,
+        "atk": 1.6,
+        "speed": 0.08,
+        "armorChance": 0.5,
+        "armorPiece": 0.6,
+        "armorMaterials": {
+          "leather": 30,
+          "golden": 20,
+          "chainmail": 30,
+          "iron": 20
+        },
+        "coin": 1.4,
+        "chestCoin": 1.5,
+        "deathDura": 0.07,
+        "shinyMult": 1.0,
+        "elite": [4, 1.5, 0.6, 0.2],
+        "chestRelic": 0.5,
+        "mobRelic": 0.04
+      },
+      {
+        "maxDist": 3000,
+        "color": "red",
+        "pokeMax": 53,
+        "hp": 2.8,
+        "atk": 2.0,
+        "speed": 0.12,
+        "armorChance": 0.7,
+        "armorPiece": 0.7,
+        "armorMaterials": {
+          "leather": 5,
+          "golden": 10,
+          "chainmail": 25,
+          "iron": 45,
+          "diamond": 15
+        },
+        "coin": 1.7,
+        "chestCoin": 2.0,
+        "deathDura": 0.1,
+        "shinyMult": 1.0,
+        "elite": [6, 3, 1, 0.4],
+        "chestRelic": 0.8,
+        "mobRelic": 0.08
+      },
+      {
+        "maxDist": null,
+        "color": "dark_purple",
+        "pokeMax": 60,
+        "hp": 3.8,
+        "atk": 2.5,
+        "speed": 0.18,
+        "armorChance": 0.9,
+        "armorPiece": 0.8,
+        "armorMaterials": {
+          "chainmail": 5,
+          "iron": 40,
+          "diamond": 40,
+          "netherite": 15
+        },
+        "coin": 2.2,
+        "chestCoin": 2.6,
+        "deathDura": 0.12,
+        "shinyMult": 1.3,
+        "elite": [8, 4, 2, 0.8],
+        "chestRelic": 1.0,
+        "mobRelic": 0.11
+      }
+    ],
+    "eliteOther": [
+      2.9,
+      1.15,
+      0.58,
+      0.29
+    ],
+    "eliteMobs": [
+      "minecraft:bogged",
+      "minecraft:cave_spider",
+      "minecraft:zombie",
+      "minecraft:zombified_piglin",
+      "minecraft:skeleton",
+      "minecraft:creeper",
+      "minecraft:spider",
+      "minecraft:enderman",
+      "minecraft:husk",
+      "minecraft:stray",
+      "minecraft:wither_skeleton",
+      "minecraft:drowned",
+      "minecraft:pillager"
+    ],
+    "eliteSkipSpawnTypes": [
+      "BREEDING",
+      "BUCKET",
+      "CHUNK_GENERATION",
+      "DISPENSER",
+      "PATROL",
+      "SPAWNER",
+      "STRUCTURE",
+      "TRIAL_SPAWNER"
+    ],
+    "eliteRelicChance": [
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "eliteRareMult": 3,
+    "spawnerRelicMultiplier": 0.5,
+    "gate": {
+      "enabled": true,
+      "need": [40, 60, 80, 150],
+      "countSpawner": false,
+      "pushDist": 16,
+      "wall": {
+        "enabled": true,
+        "range": 22,
+        "step": 1.5,
+        "height": 3.0,
+        "count": 6,
+        "scale": 2.0,
+        "lockedColor": [1.0, 0.25, 0.25],
+        "openColor": [0.55, 0.9, 1.0]
+      }
+    },
+    "noNpcArea": 99,
+    "noNpcTypes": [
+      "minecraft:villager",
+      "minecraft:wandering_trader",
+      "minecraft:trader_llama"
+    ],
+    "nushi": {
+      "enabled": true,
+      "area": 4,
+      "intervalMin": 120,
+      "lifeMin": 60,
+      "firstDelayMin": 30,
+      "distMin": 60,
+      "distMax": 110,
+      "hp": 600,
+      "atk": 18,
+      "scale": 2.5,
+      "speed": 0.1,
+      "chest": { "enabled": true, "lifeMin": 10, "tables": {}, "defaultTable": "pokecra:nushi_chest" },
+      "leaveRange": 48,
+      "leaveSec": 20,
+      "champion": true,
+      "resistance": 1,
+      "skills": {
+        "intervalSec": [9, 14],
+        "rageHp": 0.5,
+        "rageInterval": 0.6,
+        "range": 24,
+        "list": [
+          { "id": "slam", "name": "大地割り", "weight": 3, "range": 7, "damage": 14, "warnSec": 1.5 },
+          { "id": "thunder", "name": "雷の雨", "weight": 2, "warnSec": 2 },
+          { "id": "minions", "name": "手下呼び", "weight": 2, "count": 3, "max": 6 },
+          { "id": "pull", "name": "引き寄せ", "weight": 2, "minDist": 5 },
+          { "id": "roar", "name": "威圧の咆哮", "weight": 2, "sec": 6 },
+          { "id": "heal", "name": "再生", "weight": 1, "ratio": 0.05, "rageOnly": true, "maxUses": 2 }
+        ]
+      },
+      "antiAir": {
+        "enabled": true,
+        "range": 68,
+        "minHeight": 3.5,
+        "intervalSec": 5,
+        "warnSec": 2,
+        "damage": 6,
+        "dismount": true
+      },
+      "mobs": [
+        {
+          "type": "minecraft:zombie",
+          "name": "大地のぬし",
+          "armor": "netherite",
+          "weapon": "minecraft:netherite_axe"
+        },
+        {
+          "type": "minecraft:husk",
+          "name": "砂塵のぬし",
+          "armor": "diamond",
+          "weapon": "minecraft:diamond_sword"
+        },
+        {
+          "type": "minecraft:wither_skeleton",
+          "name": "奈落のぬし",
+          "armor": "netherite",
+          "weapon": "minecraft:netherite_sword"
+        },
+        {
+          "type": "minecraft:skeleton",
+          "name": "白骨のぬし",
+          "armor": "diamond",
+          "weapon": "minecraft:bow"
+        }
+      ]
+    }
+  }
+}

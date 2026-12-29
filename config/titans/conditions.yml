@@ -1,0 +1,96 @@
+enabled: true
+
+conditions:
+  - id: defeat_5_any
+    type: DEFEAT
+    target: ANY
+    amount: 5
+    chance: 100.0
+    bosses:
+      - boss: example_togedemaru
+        chance: 100.0
+
+  - id: defeat_5_fire
+    type: DEFEAT
+    target: TYPE
+    type_name: FIRE
+    amount: 5
+    chance: 100.0
+    bosses:
+      - boss: example_charizard
+        chance: 100.0
+
+  - id: capture_10_any
+    type: CAPTURE
+    target: ANY
+    amount: 10
+    chance: 100.0
+    bosses:
+      - boss: example_metagross
+        chance: 100.0
+
+  - id: capture_15_electric
+    type: CAPTURE
+    target: TYPE
+    type_name: ELECTRIC
+    amount: 15
+    chance: 100.0
+    bosses:
+      - boss: example_giratina
+        chance: 100.0
+
+  - id: capture_10_pikachu
+    type: CAPTURE
+    target: SPECIES
+    species: pikachu
+    amount: 10
+    chance: 100.0
+    bosses:
+      - boss: example_charizard
+        chance: 100.0
+
+  - id: kill_10_pikachu
+    type: KILL
+    target: SPECIES
+    species: pikachu
+    amount: 10
+    chance: 100.0
+    bosses:
+      - boss: example_metagross
+        chance: 100.0
+
+  - id: capture_1_legendary
+    type: CAPTURE
+    target: LEGENDARY
+    amount: 1
+    chance: 100.0
+    bosses:
+      - boss: example_giratina
+        chance: 100.0
+
+  - id: defeat_1_legendary
+    type: DEFEAT
+    target: LEGENDARY
+    amount: 1
+    chance: 100.0
+    bosses:
+      - boss: example_charizard
+        chance: 100.0
+
+  - id: kill_1_boss
+    type: KILL
+    target: BOSS
+    amount: 1
+    chance: 100.0
+    bosses:
+      - boss: example_garchomp
+        chance: 100.0
+
+  - id: defeat_1_boss
+    type: DEFEAT
+    target: BOSS
+    amount: 1
+    chance: 100.0
+    bosses:
+      - boss: example_togedemaru
+        chance: 100.0

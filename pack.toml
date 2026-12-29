@@ -1,0 +1,13 @@
+name = "ためいけポケクラ"
+author = "pokecra"
+version = "2.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4fdde14b54dc2379c746bfda5aa821f8abf8e2e0e4705bc1b92291bd2cbe86b2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

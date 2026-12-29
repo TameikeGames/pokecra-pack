@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/relic_decor/treasure_decor_crystal" },
+    "facing=east": { "model": "kubejs:block/relic_decor/treasure_decor_crystal", "y": 90 },
+    "facing=south": { "model": "kubejs:block/relic_decor/treasure_decor_crystal", "y": 180 },
+    "facing=west": { "model": "kubejs:block/relic_decor/treasure_decor_crystal", "y": 270 }
+  }
+}

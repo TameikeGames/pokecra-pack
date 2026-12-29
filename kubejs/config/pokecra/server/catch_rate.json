@@ -1,0 +1,18 @@
+{
+  "_説明": "ポケモンの捕獲率（2026-12-08）。mult＝捕まえやすさに掛ける倍率（0.7＝今までの7割。1.0で元どおり）。raid＝レイドのあとの捕獲にも掛けるか（false＝レイドはそのまま）。skipBonusAtLeast＝ボールの補正がこの数以上のボール（マスターボールなど、必ず捕まるボール）には掛けない。skipDims＝ここに書いたディメンションの中はもとの捕獲率（2026-12-11 に試したが、ダンジョンも外と同じ0.7倍に戻した。空のまま）。quickBall＝クイックボール（2026-12-12）。openingBonus＝戦闘の最初のターンのボールの補正（もとは5倍。ここで上限にする。2.0＝ハイパーボールと同じ）、blockLegendary＝伝説・幻・ウルトラビースト・パラドックスには絶対に効かない、blockPseudo＝pseudo に書いたポケモン（600族。英語名の小文字）にも効かない。debug＝true にすると、投げるたびにサーバーのログへ数字を書く。書き換えたら /reload で反映",
+  "CATCH": {
+    "enabled": true,
+    "mult": 0.7,
+    "raid": false,
+    "skipBonusAtLeast": 255,
+    "debug": false,
+    "skipDims": [],
+    "quickBall": {
+      "enabled": true,
+      "openingBonus": 2.0,
+      "blockLegendary": true,
+      "blockPseudo": true,
+      "pseudo": ["dragonite", "tyranitar", "salamence", "metagross", "garchomp", "hydreigon", "goodra", "kommo-o", "dragapult", "baxcalibur"]
+    }
+  }
+}

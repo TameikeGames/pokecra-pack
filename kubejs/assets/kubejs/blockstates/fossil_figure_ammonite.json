@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/fossil_figure/fossil_figure_ammonite" },
+    "facing=east": { "model": "kubejs:block/fossil_figure/fossil_figure_ammonite", "y": 90 },
+    "facing=south": { "model": "kubejs:block/fossil_figure/fossil_figure_ammonite", "y": 180 },
+    "facing=west": { "model": "kubejs:block/fossil_figure/fossil_figure_ammonite", "y": 270 }
+  }
+}

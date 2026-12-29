@@ -1,0 +1,24 @@
+{
+  "_説明": {
+    "CASINO_BLOCK_NAMESPACES": "カジノ台とみなすブロックの名前空間（この中のブロックが近くにあれば「カジノで遊んでいる」）",
+    "CASINO_RADIUS": "カジノ台を探す範囲（ブロック）",
+    "CASINO_BIG_WIN": "全体通知する一度の勝ち額（ダイヤチップ1枚分）",
+    "CASINO_HUGE_WIN": "特大の当たり（ネザライトチップ1枚分）",
+    "CASINO_CHECK_TICKS": "何tickごとに調べるか",
+    "CASINO_MENUS": "カジノの画面とみなすクラス名の始まり。これ以外の画面（チェストなど）を開いた間のチップの増減は、勝ち負けに数えない"
+  },
+  "CASINO_MENUS": ["fr.minevegas.casino.", "dev.gamblingitems.", "com.kirri.casino."],
+  "CASINO_CHIP_VALUES": {
+    "kubejs:copper_casino_chip": 1,
+    "kubejs:iron_casino_chip": 10,
+    "kubejs:gold_casino_chip": 100,
+    "kubejs:emerald_casino_chip": 1000,
+    "kubejs:diamond_casino_chip": 10000,
+    "kubejs:netherite_casino_chip": 100000
+  },
+  "CASINO_BLOCK_NAMESPACES": ["kirriscasino", "roulettecasino", "gamblingitems"],
+  "CASINO_RADIUS": 6,
+  "CASINO_BIG_WIN": 10000,
+  "CASINO_HUGE_WIN": 100000,
+  "CASINO_CHECK_TICKS": 10
+}

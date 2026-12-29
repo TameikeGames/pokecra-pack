@@ -1,0 +1,8 @@
+name = "disablemobreplacement"
+filename = "disablemobreplacement-1.2.0-ExceptVillagers.jar"
+side = "server"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/disablemobreplacement-1.2.0-ExceptVillagers.jar"
+hash-format = "sha512"
+hash = "b8cee57de1eaeb5f775ec8b8240b5f64572b9b2df53c64177a3ee591ae561af3c2ac03745c71db62587ca4305af1d22dd9050f1869639df0684757ac1a1b1948"

@@ -1,0 +1,24 @@
+{
+  "dateGenerated": "2026-08-26",
+  "dailyBounties": [
+    {
+      "id": "daily_1",
+      "description": "Deal 100,000 damage to any Titan",
+      "type": "DAMAGE",
+      "targetId": "ALL",
+      "requiredAmount": 100000,
+      "rewardMasteryPoints": 2
+    },
+    {
+      "id": "daily_2",
+      "description": "Defeat 2 Titans",
+      "type": "KILL",
+      "targetId": "ALL",
+      "requiredAmount": 2,
+      "rewardMasteryPoints": 3
+    }
+  ],
+  "playerProgress": {
+    "0b9c6c25-b5e0-40b0-8e30-8646ac4d6591": {}
+  }
+}

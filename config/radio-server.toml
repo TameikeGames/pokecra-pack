@@ -1,0 +1,18 @@
+#Allow the song search (Spotify / Deezer links and titles)
+allowSearch = true
+#Allow live web radios
+allowStations = true
+#Who can place a radio
+#Allowed Values: EVERYONE, OWNER_AND_OPS, OPS
+whoCanPlace = "EVERYONE"
+#Who can change what a radio plays. OWNER_AND_OPS: the player who placed it, and operators
+#Allowed Values: EVERYONE, OWNER_AND_OPS, OPS
+whoCanControl = "EVERYONE"
+#Maximum range of a radio, in blocks
+# Default: 48
+# Range: 8 ~ 128
+maxRange = 48
+#Maximum songs one player can have waiting in a radio's queue
+# Default: 5
+# Range: 1 ~ 100
+maxQueuePerPlayer = 5

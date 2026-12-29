@@ -1,0 +1,4 @@
+# Engine Configuration
+# The maximum percentage that damage can be reduced by the scaling engine.
+# Example: "85%" means damage will always be at least 15% of the original.
+max_damage_reduction: "85%"

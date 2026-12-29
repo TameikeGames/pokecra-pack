@@ -1,0 +1,15 @@
+{
+  "bikeFallDamageEnabled": true,
+  "bikeFallDamageNoDamageMaxBlocks": 4,
+  "bikeSpeedMultiplier": 0.8,
+  "bikeDurabilityEnabled": false,
+  "bikeMaxDurability": 100,
+  "bikeFallDurabilityDamage": 10,
+  "bikeLowDurabilityThreshold": 25,
+  "bikeLowDurabilitySpeedPenaltyPercent": 15,
+  "bikeLavaBreaksInstantly": true,
+  "autoReturnBikeToInventoryOnDismount": false,
+  "autoTurnOffHeadlightOnDismount": true,
+  "allowClientBikeVisuals": true,
+  "forceDefaultBikeStyleWhenVisualsLocked": true
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Nightmare King Darkrai",
+  "species": "darkrai",
+  "palette": "shiny",
+  "form": "none",
+  "teleportable": true,
+  "teleportPos": { "world": "minecraft:overworld", "x": 500.0, "y": 64.0, "z": 500.0 },
+  "maxPlayer": 20,
+  "bossDespawn": 20,
+  "playerJoinCooldown": 300,
+  "maxJoinDistance": 50,
+  "xpPerDmg": 1.5,
+  "bossStats": {
+    "growth": 120,
+    "level": 150,
+    "hp": 80000,
+    "attack": 200, "defence": 200, "speed": 400, "specialAttack": 500, "specialDefence": 200,
+    "ability": "Bad Dreams",
+    "moves": ["Dark Void", "Dream Eater", "Dark Pulse", "Nasty Plot"]
+  },
+  "rewardList": [],
+  "banMoves": [],
+  "spawnConditions": [
+    { "id": "capture_10_any", "type": "CAPTURE", "target": "ANY", "chance": 5.0 }
+  ],
+  "atmosphere": {
+    "weather": "none",
+    "time": "MIDNIGHT",
+    "spawnSound": "minecraft:entity.warden.heartbeat",
+    "victorySound": "minecraft:ui.toast.challenge_complete",
+    "failureSound": "minecraft:entity.warden.death"
+  },
+  "scaling": { "enabled": true, "hpPerPlayer": 10000, "statsPerPlayer": 0.03 },
+  "announcements": {
+    "enableChat": true,
+    "enableTitle": true,
+    "chat": [
+      "&5&m-----------------------------------------",
+      "&d&l[INVADER] &8A cold shadow creeps over the world...",
+      "&5Nightmare King Darkrai &fhas emerged from the void!",
+      "&7The server is being pulled into a never-ending nightmare.",
+      "&5&m-----------------------------------------"
+    ],
+    "title": { "main": "&5&lNIGHTMARE BEGINS", "sub": "&8Darkrai is watching..." }
+  },
+  "punishment": {
+    "enabled": true,
+    "thresholdPercent": 5,
+    "durationMinutes": 45,
+    "activePunishments": ["NO_SHINY_SPAWNS", "INCREASED_BATTLE_LOSS_PENALTY"],
+    "shinySpawnMultiplier": 0.0,
+    "battleLossMultiplier": 5.0
+  },
+  "defenseRewards": {
+    "enabled": true,
+    "shinySpawnMultiplier": 10.0
+  }
+}

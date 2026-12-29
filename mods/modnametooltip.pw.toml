@@ -1,0 +1,8 @@
+name = "modnametooltip"
+filename = "modnametooltip-1.21.1-neoforge-2.3.0.jar"
+side = "client"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/modnametooltip-1.21.1-neoforge-2.3.0.jar"
+hash-format = "sha512"
+hash = "e9dd7a583a1198f386d26cb21ebde0b8fef6dc759a0e6ce0752ffb51224c4c8aaed59a66141e2e3a6eb20a3b9a336925a7763f2a9e2aaa2e9d58371b2d21406a"

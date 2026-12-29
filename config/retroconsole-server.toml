@@ -1,0 +1,69 @@
+[streaming]
+	#Blocks from the console: players in range receive in-world TV video frames.
+	# Default: 48
+	# Range: 8 ~ 256
+	videoDistance = 48
+	#Blocks from the console: players in range receive console audio.
+	# Default: 32
+	# Range: 4 ~ 256
+	audioDistance = 32
+	#Max distance to subscribe to fullscreen TV.
+	# Default: 64
+	# Range: 8 ~ 256
+	viewSubscribeDistance = 64
+	#Max distance to send input, save states, power off, open library.
+	# Default: 8
+	# Range: 2 ~ 64
+	controlDistance = 8
+	#Radius for stop-console notifications.
+	# Default: 256
+	# Range: 32 ~ 512
+	notifyDistance = 256
+	#Max frame width for in-world screen (not fullscreen TV). Lower = less bandwidth.
+	# Default: 480
+	# Range: 160 ~ 1920
+	worldMaxWidth = 480
+
+[limits]
+	#Max simultaneous DLL/SO copies per core (0 = unlimited).
+	# Default: 0
+	# Range: 0 ~ 64
+	maxCoreSlots = 0
+	#Max concurrent PS2 (LRPS2) sessions (hard cap 8).
+	# Default: 8
+	# Range: 1 ~ 8
+	maxPcsx2Sessions = 8
+	#Max Screen blocks in one coplanar flood-fill.
+	# Default: 1024
+	# Range: 4 ~ 4096
+	maxScreenCluster = 1024
+	#How often running cores flush battery/SRAM saves (seconds).
+	# Default: 30
+	# Range: 5 ~ 600
+	batteryAutosaveSeconds = 30
+	#Allow Nintendo 3DS (Citra) cores — requires server GPU with OpenGL 3.3+.
+	enable3ds = true
+
+[video]
+	#Base quality for HW cores: performance | balanced | quality. Non-empty fields below override the preset.
+	preset = "balanced"
+	#Flycast internal_resolution, e.g. 640x480, 1280x960, 1920x1440. Empty = preset.
+	flycastInternalResolution = ""
+	#Flycast texupscale (1, 2, …). Empty = preset.
+	flycastTexUpscale = ""
+	#Flycast anisotropic_filtering (1–16). Empty = preset.
+	flycastAnisotropic = ""
+	#PPSSPP resolution, e.g. 480x272, 960x544, 1440x816. Empty = preset.
+	ppssppInternalResolution = ""
+	#PPSSPP texture_scaling_level (1, 2, …). Empty = preset.
+	ppssppTextureScaling = ""
+	#PCSX2 upscale_multiplier (1–6). Empty = preset.
+	pcsx2UpscaleMultiplier = ""
+	#PCSX2 anisotropic_filtering (2–16). Empty = preset.
+	pcsx2Anisotropic = ""
+	#Citra resolution factor (1–10). Empty = preset.
+	citraResolution = ""
+	#Doom 3 (boom3) internal resolution, e.g. 640x360, 960x540, 1920x1080. Empty = preset. Every frame is read back from the GPU and streamed, so this is the main cost knob.
+	doom3Resolution = ""
+	#Invert Doom 3 mouse / right-stick Y axis (boom3 doom_invert_y_axis).
+	doom3InvertY = false

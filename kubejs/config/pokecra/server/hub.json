@@ -1,0 +1,20 @@
+{
+  "_説明": "/pokecra（今日のやること）の画面（2026-12-24）。alias＝短い名前のコマンド（空にすると作らない）。loginLine＝ログインした時に「開く」ボタンを1行出すか。order＝カードの並ぶ順（消すとそのカードは出ない）。cards の name＝見出し、icon＝絵文字、color＝見出しの色、command＝[見る]を押した時のコマンド、hover＝カーソルを合わせた時の説明、show=false で隠す。reward＝受け取っていない報酬のお知らせ。auction＝週末オークションの間だけ、見出しとログインの行に出す案内。数字は各機能の記録をそのまま見せるだけで、ここでは何も数えない。変えたら /reload で反映。",
+  "HUB": {
+    "enabled": true,
+    "alias": "pk",
+    "title": "今日のやること",
+    "loginLine": true,
+    "loginText": "📌 今日のやること ",
+    "order": ["cafeteria", "weekly", "safari", "dig", "fish"],
+    "cards": {
+      "cafeteria": { "show": true, "icon": "🍽", "name": "今週の食堂", "color": "gold", "command": "/shokudo", "hover": "食堂の注文と、スタンプの数を見る" },
+      "weekly": { "show": true, "icon": "📋", "name": "今週の依頼", "color": "yellow", "command": "/weekly", "hover": "依頼の中身と報酬を見る" },
+      "safari": { "show": true, "icon": "🌿", "name": "ポケクラダンジョン", "color": "green", "command": "/dungeon ranking", "hover": "今週のランキングを見る（遊ぶ時は、ロビーの受付へ）" },
+      "dig": { "show": true, "icon": "⛏", "name": "採掘場", "color": "aqua", "command": "/dig ranking", "hover": "今週のランキングを見る（遊ぶ時は、採掘場の入口へ）" },
+      "fish": { "show": true, "icon": "🎣", "name": "釣り", "color": "blue", "command": "/fishrecord", "hover": "今月の、魚の大きさ記録を見る" }
+    },
+    "reward": { "show": true, "icon": "🎁", "text": "受け取っていない報酬があります" },
+    "auction": { "show": true, "icon": "🔨", "name": "オークション", "hover": "週末オークションの、いまの値段と入札のしかたを見る" }
+  }
+}

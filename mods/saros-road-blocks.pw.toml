@@ -1,0 +1,13 @@
+name = "Saro´s Road Blocks"
+filename = "Saros-Road-Blocks-NeoForge-1.21.1-5.9.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NnMIY8We/versions/mcsn7RJp/Saros-Road-Blocks-NeoForge-1.21.1-5.9.9.jar"
+hash-format = "sha512"
+hash = "fc67c4e2888d969a89a81ecd94bd2c53a4f3d9a60aa790cc11b68ca0f1f8d9e0b0744eefcb355d8d53af296a272cfee550ec2848b2ed76326897bfbef146a7d6"
+
+[update]
+[update.modrinth]
+mod-id = "NnMIY8We"
+version = "mcsn7RJp"

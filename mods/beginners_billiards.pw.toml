@@ -1,0 +1,8 @@
+name = "はじめてのビリヤード"
+filename = "beginners_billiards-neoforge-1.21.1-0.1.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/beginners_billiards-neoforge-1.21.1-0.1.0-SNAPSHOT.jar"
+hash-format = "sha512"
+hash = "ac37cd1b4bee6ba8f207e434ecf32375b9904e25cb549a632bca726c0cda92eb1a61eadef18e91aff094b0705298e9c1f3d5944af22844b0bd7b5d466903d430"

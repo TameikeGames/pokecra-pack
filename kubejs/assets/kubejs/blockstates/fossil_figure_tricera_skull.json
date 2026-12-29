@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/fossil_figure/fossil_figure_tricera_skull" },
+    "facing=east": { "model": "kubejs:block/fossil_figure/fossil_figure_tricera_skull", "y": 90 },
+    "facing=south": { "model": "kubejs:block/fossil_figure/fossil_figure_tricera_skull", "y": 180 },
+    "facing=west": { "model": "kubejs:block/fossil_figure/fossil_figure_tricera_skull", "y": 270 }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_funa",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_dojo",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_haze",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_medaka",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_nijimasu",
+          "weight": 17
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_yuyakegoi",
+          "weight": 17
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_namazu",
+          "weight": 17
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_arowana",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_unagi",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_sakuradai",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_hoshiei",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_nushi",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_aji",
+          "weight": 24,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_ocean"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_chouchin",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_deep_ocean"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_yamame",
+          "weight": 24,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_river"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_piraruku",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_jungle"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_tobihaze",
+          "weight": 24,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#c:is_swamp"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_wakasagi",
+          "weight": 24,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#c:is_snowy"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_oasis",
+          "weight": 24,
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biomes": "#c:is_desert"
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "biomes": "#minecraft:is_badlands"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_mekura",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#c:is_cave"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_iwana",
+          "weight": 10,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#minecraft:is_mountain"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:fish_coelacanth",
+          "weight": 4,
+          "conditions": [
+            {
+              "condition": "minecraft:any_of",
+              "terms": [
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "dimension": "resource:resource_world"
+                  }
+                },
+                {
+                  "condition": "minecraft:location_check",
+                  "predicate": {
+                    "dimension": "resource:resouce_world"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cod",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:pufferfish",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tropical_fish",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "random_sequence": "minecraft:gameplay/fishing/fish"
+}

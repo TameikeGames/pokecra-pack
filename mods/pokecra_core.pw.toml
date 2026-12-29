@@ -1,0 +1,8 @@
+name = "Pokecra Core"
+filename = "pokecra_core-neoforge-1.21.1-0.22.3.jar"
+side = "both"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/pokecra_core-neoforge-1.21.1-0.22.3.jar"
+hash-format = "sha512"
+hash = "2d4d5dbd318adeb4280d3100893b17f930f7d9c8c80ae9192c817f399d0c0958ab71f2331994c86dae47f43a3c4984bdbf3a573f3a42b0c89c7c953802548350"

@@ -1,0 +1,8 @@
+name = "pokecra_shipping"
+filename = "pokecra_shipping.zip"
+side = "server"
+
+[download]
+url = "https://tameikegames.github.io/pokecra-pack/extra/pokecra_shipping.zip"
+hash-format = "sha512"
+hash = "7c2e1130860ea09795fd4c4fb44a218cd04284ea004fd4cbc95816b90fc2ad7e78d06c3b06e3158fc88ffba3e1591ca2b26a902c294e9571f62a433791aabf4b"

@@ -1,0 +1,448 @@
+prefix: '&#FF0000:#FFA500:b[ Titans ]'
+boss_spawn: {line1: '&#FF0000:#FFFF00:b⚡ TITAN ALERT ⚡', line2: '&#FFD700:#FF8C00:bA
+    Legendary {boss_name} has spawned!', line3: '&7Location: &#00FFFF:#1E90FF:b{world}
+    &7(&a{x}&7, &a{y}&7, &a{z}&7)', line4: '&7Level: &#32CD32:#ADFF2F:b{level} &7|
+    Type: &#FF69B4:#8A2BE2:b{type}', line5: '&#FF0000:#FF4500:b Extremely Dangerous
+    - Recommended Party: {recommended_party}+ Players ', spacer: '&8&m                                                    ',
+  warp: '&#FFA500:#FF4500:bClick here to teleport: &#00CED1:#1E90FF:b[WARP TO BOSS]',
+  time: '&7Time Remaining: &#FF0000:#FF6347:b{time}'}
+shield:
+  activated_breakable: '&b* &f{boss_name} &bis protected by a &l{shield_type}&r&b
+    shield! &7[{current_hp}/{max_hp}]'
+  activated_multiplier: '&b* &f{boss_name} &bis protected by a &l{shield_type}&r&b
+    shield! &7(x{damage_percent}% damage)'
+  progress: '&b{shield_type} shield &7is at &b{percent}%&7 [{current_hp}/{max_hp}]
+    on &f{boss_name}&7.'
+  broken: '&cThe &l{shield_type}&r&c shield protecting &f{boss_name}&c has shattered!'
+  tooltip_default: |-
+    &7This shield reduces incoming damage.
+    &7To break it faster, use super-effective attacks!
+  tooltip_magic: |-
+    &7Magic shields are highly resistant to special attacks.
+    &7Use &cPhysical&7 attacks to shatter it!
+  tooltip_physical: |-
+    &7Physical shields deflect blunt force.
+    &7Use &bSpecial&7 attacks to bypass it!
+  tooltip_elemental: |-
+    &7Elemental shields are unstable.
+    &7Use attacks matching the boss's &eweakness&7!
+fee: {insufficient_funds: '&#FF0000:#FF4500:b You need {amount} PokeDollars to join
+    this battle! (Current: {balance})', charged: '&#32CD32:#ADFF2F:b You have been
+    charged {amount} PokeDollars to join the battle against {boss_name}!'}
+cooldown: {active: '&#FF0000:#FF4500:b You are on cooldown for this boss! Please wait
+    {time} before joining again.'}
+boss: {despawned: '&#FF0000:#FF4500:b The world boss {boss_name} has despawned! Better
+    luck next time!', hidden_species: '???', health_milestone: '&6{boss_name} &cis
+    down to &e{percent}% &cHP!', despawn_warning_5m: '&e{boss_name} &7will despawn
+    in &c5 minutes&7!', despawn_warning_1m: '&e{boss_name} &7will despawn in &c1 minute&7!',
+  damage_hologram: '&c-{amount}', location_line: '&f{boss_name} &7- {world} [{location}]',
+  location_hover: '&7Click to prepare teleport command!'}
+rewards: {last_hit: '&#FFD700:#FFA500:b You dealt the &lfinal blow &rand earned a
+    special reward from {boss_name}!', first_hit: '&#00BFFF:#1E90FF:b You landed the
+    &lfirst strike &rand were rewarded for attacking {boss_name}!', top_damage: '&#FF8C00:#FF4500:b
+    You ranked among the &lTop Damage Dealers &rfor {boss_name}!', participation: '&#ADFF2F:#32CD32:b
+    Thanks for participating in the battle against {boss_name}! Here’s a reward.',
+  min_damage: '&#BA55D3:#8A2BE2:b You contributed over {threshold} damage to {boss_name}
+    and earned a bonus!', top_support: '&#36D1DC:#5B86E5:b You ranked #{rank} for
+    support against {boss_name} with {support} support points!', support_participation: '&#36D1DC:#5B86E5:b
+    Your support helped the team against {boss_name}!', min_support: '&#36D1DC:#5B86E5:b
+    You contributed at least {threshold} support points against {boss_name} and earned
+    a bonus!', random_luck: '&#FF00FF:#DA70D6:b Lady Luck smiles upon you… you received
+    a rare reward from {boss_name}!', party_top_damage: '&#FFD700:#FFA500:b Your party
+    ''{party}'' dealt the highest damage to {boss_name}!', party_all_members: '&#ADFF2F:#32CD32:b
+    Your party ''{party}'' earned a collective reward for fighting {boss_name}!',
+  party_leader_only: '&#FFD700:#FF8C00:b You led your party to victory against {boss_name}
+    and earned a leader''s bounty!', party_rank_range: '&#FF8C00:#FF4500:b Your party
+    ''{party}'' ranked #{rank} in damage against {boss_name}!', party_random: '&#FF00FF:#DA70D6:b
+    Your party ''{party}'' was randomly selected for a bonus reward from {boss_name}!'}
+announcements: {last_hit: '&#FFD700:#FF8C00:b {player} has dealt the FINAL BLOW to
+    {boss_name}!', top_damage: '&#FF4500:#FF0000:b {player} was the TOP DAMAGER against
+    {boss_name} with {damage} damage!', top_party: '&#5B86E5:#36D1DC:b Party ''{party}''
+    (Led by {player}) dealt the MOST DAMAGE to {boss_name}!', generic: '&#66BB6A:#43A047:b
+    All rewards have been distributed for the {boss_name} encounter!'}
+titles: {spawn: '&#FFD700:#FFA500:lTITAN SPAWNED', spawn_sub: '&f{boss_name} &7has
+    appeared at &f{world} {x}, {y}, {z}', defeat: '&#32CD32:#ADFF2F:lTITAN DEFEATED',
+  defeat_sub: '&f{boss_name} &7has been conquered by &a{player}', despawn: '&#FF0000:#FF4500:lTITAN
+    DESPAWNED', despawn_sub: '&f{boss_name} &7has vanished into the shadows...', rank_up: '&#36D1DC:#5B86E5:lRANK
+    UP!', rank_up_sub: '&7You are now a &f{rank}', party_rank_up: '&#36D1DC:#5B86E5:lPARTY
+    RANK UP!', party_rank_up_sub: '&7Your party is now: &f{rank}'}
+economy: {balance: '&#ADFF2F:#32CD32:b You currently have {color}{amount} {name}&a.',
+  balance_other: '&#ADFF2F:#32CD32:b Player {player} has {color}{amount} {name}&a.',
+  pay_disabled: '&#FF0000:#FF4500:b Shard payments are currently disabled.', pay_min: '&#FF0000:#FF4500:b
+    The minimum payment amount is {amount}.', pay_self: '&#FF0000:#FF4500:b You cannot
+    pay yourself!', pay_sent: '&#32CD32:#ADFF2F:b You paid {color}{amount} {name}
+    &ato &f{player}&a.', pay_received: '&#32CD32:#ADFF2F:b You received {color}{amount}
+    {name} &afrom &f{player}&a.', insufficient_shards: '&#FF0000:#FF4500:b You do
+    not have enough {name}!', admin_give: '&#32CD32:#ADFF2F:b Gave {color}{amount}
+    {name} &ato &e{targets} &aplayers.', admin_take: '&#32CD32:#ADFF2F:b Took {color}{amount}
+    {name} &afrom &e{targets} &aplayers.', admin_set: '&#32CD32:#ADFF2F:b Set {name}
+    &abalance to {color}{amount} &afor &e{targets} &aplayers.'}
+shop: {title: '&#36D1DC:#5B86E5:bTitan Shard Shop', lore_price: '&fPrice: &e{price}
+    {name}', lore_player_limit: '&fYour Limit: &7{current}/{max}', lore_global_limit: '&fGlobal
+    Stock: &7{current}/{max}', purchase_success: '&#32CD32:#ADFF2F:b You purchased
+    {item} &afor &e{price} {name}&a!', purchase_failure_funds: '&#FF0000:#FF4500:b
+    You do not have enough {name} to buy this!', purchase_failure_limit_player: '&#FF0000:#FF4500:b
+    You have reached your purchase limit for this item!', purchase_failure_limit_global: '&#FF0000:#FF4500:b
+    This item is currently out of stock globally!', purchase_failure_generic: '&#FF0000:#FF4500:b
+    Failed to process purchase. Please try again.', purchase_failure_commands: '&#FF0000:#FF4500:b
+    Failed to run this shop item''s reward commands. Your shards were refunded.',
+  disabled: '&cThe shard shop is currently disabled.', lore_best_seller: '&6&lBEST
+    SELLER', lore_separator: '&8&m-----------------------', lore_buy_self: '&eLeft-Click
+    to buy for yourself', lore_gift: '&dRight-Click to gift this item', category_active: '&a&l{category}',
+  category_inactive: '&7{category}', balance_item: '&6&lYour Balance: &e{amount} {name}',
+  required_rank: '&cYou must reach the rank of &e{rank} &cto purchase this!', gift_sent: '&aYou
+    gifted &e{item} &ato &f{player}&a!', gift_received: '&aYou received a gift: &e{item}
+    &afrom &f{player}&a!', gift_disabled: '&cShop gifting is currently disabled.',
+  gift_no_recipient: '&cSelect an online player before gifting this item.', gift_self: '&cYou
+    cannot gift shop items to yourself.', gift_target_offline: '&cThat gift recipient
+    is no longer online.', gift_failure_recipient_limit: '&c{player} has reached the
+    purchase limit for this item!', title_lore_category: '&7Category: &f{category}',
+  title_lore_total: '&7Total Items: &f{total}', confirm_title: '&0Confirm Purchase',
+  confirm_yes: '&a&lCONFIRM PURCHASE', confirm_yes_lore: '&7Click to buy &f{item}',
+  confirm_no: '&c&lCANCEL', confirm_no_lore: '&7Click to return to shop', gift_select_title: '&#36D1DC:#5B86E5:bSelect
+    a Recipient', gift_select_provider_title: '&#36D1DC:#5B86E5:bSelect Gift Recipient',
+  gift_select_lore: '&7Click to select this player', gift_select_title_lore: '&7Pick
+    an online player to receive your gift'}
+features: {disabled: '&cThe {feature} feature is currently disabled.', toggled: '&aToggled
+    feature &e{feature} &ato &e{state}&a!', invalid: '&cInvalid feature name. Check
+    spelling.'}
+party: {disabled: '&cThe party system is currently disabled.', already_in_party: '&cYou
+    are already in a party!', already_in_party_leave: '&cYou are already in a party.
+    Leave first with &e/party leave', created: '&aCreated party: &e{party}', no_longer_exists: '&cThat
+    party no longer exists.', no_invite: '&cYou don''t have an invite from that leader.',
+  invite_expired: '&cYour invite has expired.', member_joined: '&a{player} joined
+    the party!', not_in_party: '&cYou are not in a party.', data_missing: '&cParty
+    data missing or corrupted.', disbanded_self: '&cYou disbanded your party.', member_left: '&c{player}
+    left the party.', disbanded: '&cYour party has been disbanded.', invites_disabled: '&cParty
+    invites are currently disabled.', no_party_to_invite: '&cYou don''t have a party
+    to invite people to.', target_in_party: '&cThat player is already in another party.',
+  invite_sent: '&aInvite sent to {player}', invite_click_prefix: '&e{leader} invited
+    you to join their party. ', invite_click_button: '&b[Click here to join]', invite_click_hover: '&7Click
+    to join!', invite_click_suffix: '&e (Expires in 60s)', invite_plain: '&e{leader}
+    invited you to join their party. Use &b/party join {leader}&e within 60s.', leader_disband_only: '&cOnly
+    the leader can disband the party.', chat_format: '&b[Party] &f{player}: {message}',
+  xp_header: '&b&lPARTY PROGRESSION &7- &f{party}', xp_rank: '&fParty Rank: {rank}',
+  xp_total: '&fTotal Party XP: &e{xp}', xp_next: '&fNext Rank: {rank} &7(&e{remaining}
+    XP remaining&7)', xp_progress: '&fProgress: {bar}', xp_max: '&6&lMAX RANK ACHIEVED!',
+  xp_contributors: '&b&lTop Contributors:', xp_contributor_line: '&7- &f{player}&7:
+    &e{xp} XP'}
+punishments: {activated: '&c&l[PUNISHMENT] &7Due to the failure to defeat &e{invader}&7,
+    the following effects are active for &c{duration}&7: &f{effects}', blessing: '&a&l[BLESSING]
+    &7Victory against &e{invader} &7has granted global stat boosts for &a{duration}&7!',
+  evolution_blocked: '&c&l[PUNISHMENT] &6Evolutions are currently blocked by an active
+    punishment!', battle_loss_penalty: '&c&l[PUNISHMENT] &6You lost an extra &e{amount}
+    &6shards due to the active battle loss penalty!', condition_met_catches: '&a&l[CONDITION
+    MET] &6You have caught {amount} Pokemon! All active punishments have been cleared.',
+  flying_mount_blocked: '&c&l[PUNISHMENT] &6Flying Pokemon mounts are currently blocked!'}
+invaders: {pylon_spawned: '&b&l[PYLONS] &fThe Invader is shielded by {count} crystals!
+    Destroy them!', default_spawn: '&d&l[INVADER] &6An Overpowered Invader &e{name}
+    &6has appeared! Defeat it or face the consequences!', click_join: '&d&l[CLICK
+    TO JOIN THE FIGHT]', click_join_hover: '&7Click to teleport to the invader!',
+  minions_spawned: '&c&l[WARNING] &6The Invader has summoned reinforcements!', hazard_used: '&5&l[HAZARD]
+    &dThe Invader used a {hazard}!', gravity_crush: '&cThe gravity crushes you down!',
+  abyssal_pulse: '&cYou are afflicted by the abyssal pulse!'}
+boss_commands: {already_active: '&cA Titan is already active!', no_config: '&cNo boss
+    config found with id: {boss}', spawned: '&aSpawned boss from config: {boss}',
+  no_active: '&cNo active boss found with name or UUID: {boss}', teleported: '&aTeleported
+    to boss {boss}', teleport_disabled: '&cTeleporting to this Titan is disabled.',
+  only_players: '&cOnly players can use this command.', warp_hover: '&7Click to teleport
+    to the Titan.'}
+timer: {empty: '&7No active Titan bosses right now.', header: '&6&lActive Titan Bosses:',
+  line: '&e{boss} &7(&a{species}&7) &f-> &c{time} remaining'}
+battle_rules: {max_pokemon: '&cYou can only bring &e{max} &cPokemon to this Titan.',
+  max_level: '&cYour &e{pokemon} &cis level &e{level}&c. Max allowed level is &e{max}&c.',
+  legendary_blocked: '&cLegendary, Mythical, and Ultra Beast Pokemon are not allowed
+    for this Titan: &e{pokemon}', banned_pokemon: '&cYou cannot join with banned Pokemon:
+    &e{pokemon}', banned_item: '&cYou cannot join while holding banned item: &e{item}',
+  banned_ability: '&cYou cannot join with banned ability: &e{ability}', banned_move: '&cYou
+    cannot join with banned move: &e{move}', species_clause: '&cSpecies Clause is
+    active. Duplicate Pokemon are not allowed: &e{pokemon}', item_clause: '&cItem
+    Clause is active. Duplicate held items are not allowed: &e{item}', ohko_clause: '&cOHKO
+    Clause is active. This move is not allowed: &e{move}', evasion_clause: '&cEvasion
+    Clause is active. This move is not allowed: &e{move}', sleep_clause: '&cSleep
+    Clause is active. This move is not allowed: &e{move}'}
+leaderboards: {damage_title_text: '&#FF512F:#DD2476:bMost Damage Dealt', kills_title_text: '&#FF512F:#DD2476:bMost
+    Boss Kills', fights_title_text: '&#FF512F:#DD2476:bMost Bosses Fought', first_hits_title_text: '&#FF512F:#DD2476:bMost
+    First Hits', xp_title_text: '&#FFD700:#FFA500:bTop Titan XP', party_xp_title_text: '&#36D1DC:#5B86E5:bTop
+    Party XP', unknown_type: '&cUnknown leaderboard type: &e{type}', damage_title: '&6Titans
+    &7- &cMost Damage', kills_title: '&6Titans &7- &cMost Boss Kills', fights_title: '&6Titans
+    &7- &bMost Bosses Fought', first_hits_title: '&6Titans &7- &eMost First Hits',
+  xp_title: '&#FFD700:#FFA500:bTitan Leaderboard &7- &fXP', party_xp_title: '&#36D1DC:#5B86E5:bTitan
+    Leaderboard &7- &fParty XP'}
+rank: {rank_up: '&a&lRANK UP! &7You are now: {rank}', party_rank_up: '&b&lPARTY RANK
+    UP! &7Your party is now: {rank}', mastery_up: '&6&lMASTERY UP! &7You reached &eMastery
+    Level {level}&7!', prestige: '&6&lPRESTIGE! &7You have reset your rank for a permanent
+    &e1.1x XP Boost&7!', prestige_current: '&7Current Prestige: &e{prestige}', prestige_need_max: '&cYou
+    must reach the maximum rank before you can prestige!'}
+bounties: {reminder: '&6&l[Titans] &eYou have &c{count} &eincomplete Daily Bounties!
+    Use &b/titans bounties&e to view them.'}
+_auto_messages: {m_f6f0e179f6948d57: '&#FF512F:#DD2476:b⚔ TITAN BATTLE ⚔', m_a26ce46ebb063238: '&#FF0000:#FFA500:b[
+    Titans ] &#FF0000:#FFFF00:b⚡ TITAN ALERT ⚡', m_e8b2e956e6460a28: '&#FFD700:#FF8C00:bA
+    Legendary Charizard has spawned!', m_1e3a290480208137: '&7Location: &#00FFFF:#1E90FF:bminecraft:overworld
+    &7(&a100&7, &a65&7, &a200&7)', m_ad3a813e45b192cf: '&7Level: &#32CD32:#ADFF2F:b100
+    &7| Type: &#FF69B4:#8A2BE2:bpixelmon:fire', m_26f288a74566d580: '&#FF0000:#FF4500:b
+    Extremely Dangerous - Recommended Party: 1+ Players ', m_aca8a3cb9b2f6fdc: '&8&m                                                    ',
+  m_49455b2585a0fd90: '&#FFA500:#FF4500:bClick here to teleport: &#00CED1:#1E90FF:b[WARP
+    TO BOSS]', m_75834fafab459182: '&7Time Remaining: &#FF0000:#FF6347:b30m', m_3eb0062b98a3fb14: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:59', m_a5de0aca57250c19: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:58', m_8383f3c8e034169c: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:57', m_ebd52ea4d3e1adcb: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:56', m_4f5c7802afa4863e: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:55', m_ea03c97c35aa1983: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:50', m_f03a5065352bdb5d: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:49', m_e753037ff5741253: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:46', m_717d0b8e73aad7de: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:45', m_607da1330a4999a1: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:44', m_88e38270c8238152: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:41', m_6a268e8dd550bc91: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:40', m_0b5ca5975ebdfa3d: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:39', m_b611c200720e04cf: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:35', m_d427bbfeaa186774: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:34', m_f07ff158fe5f96eb: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:31', m_853a5301feda6653: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:30', m_469061887d834ba1: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:29', m_85c6fa9ef23cbca4: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:25', m_7f1dd8eea831a4d9: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:24', m_6973c6d527c75c15: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:20', m_9af8acea2d94867e: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:19', m_d2a8e7b682ed0001: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:15', m_36971bafc47dc5e3: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:14', m_a73b15d439b0072d: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:11', m_58c282c81d92d5ae: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:10', m_35dd3a84a37ac0f0: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:09', m_5642927843dd84fb: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:06', m_6af67bf57a2f6051: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:05', m_be558ffb24ff39d0: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:04', m_b9b3ed23bd494fe4: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:01', m_93595f3e8ee7c161: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 29:00', m_3ec9dc60c3ff7a45: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:59', m_6714c5a14d39a145: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:55', m_6c5a42ed538635bc: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:54', m_4ee9dcd051d62007: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:51', m_194a6877f6cb737b: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:50', m_dd8f54e6aa84fc28: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:49', m_9170b413f219b6a3: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:45', m_71c1b40fe87eeaf6: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:44', m_76f2bf5c60e8f0f4: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:40', m_32b63261d0a996c5: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:39', m_03a4a6ca2fb10c27: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:36', m_46efc8e78adede36: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:35', m_5fc7e115d84bfbb6: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:34', m_f5fa0dda7cd4e476: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:30', m_ef378ca82a725818: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:29', m_0c88489f0caed2de: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:26', m_d7d1c2d3bfcea098: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:25', m_86c0b4ce93e2c2fd: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:24', m_41d613c56f236f66: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:20', m_005e9c324f427b99: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:19', m_028a92869e035fb8: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:15', m_c2d0f794568f6aa7: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:14', m_569b8ceb4194f256: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:11', m_4c037171036bc73e: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:10', m_134a0dcd0cdd8ef9: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:09', m_8a35df19b88e63ea: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:05', m_27873f40c6e8657c: '&6Charizard
+    &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:04', m_615eb80f951a7f78: '&cA Titan
+    is already active!', m_1ca9bf1d8691751f: '&aSpawned boss from config: example_charizard',
+  m_01e2039e6e0a5624: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:01',
+  m_03e5d9b21d29ec6b: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 28:00',
+  m_94f4eae3a401999a: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:59',
+  m_57473a99c95a8751: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:55',
+  m_718948dc936c7cfd: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:54',
+  m_c056e42716959920: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:51',
+  m_275adf3042579e2a: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:50',
+  m_981bebe83b4739a0: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:49',
+  m_8a076f7b4e4d6cf1: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:46',
+  m_fba4db6eddf2333f: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:45',
+  m_6736aecd0f9ab2a3: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:44',
+  m_dfe55b6c35e27b1d: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:40',
+  m_4ee0dd7fc1c86e90: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:39',
+  m_4ac692eab18d3fcb: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:36',
+  m_82d459f28426e346: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:35',
+  m_34cfe780f7cb8f1b: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:34',
+  m_902810430a74067a: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:31',
+  m_46de8f57a3888330: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:30',
+  m_e8a778d76d2434ea: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:29',
+  m_3776a5b18a0a0a41: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:25',
+  m_193976e2018cf31c: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:24',
+  m_240fb431e7eb19d9: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:20',
+  m_4b1819a715fe1c04: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:19',
+  m_7c7099189aa4fe5f: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:15',
+  m_d8ff074bbb588c19: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:14',
+  m_caa166719e439bff: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:11',
+  m_f73ecd5dabd0bef2: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:10',
+  m_8cdd5ea27291125a: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:09',
+  m_72fa37f09b857c69: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:05',
+  m_7aa2024afac5c8e3: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:04',
+  m_80ceaf3d5456a4fc: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 27:00',
+  m_44a7db4b4e4c96e4: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:59',
+  m_2e17a0ab0b500d02: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:56',
+  m_f7a730440fa52173: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:55',
+  m_c4ed2faeccde84e2: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:54',
+  m_d3816fef9365aecb: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:51',
+  m_9f5b7ace53b034a4: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:50',
+  m_35873a2b9ed50ab6: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:49',
+  m_94a6884c1fedfd39: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:45',
+  m_ca166aa030dee0a7: '&6Charizard &7(Lv.100) &f| &c7000&f/&c7000 HP &f| ⏳ 26:44',
+  m_3a5e9ebbd78c9d84: '&#FF0000:#FFA500:b[ Titans ] &#66BB6A:#43A047:b All rewards
+    have been distributed for the Charizard encounter!', m_6883b7fcd2dabe84: '&cDespawned
+    boss: Charizard', m_27a6e78d48537bd7: '&#FFD700:#FF8C00:bA Legendary Giratina
+    has spawned!', m_1210d0e561faa8e9: '&7Location: &#00FFFF:#1E90FF:bminecraft:overworld
+    &7(&a-800&7, &a70&7, &a1000&7)', m_7a12e49740e93ad4: '&7Level: &#32CD32:#ADFF2F:b100
+    &7| Type: &#FF69B4:#8A2BE2:bpixelmon:ghost', m_6e4b492076341183: '&7Time Remaining:
+    &#FF0000:#FF6347:b45m', m_5e45df74fa292e02: '&aSpawned boss from config: example_giratina',
+  m_9fc59a84c90ac661: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:59',
+  m_760d6abf25e76934: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:58',
+  m_7976764725bc2df4: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:57',
+  m_33a76afbc712aca4: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:56',
+  m_e024009196872e5d: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:55',
+  m_62e69e183ca00b49: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:54',
+  m_03f29709380a9941: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:53',
+  m_9e3d7ab3d3b2f9c0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:52',
+  m_2797ea5c0d89eddd: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:48',
+  m_33f8057ed002084b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:47',
+  m_3b88c321fe028574: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:44',
+  m_c224fd9ef91ddb13: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:43',
+  m_608bce2b8e00260f: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:42',
+  m_8d32524072f70c63: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:38',
+  m_2c8d35a04bad6405: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:37',
+  m_d9fa73480dcc3bab: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:33',
+  m_7185255006b6ee21: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:32',
+  m_8ac6b8b93fd4fb2c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:28',
+  m_e137b8ec6bd8793a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:27',
+  m_5f0821ed80485efa: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:23',
+  m_bc0a7a7a482e066e: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:22',
+  m_aead95cdf6b1e1d7: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:19',
+  m_2eeda44d0319e47c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:18',
+  m_7ca89825f2e2a68a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:17',
+  m_056eb04f5cf2d03a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:13',
+  m_31deef34097d9cf5: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:12',
+  m_f2717e1f1b0040d7: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:09',
+  m_f3c91de66b94a036: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:08',
+  m_4909279cae261e40: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:07',
+  m_0fac87f20d4ae0d1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:04',
+  m_838c6ea080d63a6b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:03',
+  m_f35764fdac877775: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 44:02',
+  m_e3a759186ba94518: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:58',
+  m_6754d36170b479ec: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:57',
+  m_46761038890fbedf: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:54',
+  m_83d8adaefbcfa2f9: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:53',
+  m_4c71e42e615b46dd: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:52',
+  m_4b16eaeb290fafe0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:48',
+  m_db8a1e9dd1ed4c42: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:47',
+  m_2b98913dd40563d6: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:43',
+  m_f4ccda3b9afec3d6: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:42',
+  m_a42ce39166c0efd8: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:39',
+  m_fdc3d7e2fae51e91: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:38',
+  m_73d6ed7dbd327962: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:37',
+  m_8dccfa7457e6571b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:34',
+  m_ebc35ce7e7c61311: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:33',
+  m_0ed6d6e5bf7af6d8: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:32',
+  m_355f424c365a16da: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:28',
+  m_b060e5220b34ac1e: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:27',
+  m_2874c47c894d6c90: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:24',
+  m_e04c8da2ac62654c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:23',
+  m_704990e670e07a40: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:22',
+  m_11de1ae81702859a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:19',
+  m_77d87282d680a4b6: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:18',
+  m_458e570d9f6c3032: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:17',
+  m_b367f769b9350a34: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:14',
+  m_fc05f1c4ff5dec5f: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:13',
+  m_fcaeb36b2722faa1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:12',
+  m_1cd4877dc3d15b79: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:08',
+  m_534f0eb6ac2f2165: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:07',
+  m_9bb1cf150242e8e4: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:03',
+  m_3b655a77aa9f33bb: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 43:02',
+  m_a217829642e0aaa0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:59',
+  m_9e3ac3a71074397b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:58',
+  m_dd575cdc6031ee91: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:57',
+  m_47458ca068e99d74: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:53',
+  m_9917e73caeb64373: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:52',
+  m_83889f0a865af597: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:49',
+  m_91abf5f5ce511d30: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:48',
+  m_e4ed4332f5ac2fef: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:47',
+  m_3018e8a465f37c87: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:43',
+  m_d0de34efef499514: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000 HP &f| ⏳ 42:42',
+  m_3eda6ab994639a03: '&#FF0000:#FFA500:b[ Titans ] &cNo active boss nearby (or joining
+    disabled).', m_f686eda5e8b7bf8e: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:39', m_7319d29fbc38915c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:38', m_8edc4c8237f6d1e0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:37', m_194b2e267d117710: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:33', m_bb259f67232981cc: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:32', m_d5550fc53f7c063c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:28', m_ef6d0470786b0c4c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:27', m_7c621b70ddc4bfb0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:24', m_3ff556b6224c37ce: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:23', m_44242438ded13122: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:22', m_e8ce283a376940e1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:19', m_75a39a4e87545249: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:18', m_86e375c637301dda: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:17', m_a420b464809159f0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:13', m_472686c8fe522758: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:12', m_d67809fd55cb926b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:09', m_99e6f1b0c991e6d4: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:08', m_711d3ea6bc2499ba: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:07', m_46ac50ce59a09eaa: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:03', m_6a495a809a7f3cc1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 42:02', m_07e7d83087739194: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:58', m_14484a54e4f8947b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:57', m_04cc0f8b49ad5ad7: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:54', m_fcdb4b8c02e19afa: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:53', m_77618ac78c207a85: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:52', m_259ebacb830becc3: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:48', m_c4a3324d7bd63801: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:47', m_a19f090af6703e31: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:44', m_d6f38c29d8d53450: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:43', m_324ee93c0bbf13e3: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:42', m_3f9bb63178630619: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:38', m_37a19714af7ae658: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:37', m_03f42de8acd065ca: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:34', m_00bfd8f1534055a5: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:33', m_87c02efe4e6793b1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:32', m_cf5432a48c3d41ef: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:28', m_480a949feab3f1d9: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:27', m_1a127aeaa8df809c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:24', m_a0c35afbf2cc463a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:23', m_129d689f83365162: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:22', m_9645efe16e5bd048: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:19', m_7ac56196c0e52055: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:18', m_c5246d5450f33166: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:17', m_086faf4fea83d755: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:13', m_9d0841379779d414: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:12', m_3b88ec4233b6b8b3: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:09', m_bb2c0fd125bd15bd: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:08', m_16e69773ffa1b12a: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:07', m_89d19d65584130e1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:03', m_34b8eb61b6f935d4: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 41:02', m_84834d19c92b7ba6: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:58', m_ce990c7c9fb9607b: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:57', m_c4a3189641a2d298: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:54', m_dd0cc2d5c177d3b5: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:53', m_7cdad121c95727a7: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:52', m_d63d421426f961c1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:48', m_8510329192123eaa: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:47', m_743ebf0c2786168e: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:44', m_4940cf28697fa15f: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:43', m_108011c301bbdee0: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:42', m_886123753b28b29c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:39', m_8234bae4f6f06098: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:38', m_7b72d3b4bc30ead8: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:37', m_2f6debfff85c01ce: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:33', m_bf2523d79d5078d1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:32', m_13bc8065e5342f82: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:29', m_f6cfaf69e9c0c816: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:28', m_8e99f50b3626787f: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:27', m_798fb9e4568bae33: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:24', m_5b9153a27adc39a1: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:23', m_ca69a40db55b2ef5: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:22', m_214d3cd24216cd4c: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:18', m_15d1249ca999a9ec: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:17', m_b7a38154aaaf3d00: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:13', m_82ebe5180eb4a018: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:12', m_4bd5471e214f8674: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:08', m_246282029d78363f: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:07', m_c47e78f6f70f9ca3: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:04', m_97bf9dd9aca63374: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:03', m_017851bb8760e8b5: '&6Giratina &7(Lv.100) &f| &c12000&f/&c12000
+    HP &f| ⏳ 40:02', m_523502ed87fb35d1: '&#FF0000:#FFA500:b[ Titans ] &#66BB6A:#43A047:b
+    All rewards have been distributed for the Giratina encounter!'}

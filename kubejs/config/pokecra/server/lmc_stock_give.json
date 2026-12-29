@@ -1,0 +1,23 @@
+{
+  "_説明": {
+    "LMCSTOCK_BOND": "/lmcstock bond [個数] … 絆コインの景品交換所に並べる物を全種類、指定個数ずつ（省略時5） 値段（絆コイン）の目安はコメントの数字。自販機の取引に登録するときに使う ／ 中のメモ: 🏷️ 絆の称号（引換券） ／ 5   なかよしトレーナー ／ 15  絆を結ぶ者 ／ 30  みんなの友達 ／ 60  心の架け橋 ／ 120 永遠の絆 ／ 🏆 飾れるもの ／ 20  絆のトロフィー ／ 80  永遠の絆のトロフィー ／ 2   家具チケット ／ 2   人形チケット ／ 2   装飾品チケット ／ 🎟️ 便利なもの ／ 3   バトルアイテムチケット ／ 3   進化アイテムチケット ／ 5   アーティファクトチケット ／ 40  パラドックス引換券 ／ 60  色違いポケモン引換券"
+  },
+  "LMCSTOCK_WATER": ["minecraft:cod", "minecraft:salmon", "minecraft:tadpole"],
+  "LMCSTOCK_BOND": [
+    "kubejs:title_voucher_bond_1",
+    "kubejs:title_voucher_bond_2",
+    "kubejs:title_voucher_bond_3",
+    "kubejs:title_voucher_bond_4",
+    "kubejs:title_voucher_bond_5",
+    "kubejs:trophy_bond",
+    "kubejs:trophy_bond_eternal",
+    "kubejs:furniture_ticket",
+    "kubejs:doll_ticket",
+    "kubejs:cosmetic_ticket",
+    "kubejs:battle_item_ticket",
+    "kubejs:evolution_item_ticket",
+    "kubejs:artifact_ticket",
+    "kubejs:paradox_voucher",
+    "kubejs:shiny_pokemon_ticket"
+  ]
+}

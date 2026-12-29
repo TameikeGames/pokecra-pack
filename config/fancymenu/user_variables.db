@@ -1,0 +1,943 @@
+type = user_variables
+
+variable {
+  name = dayEndG4
+  value = §c[error while formatting JSON string]
+  reset_on_launch = false
+}
+
+variable {
+  name = layer10SensX
+  value = 100
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_5
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = layer10SensY
+  value = 100
+  reset_on_launch = false
+}
+
+variable {
+  name = dayEndG0
+  value = 22
+  reset_on_launch = false
+}
+
+variable {
+  name = dayEndG1
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = dayEndG2
+  value = 28
+  reset_on_launch = false
+}
+
+variable {
+  name = dayEndG3
+  value = 14
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_0
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventG4
+  value = §c[error while formatting JSON string]
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_2
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventG2
+  value = solstice-winter
+  reset_on_launch = false
+}
+
+variable {
+  name = mouseYPercent
+  value = 0.6548672566371682
+  reset_on_launch = false
+}
+
+variable {
+  name = layer3SensY
+  value = 60
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_1
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventG3
+  value = holiday-valentines
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_4
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventG0
+  value = season-summer
+  reset_on_launch = false
+}
+
+variable {
+  name = mouseXPercent
+  value = 0.9482071713147411
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_3
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventG1
+  value = season-summer-cherries
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG1
+  value = 4
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG2
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexGBoss
+  value = 1 
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG3
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG4
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG0
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = layer5Image
+  value = events/season-fall/night/blockers.png
+  reset_on_launch = false
+}
+
+variable {
+  name = eventG5
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = events
+  value = {"COMMENT":"dummy event makes some checks easier","name":"dummy","type":"parallax","monthStart":0,"dayStart":0,"monthEnd":0,"dayEnd":0}%n%{"name":"season-winter","type":"parallax","monthStart":12,"dayStart":1,"monthEnd":12,"dayEnd":31,"backgroundTintday":"#26334e","backgroundTintnight":"#26334e","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":0},{"name":"background","image":"background.png","sensitivityX":1.2},{"name":"far_snowball","image":"far_snowball.png","sensitivityX":1},{"name":"midground","image":"midground.png","sensitivityX":0.9},{"name":"foreground","image":"foreground.png","sensitivityX":0.5},{"name":"snow","image":"people/snow.gif","sensitivityX":0.2},{"name":"blockers","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":180,"y":320,"parent":4,"facing":"right"}}%n%{"name":"season-spring","type":"parallax","monthStart":3,"dayStart":19,"monthEnd":6,"dayEnd":20,"backgroundTintday":"#0b1c25","backgroundTintnight":"#071720","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"extraLayout":"x-spring","layers":[{"name":"sky","image":"sky.png","sensitivityX":0.8},{"name":"background","image":"background.png","sensitivityX":1.2},{"name":"midground","image":"midground_anim.apng","sensitivityX":1},{"name":"lilypads","image":"lilypads.png","sensitivityX":1},{"name":"foreground","image":"foreground.png","sensitivityX":0.8}],"customizeButton":{"x":130,"y":100,"parent":2,"facing":"left","sensitivityX":10000,"sensitivityY":60}}%n%{"name":"season-summer","type":"panorama","monthStart":6,"dayStart":20,"monthEnd":9,"dayEnd":22,"backgroundTintday":"#000000","backgroundTintnight":"#000000","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"extraLayout":"x-summer","layers":[{"name":"sky","image":"sky.png","sensitivityX":30000,"sensitivityY":30000}],"customizeButton":{"x":100,"y":100,"parent":0,"facing":"right","sensitivityX":10000,"sensitivityY":60}}%n%{"name":"season-fall","type":"parallax","monthStart":9,"dayStart":22,"monthEnd":12,"dayEnd":1,"backgroundTintday":"#3e1a22","backgroundTintnight":"#1e1024","menuPalette":"fall","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"background","image":"background.png","sensitivityX":0.2},{"name":"midground","image":"midground_anim.apng","sensitivityX":1.4},{"name":"particles","image":"dustsparkle.apng","sensitivityX":1.8},{"name":"foreground","image":"foreground.png","sensitivityX":3},{"name":"flame_crop","image":"people/flame_crop.gif","sensitivityX":1.4},{"name":"blockers","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":330,"y":290,"parent":1,"facing":"left"}}%n%{"name":"season-winter","type":"parallax","monthStart":1,"dayStart":1,"monthEnd":3,"dayEnd":19,"backgroundTintday":"#26334e","backgroundTintnight":"#26334e","menuPalette":"tint","menuTint":{"logo":"#ffffff","accent":"#ffffff","toolbar":"#ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":0},{"name":"background","image":"background.png","sensitivityX":1.2},{"name":"far_snowball","image":"far_snowball.png","sensitivityX":1},{"name":"midground","image":"midground.png","sensitivityX":0.9},{"name":"foreground","image":"foreground.png","sensitivityX":0.5},{"name":"snow","image":"people/snow.gif","sensitivityX":0.2},{"name":"blockers","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":180,"y":320,"parent":4,"facing":"right"}}%n%{"name":"season-summer-cherries","type":"parallax","monthStart":7,"dayStart":15,"monthEnd":7,"dayEnd":30,"backgroundTintday":"#6d8f7c","backgroundTintnight":"#1d273c","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":2},{"name":"farback_foliage","image":"farback_foliage.png","sensitivityX":1.5},{"name":"farback_trees","image":"farback_trees.png","sensitivityX":1.2},{"name":"midground_house","image":"midground_house.png","sensitivityX":1},{"name":"midground_walk","image":"midground_walk.png","sensitivityX":0.8},{"name":"rice_foreground","image":"rice_foreground.png","sensitivityX":0.6},{"name":"cutiefly_foreground","image":"cutiefly_foreground.png","sensitivityX":0.4},{"name":"blockers","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":400,"y":200,"parent":4,"facing":"left","sensitivityX":10,"sensitivityY":0}}%n%{"name":"solstice-summer","type":"parallax","monthStart":6,"dayStart":16,"monthEnd":6,"dayEnd":22,"backgroundTintday":"#080808","backgroundTintnight":"#080808","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":2},{"name":"background","image":"background.png","sensitivityX":1.5},{"name":"midground","image":"midground_anim.gif","sensitivityX":1},{"name":"foreground","image":"foreground.png","sensitivityX":0.5},{"name":"blockers","image":"blockers.png","sensitivityX":0.8}],"customizeButton":{"x":210,"y":205,"parent":2,"facing":"right"}}%n%{"name":"solstice-fall","type":"parallax","monthStart":10,"dayStart":1,"monthEnd":10,"dayEnd":10,"backgroundTintday":"#9ca248","backgroundTintnight":"#373d2a","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":0,"sensitivityY":8000},{"name":"far_background","image":"far_background.png","sensitivityX":0.8,"sensitivityY":150},{"name":"background","image":"background.png","sensitivityX":0.6,"sensitivityY":150},{"name":"midground","image":"midground.png","sensitivityX":0.4,"sensitivityY":100},{"name":"leaves","image":"leaves.gif","sensitivityX":0.3,"sensitivityY":50},{"name":"foreground","image":"foreground.png","sensitivityX":0.1,"sensitivityY":30},{"name":"blockers","image":"blockers.png","sensitivityX":1,"sensitivityY":8000}],"customizeButton":{"x":310,"y":250,"parent":3,"facing":"right","sensitivityX":100,"sensitivityY":100}}%n%{"name":"solstice-winter","type":"parallax","monthStart":12,"dayStart":21,"monthEnd":12,"dayEnd":28,"backgroundTintday":"#4c3d3e","backgroundTintnight":"#201b29","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":1.5},{"name":"background","image":"background.png","sensitivityX":1.4},{"name":"midground","image":"midground.png","sensitivityX":1.1},{"name":"foreground","image":"foreground.png","sensitivityX":0.5}],"customizeButton":{"x":310,"y":290,"parent":1,"facing":"right"}}%n%{"name":"solstice-spring","type":"parallax","monthStart":3,"dayStart":20,"monthEnd":3,"dayEnd":28,"backgroundTintday":"#53a5d8","backgroundTintnight":"#101935","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"sky","image":"sky.png","sensitivityX":1.8},{"name":"background","image":"background.png","sensitivityX":1.2},{"name":"midground","image":"midground_anim.apng","sensitivityX":1},{"name":"foreground","image":"foreground_anim.apng","sensitivityX":0.8},{"name":"shaymin","image":"shaymin.png","sensitivityX":0.6},{"name":"blocker","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":110,"y":220,"parent":2,"facing":"right","sensitivityX":100}}%n%{"name":"town-ghost","type":"parallax","monthStart":10,"dayStart":25,"monthEnd":11,"dayEnd":1,"backgroundTintday":"#1a1818","backgroundTintnight":"#030306","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"background","image":"g.png","sensitivityX":3},{"name":"background","image":"f.png","sensitivityX":2.5},{"name":"foreground","image":"e.png","sensitivityX":2},{"name":"blocker","image":"d.png","sensitivityX":1.8},{"name":"blocker","image":"c.png","sensitivityX":1.5},{"name":"blocker","image":"b.png","sensitivityX":1.3},{"name":"blocker","image":"a.png","sensitivityX":1},{"name":"blocker","image":"block.png","sensitivityX":1}],"customizeButton":{"x":230,"y":240,"parent":4,"facing":"right"}}%n%{"name":"holiday-valentines","type":"parallax","monthStart":2,"dayStart":8,"monthEnd":2,"dayEnd":14,"backgroundTintday":"#e2c8c7","backgroundTintnight":"#262d52","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"background","image":"background.gif","sensitivityX":1.5},{"name":"foreground","image":"foreground.png","sensitivityX":1},{"name":"blocker","image":"blockers.png","sensitivityX":1}],"customizeButton":{"x":80,"y":150,"parent":0,"facing":"right","sensitivityX":100,"sensitivityY":100}}%n%{"name":"misc-cyclizar","type":"parallax","extraLayout":"x-cyclizar","monthStart":5,"dayStart":17,"monthEnd":5,"dayEnd":30,"backgroundTintday":"#4d6b64","backgroundTintnight":"#000330","menuPalette":"summer","menuTint":{"logo":"#ffffff","accent":"#ffffff","background":"ffffff","text":"#ffffff"},"layers":[{"name":"","image":"9.png","sensitivityX":3},{"name":"","image":"8b.png","sensitivityX":2},{"name":"","image":"8.png","sensitivityX":1.3},{"name":"","image":"7.png","sensitivityX":1.5},{"name":"","image":"6.png","sensitivityX":1.3},{"name":"","image":"5.png","sensitivityX":1.1},{"name":"","image":"4.png","sensitivityX":0.9},{"name":"","image":"3.png","sensitivityX":0.7},{"name":"","image":"2.png","sensitivityX":0.4},{"name":"","image":"1.png","sensitivityX":0.3}],"customizeButton":{"x":230,"y":100,"parent":7,"facing":"left"}}%n%null
+  reset_on_launch = false
+}
+
+variable {
+  name = xScreenSection
+  value = 3
+  reset_on_launch = false
+}
+
+variable {
+  name = masterEventsMaxGBoss
+  value = 4
+  reset_on_launch = false
+}
+
+variable {
+  name = customizeSensX
+  value = 1.4
+  reset_on_launch = false
+}
+
+variable {
+  name = extrasCount
+  value = 2.0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventIndex
+  value = 4 
+  reset_on_launch = false
+}
+
+variable {
+  name = currentTime
+  value = night
+  reset_on_launch = false
+}
+
+variable {
+  name = layer6Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndG4
+  value = §c[error while formatting JSON string]
+  reset_on_launch = false
+}
+
+variable {
+  name = layer2SensX
+  value = 1.8
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndG1
+  value = 7
+  reset_on_launch = false
+}
+
+variable {
+  name = layer2SensY
+  value = 80
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndG0
+  value = 9
+  reset_on_launch = false
+}
+
+variable {
+  name = layer3Image
+  value = events/season-fall/night/foreground.png
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndG3
+  value = 2
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndG2
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartGBoss
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartG1
+  value = 15
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartG2
+  value = 21
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartG3
+  value = 8
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartG4
+  value = §c[error while formatting JSON string]
+  reset_on_launch = false
+}
+
+variable {
+  name = layerWidth
+  value = 1307.41
+  reset_on_launch = false
+}
+
+variable {
+  name = goblinRange
+  value = 3
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG0
+  value = 3
+  reset_on_launch = false
+}
+
+variable {
+  name = layer-1Image
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG1
+  value = 6
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG2
+  value = 9
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG3
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG4
+  value = 14.0
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxG5
+  value = 20
+  reset_on_launch = false
+}
+
+variable {
+  name = layer0SensX
+  value = 0.2
+  reset_on_launch = false
+}
+
+variable {
+  name = layer0SensY
+  value = 300
+  reset_on_launch = false
+}
+
+variable {
+  name = customizePointerX
+  value = 297.1417599999999
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG1
+  value = 6
+  reset_on_launch = false
+}
+
+variable {
+  name = customizePointerY
+  value = 112.23173899999998
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG0
+  value = 3
+  reset_on_launch = false
+}
+
+variable {
+  name = masterEventsIndexGBoss
+  value = 5
+  reset_on_launch = false
+}
+
+variable {
+  name = layer2Image
+  value = events/season-fall/night/dustsparkle.apng
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG5
+  value = 20
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG4
+  value = 14
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG3
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsIndexG2
+  value = 9
+  reset_on_launch = false
+}
+
+variable {
+  name = menuPalette
+  value = config/fancymenu/assets/menu/fall/
+  reset_on_launch = false
+}
+
+variable {
+  name = releasedKey
+  value = none
+  reset_on_launch = false
+}
+
+variable {
+  name = event
+  value = season-fall
+  reset_on_launch = false
+}
+
+variable {
+  name = backgroundTint
+  value = ffffff
+  reset_on_launch = false
+}
+
+variable {
+  name = layer8Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartG0
+  value = 20
+  reset_on_launch = false
+}
+
+variable {
+  name = ttf-tint-accent
+  value = f2c58e
+  reset_on_launch = false
+}
+
+variable {
+  name = debugStatus
+  value = not season, disabling extras
+  reset_on_launch = false
+}
+
+variable {
+  name = sceneBackgroundTint
+  value = #1e1024
+  reset_on_launch = false
+}
+
+variable {
+  name = layer9SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = currentEventIndex
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = layer3SensX
+  value = 3
+  reset_on_launch = false
+}
+
+variable {
+  name = layer9SensX
+  value = 0.3
+  reset_on_launch = false
+}
+
+variable {
+  name = stage
+  value = 4
+  reset_on_launch = false
+}
+
+variable {
+  name = layer6SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = layer6SensX
+  value = 0.4
+  reset_on_launch = false
+}
+
+variable {
+  name = layerHeight
+  value = 734.5
+  reset_on_launch = false
+}
+
+variable {
+  name = layer-1SensX
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = layer-1SensY
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = currentEvent
+  value = season-winter
+  reset_on_launch = false
+}
+
+variable {
+  name = eventCount
+  value = -1
+  reset_on_launch = false
+}
+
+variable {
+  name = eventBackgroundColor
+  value = events/holiday-valentines/day/fallback_background.png
+  reset_on_launch = false
+}
+
+variable {
+  name = customizeParent
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = DISmenuTint
+  value = {"logo":"#ffffff","accent":"#ffffff","toolbar":"#ffffff","text":"#ffffff"}
+  reset_on_launch = false
+}
+
+variable {
+  name = monthEndGBoss
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = layer8SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = layer8SensX
+  value = 0.4
+  reset_on_launch = false
+}
+
+variable {
+  name = accentTint
+  value = #ffffff
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsLength
+  value = 15
+  reset_on_launch = false
+}
+
+variable {
+  name = shortEvent
+  value = true
+  reset_on_launch = false
+}
+
+variable {
+  name = layer7SensX
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = ttf-tint
+  value = cce0f3
+  reset_on_launch = false
+}
+
+variable {
+  name = extrasTotal
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = layer7SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = day
+  value = 15
+  reset_on_launch = false
+}
+
+variable {
+  name = logoTint
+  value = #ffffff
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsMaxGBoss
+  value = 5
+  reset_on_launch = false
+}
+
+variable {
+  name = layerCount
+  value = 2
+  reset_on_launch = false
+}
+
+variable {
+  name = pano_max
+  value = 0.5
+  reset_on_launch = false
+}
+
+variable {
+  name = layer9Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = month
+  value = 11
+  reset_on_launch = false
+}
+
+variable {
+  name = layer0Image
+  value = events/season-fall/night/background.png
+  reset_on_launch = false
+}
+
+variable {
+  name = eventGBoss
+  value = season-fall
+  reset_on_launch = false
+}
+
+variable {
+  name = layersLength
+  value = 6
+  reset_on_launch = false
+}
+
+variable {
+  name = eventTotal
+  value = 13
+  reset_on_launch = false
+}
+
+variable {
+  name = layer5SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = layersIndex
+  value = 10
+  reset_on_launch = false
+}
+
+variable {
+  name = DISmenuPalette
+  value = config/fancymenu/assets/menu/summer/
+  reset_on_launch = false
+}
+
+variable {
+  name = layer5SensX
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = layer10Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = eventSetupStage
+  value = 2
+  reset_on_launch = false
+}
+
+variable {
+  name = parallaxY
+  value = -229
+  reset_on_launch = false
+}
+
+variable {
+  name = parallaxX
+  value = -690
+  reset_on_launch = false
+}
+
+variable {
+  name = customizeFacing
+  value = left
+  reset_on_launch = false
+}
+
+variable {
+  name = hour
+  value = 02
+  reset_on_launch = false
+}
+
+variable {
+  name = dayStartGBoss
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = customizePosY
+  value = 122.78314999999998
+  reset_on_launch = false
+}
+
+variable {
+  name = layer11Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = examinedEventGBoss
+  value = season-winter
+  reset_on_launch = false
+}
+
+variable {
+  name = dayEndGBoss
+  value = 31
+  reset_on_launch = false
+}
+
+variable {
+  name = customizePosX
+  value = 109.05138999999994
+  reset_on_launch = false
+}
+
+variable {
+  name = layer4SensX
+  value = 1.4
+  reset_on_launch = false
+}
+
+variable {
+  name = layer4SensY
+  value = 30
+  reset_on_launch = false
+}
+
+variable {
+  name = layer4Image
+  value = events/season-fall/night/people/flame_crop.gif
+  reset_on_launch = false
+}
+
+variable {
+  name = layer1SensY
+  value = 120
+  reset_on_launch = false
+}
+
+variable {
+  name = layer1Image
+  value = events/season-fall/night/midground_anim.apng
+  reset_on_launch = false
+}
+
+variable {
+  name = thisLayoutEvent
+  value = season-summer
+  reset_on_launch = false
+}
+
+variable {
+  name = layer1SensX
+  value = 1.4
+  reset_on_launch = false
+}
+
+variable {
+  name = layer7Image
+  value = empty.png
+  reset_on_launch = false
+}
+
+variable {
+  name = debug
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = textTint
+  value = #ffffff
+  reset_on_launch = false
+}
+
+variable {
+  name = eventsSrc
+  value = config/fancymenu/assets/events.json
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartG0
+  value = 6
+  reset_on_launch = false
+}
+
+variable {
+  name = season-plinterseason-plinter
+  value = pober
+  reset_on_launch = false
+}
+
+variable {
+  name = layer11SensY
+  value = 100
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartG4
+  value = §c[error while formatting JSON string]
+  reset_on_launch = false
+}
+
+variable {
+  name = layer11SensX
+  value = 10
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartG3
+  value = 2
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartG2
+  value = 12
+  reset_on_launch = false
+}
+
+variable {
+  name = monthStartG1
+  value = 7
+  reset_on_launch = false
+}
+
+variable {
+  name = menuTint
+  value = #ffffff
+  reset_on_launch = false
+}
+
+variable {
+  name = layerTotal
+  value = 7
+  reset_on_launch = false
+}
+
+variable {
+  name = customizeOffsetX
+  value = 330
+  reset_on_launch = false
+}
+
+variable {
+  name = time
+  value = night
+  reset_on_launch = false
+}
+
+variable {
+  name = customizeOffsetY
+  value = 290
+  reset_on_launch = false
+}
+
+variable {
+  name = pkChangelogSeen
+  value = 
+  reset_on_launch = false
+}

@@ -1,0 +1,5 @@
+# packwiz で配らないもの
+*.bak
+mod_source/
+extra/
+README_packwiz導入手順.md

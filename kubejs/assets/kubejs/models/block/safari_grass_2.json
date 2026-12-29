@@ -1,0 +1,15 @@
+{
+  "__comment": "ダンジョンの草むら（原作風）。縦の板を井げたに 4×2 枚。絵は tools/gen_safari_grass.ps1",
+  "ambientocclusion": false,
+  "textures": { "particle": "kubejs:block/safari_grass_2_a", "a": "kubejs:block/safari_grass_2_a", "b": "kubejs:block/safari_grass_2_b" },
+  "elements": [
+    { "from": [0, 0, 1.5], "to": [16, 16, 1.5], "shade": false, "faces": { "north": { "uv": [0, 0, 16, 16], "texture": "#a" }, "south": { "uv": [0, 0, 16, 16], "texture": "#a" } } },
+    { "from": [1.5, 0, 0], "to": [1.5, 12, 16], "shade": false, "faces": { "west": { "uv": [0, 0, 16, 16], "texture": "#b" }, "east": { "uv": [0, 0, 16, 16], "texture": "#b" } } },
+    { "from": [0, 0, 5.5], "to": [16, 13, 5.5], "shade": false, "faces": { "north": { "uv": [16, 0, 0, 16], "texture": "#a" }, "south": { "uv": [16, 0, 0, 16], "texture": "#a" } } },
+    { "from": [5.5, 0, 0], "to": [5.5, 15, 16], "shade": false, "faces": { "west": { "uv": [16, 0, 0, 16], "texture": "#b" }, "east": { "uv": [16, 0, 0, 16], "texture": "#b" } } },
+    { "from": [0, 0, 10], "to": [16, 15, 10], "shade": false, "faces": { "north": { "uv": [0, 0, 16, 16], "texture": "#a" }, "south": { "uv": [0, 0, 16, 16], "texture": "#a" } } },
+    { "from": [10, 0, 0], "to": [10, 13, 16], "shade": false, "faces": { "west": { "uv": [0, 0, 16, 16], "texture": "#b" }, "east": { "uv": [0, 0, 16, 16], "texture": "#b" } } },
+    { "from": [0, 0, 14.5], "to": [16, 12, 14.5], "shade": false, "faces": { "north": { "uv": [16, 0, 0, 16], "texture": "#a" }, "south": { "uv": [16, 0, 0, 16], "texture": "#a" } } },
+    { "from": [14.5, 0, 0], "to": [14.5, 16, 16], "shade": false, "faces": { "west": { "uv": [16, 0, 0, 16], "texture": "#b" }, "east": { "uv": [16, 0, 0, 16], "texture": "#b" } } }
+  ]
+}

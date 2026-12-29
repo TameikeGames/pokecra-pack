@@ -1,0 +1,28 @@
+{
+    "ModSettings": {
+        "enable_updates_check": false,
+        "first_run": false
+    },
+    "GuiSettings": {
+        "show_continuous_crafting_checkbox": {
+            "value": false
+        },
+        "show_sort_in_columns_button": {
+            "value": false
+        },
+        "show_sort_in_rows_button": {
+            "value": false
+        },
+        "show_move_all_button": {
+            "value": false
+        }
+    },
+    "AutoRefillSettings": {
+        "auto_refill_enable_indicator_icons": {
+            "value": false
+        },
+        "auto_refill_enable_horbar_indicator_icons": {
+            "value": false
+        }
+    }
+}

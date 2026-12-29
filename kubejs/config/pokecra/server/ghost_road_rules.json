@@ -1,0 +1,49 @@
+{
+  "_説明": {
+    "GRR_DEFAULTS": "読むのは MOD「pokecra_core」（champion_rules.json があれば、そちらが優先） ／ I（天気固定）はゲームで確認するまで 0 ／ その週が「ゆびをふるマッチ」になる確率 ／ ダブルバトルになる確率 ／ C と E を一緒に出す時のタイプ ／ 縛りB：1匹の上限Lvと、4匹の合計Lv ／ maxLevel：リミットマッチは、どのルールでもバトル中はこのレベルまで（上のレベルのポケモンは、バトル中だけこのレベルに下げられる）。使える数字は 50 か 100 だけ"
+  },
+  "GRR_DEFAULTS": {
+    "weights": { "A": 1, "B": 1, "C": 1, "D": 1, "E": 1, "F": 1, "G": 1, "H": 1, "I": 0 },
+    "metronomeChance": 0.15,
+    "doubleChance": 0.5,
+    "exclude": [["A", "B"], ["E", "F"], ["G", "H"], ["C", "D"]],
+    "types": [
+      "normal",
+      "fire",
+      "water",
+      "grass",
+      "electric",
+      "ice",
+      "fighting",
+      "poison",
+      "ground",
+      "flying",
+      "psychic",
+      "bug",
+      "rock",
+      "ghost",
+      "dragon",
+      "dark",
+      "steel",
+      "fairy"
+    ],
+    "unevolvedTypes": [
+      "normal",
+      "fire",
+      "water",
+      "grass",
+      "bug",
+      "poison",
+      "psychic",
+      "rock",
+      "ground",
+      "flying",
+      "electric",
+      "dark"
+    ],
+    "weathers": ["sun", "rain", "sand", "snow"],
+    "maxLevel": 50,
+    "bLevel": 50,
+    "bSum": 165
+  }
+}

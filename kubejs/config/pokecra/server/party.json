@@ -1,0 +1,4 @@
+{
+  "_説明": "MOD のパーティ（MOD 0.18.0 以上）。maxMembers は人数の上限、outlineDistance は仲間の輪郭を描く距離、inviteSec は誘いの有効秒数",
+  "PARTY": {"maxMembers": 6, "outlineDistance": 75, "inviteSec": 60}
+}

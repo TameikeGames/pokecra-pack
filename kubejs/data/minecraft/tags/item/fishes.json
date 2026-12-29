@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:fish_funa",
+    "kubejs:fish_dojo",
+    "kubejs:fish_haze",
+    "kubejs:fish_medaka",
+    "kubejs:fish_nijimasu",
+    "kubejs:fish_yuyakegoi",
+    "kubejs:fish_namazu",
+    "kubejs:fish_arowana",
+    "kubejs:fish_unagi",
+    "kubejs:fish_sakuradai",
+    "kubejs:fish_hoshiei",
+    "kubejs:fish_nushi",
+    "kubejs:fish_aji",
+    "kubejs:fish_chouchin",
+    "kubejs:fish_yamame",
+    "kubejs:fish_piraruku",
+    "kubejs:fish_tobihaze",
+    "kubejs:fish_wakasagi",
+    "kubejs:fish_oasis",
+    "kubejs:fish_mekura",
+    "kubejs:fish_iwana",
+    "kubejs:fish_coelacanth"
+  ]
+}

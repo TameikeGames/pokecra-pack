@@ -1,0 +1,468 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:battle_item_ticket",
+          "weight": 222.772
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_rare",
+          "weight": 300
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_uncommon",
+          "weight": 700
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:cosmetic_ticket",
+          "weight": 317.46
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lantern_rush:permit",
+          "weight": 380.952
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:doll_ticket",
+          "weight": 317.46
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:evolution_item_ticket",
+          "weight": 222.772
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:furniture_ticket",
+          "weight": 317.46
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_base_ticket",
+          "weight": 285.714
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_upgrade_ticket",
+          "weight": 285.714
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen1",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen2",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen3",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen4",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen5",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen6",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen7",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen8",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen9",
+          "weight": 66.007
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:weapon_ticket",
+          "weight": 371.287
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_common",
+          "weight": 47.619
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_rare",
+          "weight": 47.619
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_uncommon",
+          "weight": 89.109
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:artifact_ticket",
+          "weight": 46.875
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:battle_item_ticket",
+          "weight": 326.733
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_rare",
+          "weight": 780
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_uncommon",
+          "weight": 520
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lantern_rush:permit",
+          "weight": 838.095
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:dream_shard",
+          "weight": 52.734
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:evolution_item_ticket",
+          "weight": 326.733
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_base_ticket",
+          "weight": 628.571
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_upgrade_ticket",
+          "weight": 628.571
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:poke_soul",
+          "weight": 52.734
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:premium_weapon_ticket",
+          "weight": 58.594
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:safari_ticket",
+          "weight": 70.312
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen1",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen2",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen3",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen4",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen5",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen6",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen7",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen8",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen9",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:weapon_ticket",
+          "weight": 544.554
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_epic",
+          "weight": 18.75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_rare",
+          "weight": 104.762
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_uncommon",
+          "weight": 130.693
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:artifact_ticket",
+          "weight": 125
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:battle_item_ticket",
+          "weight": 326.733
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_rare",
+          "weight": 1440
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_uncommon",
+          "weight": 360
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lantern_rush:permit",
+          "weight": 1066.667
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:dream_shard",
+          "weight": 140.625
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:evolution_item_ticket",
+          "weight": 326.733
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_base_ticket",
+          "weight": 800
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:mobfarm_upgrade_ticket",
+          "weight": 800
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:poke_soul",
+          "weight": 140.625
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:premium_weapon_ticket",
+          "weight": 156.25
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:safari_ticket",
+          "weight": 187.5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen1",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen2",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen3",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen4",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen5",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen6",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen7",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen8",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:tm_ticket_gen9",
+          "weight": 96.81
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:weapon_ticket",
+          "weight": 544.554
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_epic",
+          "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_rare",
+          "weight": 133.333
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplehats:hatbag_uncommon",
+          "weight": 130.693
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:unidentified_relic",
+          "weight": 95
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:unidentified_treasure",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_gold",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:binomial",
+                "n": 2,
+                "p": 0.4
+              },
+              "add": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 7
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lightmanscurrency:coin_iron"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.07
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:paradox_voucher"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:shiny_pokemon_ticket"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:card_pack_legend"
+        }
+      ]
+    }
+  ]
+}

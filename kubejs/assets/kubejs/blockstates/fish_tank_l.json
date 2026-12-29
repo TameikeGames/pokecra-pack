@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/fish_tank_l"
+    },
+    "facing=east": {
+      "model": "kubejs:block/fish_tank_l",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/fish_tank_l",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/fish_tank_l",
+      "y": 270
+    }
+  }
+}

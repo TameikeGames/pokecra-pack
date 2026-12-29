@@ -1,0 +1,38 @@
+{
+  "_説明": "魚の大きさと銀・金サイズ（2026-12-08）。釣るたびに大きさが決まり、図鑑（/fishdex）に最大記録が残る。アイテムに大きさが付くのは銀・金サイズの時だけ（ふつうサイズは今まで通り重なる）。silverChance / goldChance＝1匹ごとに銀・金サイズになる確率。silverPrice / goldPrice＝出荷箱で売れた時の値段の倍率（増えた分の硬貨が、出荷のあと出荷箱の受け取り側に追加で入る）。announceGold＝金サイズを全体にお知らせするか。sizes＝魚ごとの [いちばん小さい, 銀サイズはここから, 金サイズはここから, いちばん大きい]（cm）。虹サイズ（2026-12-09 追加）＝金サイズのさらに上。rainbowChance＝虹サイズになる確率、rainbowPrice＝出荷の倍率、rainbowScale＝虹サイズの大きさは「いちばん大きい」からその何倍までか（1.15 なら 40cm の魚は 40〜46cm）。虹サイズは必ず全体にお知らせする",
+  "FISH_SIZE": {
+    "enabled": true,
+    "silverChance": 0.08,
+    "goldChance": 0.02,
+    "silverPrice": 1.5,
+    "goldPrice": 3.0,
+    "announceGold": true,
+    "rainbowChance": 0.0025,
+    "rainbowPrice": 6.0,
+    "rainbowScale": 1.15,
+    "sizes": {
+      "fish_funa": [12, 28, 34, 40],
+      "fish_dojo": [8, 17, 21, 25],
+      "fish_haze": [6, 14, 17, 20],
+      "fish_medaka": [2, 4.2, 4.8, 5.5],
+      "fish_nijimasu": [25, 55, 68, 80],
+      "fish_yuyakegoi": [35, 75, 90, 105],
+      "fish_namazu": [30, 65, 80, 95],
+      "fish_arowana": [45, 90, 105, 120],
+      "fish_unagi": [40, 95, 115, 130],
+      "fish_sakuradai": [30, 70, 85, 100],
+      "fish_hoshiei": [80, 170, 200, 230],
+      "fish_nushi": [120, 240, 280, 320],
+      "fish_aji": [15, 35, 42, 50],
+      "fish_chouchin": [20, 50, 62, 75],
+      "fish_yamame": [12, 28, 34, 40],
+      "fish_piraruku": [150, 300, 360, 420],
+      "fish_tobihaze": [6, 14, 17, 20],
+      "fish_wakasagi": [6, 13, 15, 17],
+      "fish_oasis": [2, 5, 5.8, 6.5],
+      "fish_mekura": [5, 11, 13, 15],
+      "fish_iwana": [20, 50, 62, 75],
+      "fish_coelacanth": [100, 190, 220, 250]
+    }
+  }
+}

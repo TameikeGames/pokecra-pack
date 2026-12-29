@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/zakka/zakka_egg_incubator" },
+    "facing=east": { "model": "kubejs:block/zakka/zakka_egg_incubator", "y": 90 },
+    "facing=south": { "model": "kubejs:block/zakka/zakka_egg_incubator", "y": 180 },
+    "facing=west": { "model": "kubejs:block/zakka/zakka_egg_incubator", "y": 270 }
+  }
+}

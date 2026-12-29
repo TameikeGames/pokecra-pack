@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "kubejs:block/fish_decor/fish_decor_cooler" },
+    "facing=east": { "model": "kubejs:block/fish_decor/fish_decor_cooler", "y": 90 },
+    "facing=south": { "model": "kubejs:block/fish_decor/fish_decor_cooler", "y": 180 },
+    "facing=west": { "model": "kubejs:block/fish_decor/fish_decor_cooler", "y": 270 }
+  }
+}

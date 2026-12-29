@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/t3/t3_trophy_chicken"
+    },
+    "facing=east": {
+      "model": "kubejs:block/t3/t3_trophy_chicken",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/t3/t3_trophy_chicken",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/t3/t3_trophy_chicken",
+      "y": 270
+    }
+  }
+}

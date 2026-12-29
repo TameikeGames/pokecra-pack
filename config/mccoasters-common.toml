@@ -1,0 +1,217 @@
+#Rolling friction coefficient for coaster trains. 0 = frictionless.
+#Constant-magnitude deceleration (μ·g) — dominates at low speed and on
+#flat sections. Real steel-rail rolling resistance is ~0.001–0.002; ours
+#is set higher so cars come to rest on the kinds of tracks players build.
+#Paired with airDrag — tuning one alone tilts the high-speed/low-speed feel.
+# Default: 0.03
+# Range: 0.0 ~ 1.0
+rollingFriction = 0.03
+#Quadratic air-drag coefficient. Deceleration grows as v² — dominates at
+#high speed (post-loop, after big drops). Paired with rollingFriction;
+#together they determine how quickly a coaster loses energy.
+# Default: 0.002
+# Range: 0.0 ~ 1.0
+airDrag = 0.002
+#M22 water rides: extra quadratic drag (v²) applied ON TOP of airDrag while
+#a water-ride cart's spline point is submerged in a water block. Water is
+#~800× denser than air, so this is much larger than airDrag — it slows a
+#log/boat/raft realistically through a splashdown pool. 0 = no water drag.
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+waterDrag = 0.02
+#Gravitational acceleration in m/s² for coaster physics. Real Earth gravity ≈ 9.8.
+# Default: 9.8
+# Range: 0.0 ~ 100.0
+gravity = 9.8
+#LSM / launch acceleration in m/s² while a launch segment is powered and
+#the train is below the segment's target speed. Reference: real launched
+#coasters pull roughly 1–2 g on the launch (Stealth ≈1.8 g, Top Thrill
+#Dragster ≈1.5 g to ~190 km/h). Default 18 ≈ 1.8 g — aggressive but
+#readable in first person.
+# Default: 18.0
+# Range: 0.0 ~ 100.0
+lsmLaunchAccel = 18.0
+#Brake deceleration in m/s² for powered BRAKE segments (and the default
+#brake-to-zero of any unpowered typed segment). Reference: magnetic/fin
+#brakes sustain up to ~1 g; friction brakes more. Default 15 ≈ 1.5 g —
+#firm enough to reliably catch a train in a station-length brake run.
+# Default: 15.0
+# Range: 0.0 ~ 100.0
+brakeDecel = 15.0
+#Speed (m/s) above which a car's collision with a solid block derails
+#the whole train instead of just stopping it. Below this the train clamps
+#to a stop at the obstacle. Default 15 m/s ≈ 54 km/h — fast enough that
+#slow station impacts don't ruin the ride, but high-speed crashes feel
+#consequential.
+# Default: 15.0
+# Range: 0.0 ~ 200.0
+derailImpactSpeed = 15.0
+#Damage dealt to a non-rider (pedestrian/mob) per unit of train
+#momentum (carCount × |speed|). Default 0.5: a single car at 10 m/s
+#(momentum 10) deals ~5 damage = 2.5 hearts; a 4-car train at 20 m/s
+#(momentum 80) clamps at 40 dmg = instant kill on unarmoured players.
+#Damage is clamped to [1, 40].
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+cartCrashPedestrianDamage = 0.5
+#Damage dealt to a rider in the SAME train as the hit car is irrelevant
+#(same-train skip). Damage to riders in OTHER trains during a train-vs-
+#train crash, per unit of train momentum. ~30% of pedestrian by default.
+#Damage is clamped to [1, 40].
+# Default: 0.15
+# Range: 0.0 ~ 10.0
+cartCrashRiderDamage = 0.15
+#Damage dealt to every rider of BOTH trains during a train-vs-train
+#crash, per unit of contact IMPULSE. Lower than pedestrian to account
+#for being inside a car. Damage is clamped to [1, 40].
+#
+#This REPLACES the old `cartCrashTrainDamage`, which was per unit of
+#absolute momentum. It is a new key rather than a new default because a
+#changed default is invisible to any config file that already contains
+#the key: every existing world would have kept 0.3 against the new
+#impulse basis and quietly dealt ~45% less crash damage than intended.
+#0.55 keeps a given crash dealing what it always did — the canonical
+#head-on (two 4-car narrow trains @ 10 m/s) read 80 on the old basis for
+#~24 damage, and is impulse 44 on this one.
+# Default: 0.55
+# Range: 0.0 ~ 10.0
+crashTrainDamagePerImpulse = 0.55
+#Contact-IMPULSE threshold for a train-vs-train crash to derail both
+#trains. Default 15 — two single-car trains @ 15 m/s head-on.
+#
+#This replaces the old `crashDerailMomentum`, which compared an ABSOLUTE
+#combined momentum. That was wrong in two ways: it stayed high for as
+#long as two trains were merely touching (so a shunt damaged riders
+#every substep), and it scaled with cart mass, so a heavy resting train
+#on a slope crossed the damage floor and took continuous damage. An
+#impulse is ~0 while trains rest or push and large only on a real
+#impact. Roughly, impulse = old momentum / 2 for a symmetric head-on.
+# Default: 15.0
+# Range: 0.0 ~ 1000.0
+crashDerailImpulse = 15.0
+#Momentum-conserving train-vs-train contact. OFF (default) keeps the
+#historical behaviour: a contact zeroes BOTH trains' velocities, so a
+#moving train hitting a parked one stops dead.
+#
+#ON solves a proper 1-D impulse, so a train SHUNTS the one it hits
+#instead of both stopping. That is more realistic but it is NOT a drop-in
+#— there is no restitution value that reproduces the old behaviour, and a
+#nudged train parked in a station will roll a little way before its brake
+#catches it. Turn it on deliberately, and re-check any layout that relies
+#on trains resting against each other.
+#
+#Water rides (flume / boat / rapids / water coaster) always use the
+#historical behaviour regardless of this setting, because their queueing
+#depends on a vehicle resting immovably against the one ahead.
+elasticCartContact = false
+#How hard wrecked cars tumble. Scales every spin SOURCE — the kick
+#from striking blocks, the pitch-over-the-contact on a head-on hit,
+#the nose-over as a car runs off a dead end, and the initial tumble
+#of a crash derail. 0 = wrecks fly and slide rigid; 1 = default;
+#higher = wilder. Deliberately NOT applied to the settling physics
+#(the flatten-to-rest ease and the tip-off-a-ledge torque), which
+#are correctness rather than flavour — a car balanced on an edge
+#must topple whatever this is set to. Editable live in the Mods
+#config screen, so the sweet spot can be found in-game.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+wreckTumbleFactor = 1.0
+#When a train crashes hard enough to derail, throw the cars off the track
+#as tumbling wrecks that bounce and settle, instead of quietly dropping
+#the Coaster Car item. Right-click a wreck to pick it up; unclaimed ones
+#despawn after 5 minutes.
+#
+#Only a real CRASH does this — hitting a block at speed, or hitting another
+#train hard. Removing track under a parked car, breaking a car by hand, or a
+#car losing its train still drop the item quietly, so editing a park never
+#sprays debris. Wrecks are also skipped entirely when collisionEnabled is
+#off, since carts pass through the world in that mode.
+wrecksOnCrash = true
+#Most wrecked cars allowed in a level at once. A 24-car train derailing is
+#24 bodies, and a badly-built layout can derail repeatedly; past this cap
+#the remaining cars quietly drop Coaster Car items instead, so a runaway
+#can't fill the world with entities. Default 48.
+# Default: 48
+# Range: 0 ~ 512
+maxWrecks = 48
+#Seconds before an unclaimed wreck clears itself. Default 300 (5 minutes).
+#0 = never despawn.
+# Default: 300
+# Range: 0 ~ 86400
+wreckDespawnSeconds = 300
+#Whether a train's MASS resists its launches and brakes. OFF (default)
+#keeps the historical model, where a launch delivers the same
+#acceleration to every train: an 8-car wide train launches exactly as
+#briskly as a single narrow car.
+#
+#ON models the motors as delivering a fixed FORCE, which is how a real
+#LSM and a real fin brake behave — the stator force is set by the fin and
+#the coils, not by how heavy the car is. So a heavy train accelerates and
+#stops noticeably more slowly. Realistic, but it will change the timing of
+#every existing medium- and wide-gauge launch and brake run, so it is
+#opt-in. Mass comes from the cart design's voxel volume (the stock narrow
+#car = 1), so a bigger cart really is heavier.
+#
+#Lift hills are unaffected either way: a chain lift drags a train along at
+#a set speed regardless of its weight.
+massAffectsActuators = false
+#Bounciness of a train-vs-train contact when elasticCartContact is ON.
+#0 = perfectly inelastic (the trains end up travelling together),
+#1 = perfectly elastic (equal masses swap velocities).
+#Default 0.1 — real coaster trains carry heavily damped polyurethane
+#buffers, measured around 0.05-0.15.
+# Default: 0.1
+# Range: 0.0 ~ 0.9
+cartRestitution = 0.1
+#Wrench rotation snap angle in degrees.
+# Default: 15
+# Range: 1 ~ 90
+rotationSnapDegrees = 15
+#Master switch for ALL MineCoasters collision — track rails, support
+#beams, and cars. When OFF: track/beams can be placed through walls,
+#cars pass through blocks, players/mobs are no longer pushed by
+#track/beams, and cars neither run over entities nor crash/derail
+#into each other. Always ON by default.
+collisionEnabled = true
+#Survival: how many blocks of track (or steel support beam) one
+#Track Piece / Support Beam Piece covers. Lower = more expensive.
+#At the default 2.0 a stack of 64 lays 128 blocks of track, a vertical
+#loop costs about 16 pieces, and a modest complete circuit runs 2-5
+#stacks. Thickness is cosmetic — every beam tier costs the same.
+#Creative mode is unaffected — nothing is ever consumed there.
+# Default: 2.0
+# Range: 0.25 ~ 32.0
+survivalMetresPerSteelPiece = 2.0
+#Survival: how many blocks of wooden support plank one Wooden Beam
+#covers. Cheaper per block than steel by design — wood is farmable and
+#steel is the premium material, which gives a wooden coaster's
+#understructure its own economic character.
+# Default: 1.0
+# Range: 0.25 ~ 32.0
+survivalMetresPerWoodenPiece = 1.0
+#Master switch for all MineCoasters audio (ride SFX, wind, ride music).
+#The sound-effect machine block's vanilla one-shots are unaffected.
+audioEnabled = true
+#Volume scale (0..1) for ride sound effects heard while riding —
+#track rumble, lift-chain clatter, brake hiss, launch whoosh.
+# Default: 0.8
+# Range: 0.0 ~ 1.0
+rideSfxVolume = 0.8
+#Volume scale (0..1) for the wind-rush effect (loudest at high speed).
+# Default: 0.7
+# Range: 0.0 ~ 1.0
+windVolume = 0.7
+#Volume scale (0..1) for car-borne ride music (MUSIC-mode sound machine).
+# Default: 0.9
+# Range: 0.0 ~ 1.0
+musicVolume = 0.9
+#M29 ride-camera photo resolution (square, px). Higher = sharper but larger
+#image data + a bigger one-frame hitch on the capturing client.
+# Default: 128
+# Range: 32 ~ 512
+photoResolution = 128
+#M29: max distance (blocks) a player can be from a triggered camera and still
+#be asked to render its shot. If no player is in range, the shot is skipped.
+# Default: 96
+# Range: 16 ~ 256
+photoMaxRenderDistance = 96

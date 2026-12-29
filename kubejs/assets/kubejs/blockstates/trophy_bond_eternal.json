@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kubejs:block/trophies/trophy_bond_eternal"
+    },
+    "facing=east": {
+      "model": "kubejs:block/trophies/trophy_bond_eternal",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/trophies/trophy_bond_eternal",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kubejs:block/trophies/trophy_bond_eternal",
+      "y": 270
+    }
+  }
+}
