@@ -85,7 +85,7 @@ function plrIsRare(d) {
 }
 
 // 当たったドロップをチャットで知らせる（2026-12-12 書き方を統一）
-//   ふつう（ボール・普通・アンコモン・ノーマルのパック）：本人だけに「○○をドロップした！」
+//   ふつう（ボール・普通・アンコモン・ノーマルのパック）：本人だけに「○○を手に入れた！」
 //   レア（レアの枠・レアのパック）：全体チャットに「[レア！○○]」
 //   スーパーレア以上：全体チャットに「[激レア！○○]」
 //   who = 「ポケモン」「モブ」など。全体向けのお知らせでは、エリアの後ろに付く
@@ -95,13 +95,13 @@ function plrNotify(server, player, dropped, who) {
     let playerName = player.username;
     let nameEsc = kjsJsonEsc(dropped.name);
     if (g === 'super' || g === 'legend') {
-        server.runCommandSilent(`tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} がエリア${dropped.area}の${who}から "},{"text":"[激レア！${nameEsc}]","color":"light_purple","bold":true},{"text":" をドロップした！！"}]`);
+        server.runCommandSilent(`tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} がエリア${dropped.area}の${who}から "},{"text":"[激レア！${nameEsc}]","color":"light_purple","bold":true},{"text":" を手に入れた！！"}]`);
         player.playSound('minecraft:ui.toast.challenge_complete');
     } else if (g === 'rare') {
-        server.runCommandSilent(`tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} がエリア${dropped.area}の${who}から "},{"text":"[レア！${nameEsc}]","color":"aqua","bold":true},{"text":" をドロップした！","color":"white"}]`);
+        server.runCommandSilent(`tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} がエリア${dropped.area}の${who}から "},{"text":"[レア！${nameEsc}]","color":"aqua","bold":true},{"text":" を手に入れた！","color":"white"}]`);
         player.playSound('minecraft:entity.player.levelup');
     } else {
-        server.runCommandSilent(`tellraw ${playerName} [{"text":"【ドロップ】 ","color":"green"},{"text":"[${nameEsc}]","color":"aqua"},{"text":" をドロップした！","color":"white"}]`);
+        server.runCommandSilent(`tellraw ${playerName} [{"text":"【ドロップ】 ","color":"green"},{"text":"[${nameEsc}]","color":"aqua"},{"text":" を手に入れた！","color":"white"}]`);
         player.playSound('minecraft:entity.experience_orb.pickup');
     }
 }

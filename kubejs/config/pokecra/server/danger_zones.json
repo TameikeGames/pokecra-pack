@@ -20,7 +20,7 @@
     "eliteRelicChance": "資源ワールドでエリートを倒した時、未鑑定の遺物が出る確率。[アンコモン, レア, エピック, レジェンダリー]",
     "chestRelic": "エリア（areas の中の chestRelic）ごとの、宝箱をはじめて開けた時に未鑑定の遺物が1個入る確率",
     "mobRelic": "エリア（areas の中の mobRelic）ごとの、敵モブを倒した時に未鑑定の遺物が1個出る確率（0.005 = 0.5%）",
-    "spawnerRelicMultiplier": "スポナー産のモブを倒した時の、未鑑定の遺物が出る確率の倍率（通常の遺物とエリート追加の遺物それぞれに1回ずつ掛かる。1.0で等倍＝元に戻す。2026-12-20 試験値0.5）",
+    "spawnerRelicMultiplier": "スポナー産のモブを倒した時の、未鑑定の遺物が出る確率の倍率（通常の遺物とエリート追加の遺物それぞれに1回ずつ掛かる。1.0で等倍＝元に戻す。2026-12-20 試験値0.5。2026-12-30 に0.1。coin_drops.json の spawnerLikeStructures の建物の中で湧いたモブも対象）",
     "eliteRareMult": "エリートを倒して出た遺物が「未鑑定の秘宝」になる確率を何倍にするか（秘宝が出るエリアでだけ効く。relic.json の rare.chance に掛ける）",
     "gate": "エリアの関門（2026-12-08）。need＝[エリア0で倒す数, エリア1で…]。エリアNで敵モブをその数だけ倒すと、エリアN+1に入れるようになる（人ごと。パーティの仲間には入らない）。countSpawner＝スポナーから湧いたモブも数えるか。pushDist＝歩いて境目を越えた時に押し戻す距離の上限（これより遠くから来た＝ワープ等は、資源ワールドの入り口へ送る）。入り口は /dangerzone gate entrance で登録。全員やり直しは /dangerzone gate reset（資源ワールドをリセットした時に打つ）。wall＝境目の膜（パーティクル）。range＝境目に何ブロックまで近づくと見えるか、step＝点の間隔、height＝上下の広がり、count＝1点あたりの粒の数、scale＝粒の大きさ、lockedColor＝まだ入れない境目の色、openColor＝入れる境目の色（[赤,緑,青] 0.0〜1.0。必ず小数で書く）",
     "noNpcArea": "このエリアから奥は「危険すぎて人が立ち入らない」ので、NPC を出さない（Pixelmon の NPC と noNpcTypes のモブ。前からいる分も、読み込まれた時に消える）。遭遇イベントの三姉妹・チケット屋も出ない（encounters.json の maxArea）。管理者がコマンドで置いた NPC は消えない。やめる時は 99",
@@ -215,7 +215,7 @@
       0.8
     ],
     "eliteRareMult": 3,
-    "spawnerRelicMultiplier": 0.5,
+    "spawnerRelicMultiplier": 0.1,
     "gate": {
       "enabled": true,
       "need": [40, 60, 80, 150],

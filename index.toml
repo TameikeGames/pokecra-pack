@@ -2502,7 +2502,7 @@ hash = "0f09eef1384a26e5aacf90e88b38d5e3f2ce09b6b99b171aac3644edfa442834"
 
 [[files]]
 file = "config/fancymenu/assets/pokecra_changelog.md"
-hash = "57513003a6e9cd1c60def588f00e2ad6088fd02465d1b3d4e445c2ca7ce7879d"
+hash = "8d4d678e9c37bc3d3b956e43bc53dce0cf35fb0797b2ab707c687cb6462aa86a"
 
 [[files]]
 file = "config/fancymenu/assets/solid.png"
@@ -5533,11 +5533,11 @@ hash = "24397ab02cd8374ea9d6b31922563b8d3a9f82594365c830388207607d6e0540"
 
 [[files]]
 file = "kubejs/config/pokecra/server/coin_drops.json"
-hash = "463f595806b0b87e5d4be4fdfe985d4fc89c23807e9c7437bd5f005a4b3fc370"
+hash = "5a8a1c2863dc82ab373f18d6074b1ba1e292083d18fcf33ae2976812b9191b18"
 
 [[files]]
 file = "kubejs/config/pokecra/server/danger_zones.json"
-hash = "eee94dc10f7d42bfc90089d1c7d96b67d5436bf327f884a9dd15629bdb9f2e69"
+hash = "3811816126b527ab2aae40e503690d0c23e1ac00453beed4ef5df94931119c1d"
 
 [[files]]
 file = "kubejs/config/pokecra/server/den_spawner.json"
@@ -5708,10 +5708,6 @@ file = "kubejs/config/pokecra/server/shipping_special.json"
 hash = "f8d7a5ca6335a672e17d569a1ca582d40d4e471749f140574e1d3b40920a495f"
 
 [[files]]
-file = "kubejs/config/pokecra/server/t3_exchange.json"
-hash = "1fc0aef23c2f708402c8e506258de21978a0d613361a30b860224fa7c7d50307"
-
-[[files]]
 file = "kubejs/config/pokecra/server/ticket_use.json"
 hash = "f890a20026345212dcb4b2e7e2a4335b020e0058748f8bbe1f5b5808ce2332cb"
 
@@ -5865,7 +5861,7 @@ hash = "4de343d5406f5e629f5cfe33d29f204fab7cd33fed06049e09a0f80ac7346061"
 
 [[files]]
 file = "kubejs/server_scripts/00_common.js"
-hash = "7917ab4c7701638706dbf8246feddd70cf0376cdcea49a0feb96a96b6d903646"
+hash = "482bf230d7b1d1583bbd0551d915c46f04ab59377b447f2595f95ef562684e4e"
 
 [[files]]
 file = "kubejs/server_scripts/00_pixelmon_util.js"
@@ -5893,7 +5889,7 @@ hash = "5fa57a220dc2923b26d835cf089572703f65927b1de23d300a8d23a4fb518fb1"
 
 [[files]]
 file = "kubejs/server_scripts/card_packs.js"
-hash = "c7ee75baaac52902fc6e25e8345ad397d68a82a5196688f18d91683851d4077d"
+hash = "3fabd0ba1864352da5d4f4fd097a2466173854a51f189ef16fb42ee7b51fb7e8"
 
 [[files]]
 file = "kubejs/server_scripts/casino_chip_bets.js"
@@ -5917,7 +5913,7 @@ hash = "699746e60b3ab586bfba8645056ab2d6eaa854705f5802e83f7a6d86cd104085"
 
 [[files]]
 file = "kubejs/server_scripts/coin_drops.js"
-hash = "750d87d0683b50a48f939e8eef89efd3492d12fd5d6bf81db9a0ecb17419c699"
+hash = "78046f60b1540cdb770cf028b8bad6d5e522ba0f3c92feeb7832447825697e28"
 
 [[files]]
 file = "kubejs/server_scripts/cosmetic_tags.js"
@@ -6053,7 +6049,7 @@ hash = "59bb8b8e8a289d01a541a21618e810d4947e077f315246e03ecf321b9d775f5e"
 
 [[files]]
 file = "kubejs/server_scripts/pixelmon_level_rewards.js"
-hash = "7faf9b1ffb5776bde9a5385e47bbb76ce86ebd32e8c3d9992febbae1f9ff01de"
+hash = "72bdac1f5d8c6116d75b1f87a4838d7a7b3fc4cb8f275d9daa42964527739f5d"
 
 [[files]]
 file = "kubejs/server_scripts/poke_clear.js"
@@ -6081,7 +6077,7 @@ hash = "ddaa7b4482d6e22c48f93dc85d30abb9fbc4aca0ae7d8a14d3af1bf6f2e81333"
 
 [[files]]
 file = "kubejs/server_scripts/relic.js"
-hash = "430dc8222b35116b38bd3353180837091b6522e0c323199a2b2ef83e3eb48b47"
+hash = "17f20b5c86456bd10e40e0611e9571f2b749a8bb7c1f7a8810613151bfeead4a"
 
 [[files]]
 file = "kubejs/server_scripts/relic_decor.js"
@@ -6122,10 +6118,6 @@ hash = "01705b3363d86db762b339d069dbbe414edc5f99ea6115bfabeabf14baec7701"
 [[files]]
 file = "kubejs/server_scripts/starter_egg.js"
 hash = "2db21502039f956189c1e687ad0de2f508b162a5c8971df486d2a5bbc7480c0c"
-
-[[files]]
-file = "kubejs/server_scripts/t3_crystal_exchange.js"
-hash = "482fded90987c7dfe33d52e8d6fb6683b22b4947e2b14cecd21ea5c16aa74671"
 
 [[files]]
 file = "kubejs/server_scripts/ticket_use.js"
@@ -6185,7 +6177,7 @@ hash = "1f1c3d0ccf4c25a157164da4a04d4ea520d86a17a492cf68d5ab3fa6a606ff47"
 
 [[files]]
 file = "kubejs/startup_scripts/extra_tickets.js"
-hash = "9609f5841144efca66b92303fe60d592116821f63428db96ff15342ef4eea575"
+hash = "fb22f40cc0eecbc6d651fe41a9be5c6e3b00ee996814c03de93086fb2d7232a6"
 
 [[files]]
 file = "kubejs/startup_scripts/fish_tank.js"
@@ -6217,7 +6209,7 @@ hash = "67637ddff2f64c464e26554af4364dd453b9203aa427a8c96663c420a554cb6a"
 
 [[files]]
 file = "kubejs/startup_scripts/relic_decor.js"
-hash = "0820a8b54c2df83d6d93bfbd8a2b06d8a0cb13d49bee7f0bbf98b3a6c4696e69"
+hash = "5013f8ca1b8772f056ceeb3899a63cb8ddd72132cd693c42232d5fecc2f16637"
 
 [[files]]
 file = "kubejs/startup_scripts/relic_registry.js"
@@ -6976,7 +6968,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokecra_core.pw.toml"
-hash = "7a809fb851db26e6c59e92b85e6e79fd32df9cb550fe8905e6a5c95efdee489b"
+hash = "736fa7ad1338ef3f8c288fb1f43a46ae5d6ccf17fcbc60c3fffcdd555d476c80"
 metafile = true
 
 [[files]]

@@ -105,7 +105,7 @@ StartupEvents.registry('item', event => {
         .glow(true)
         .maxStackSize(64)
         .tooltip('§7最高ティアのモブファームから、まれに出る結晶')
-        .tooltip('§7/kesshou（結晶の交換所）で、券や限定品と交換できる')
+        .tooltip('§7結晶の交換所（自販機）で、券や限定品と交換できる')
         .tooltip('§8出荷箱では売れない');
     // 絆コイン（ふしぎなおくりもので必ずもらえる。ショップで景品と交換）
     event.create('bond_coin')

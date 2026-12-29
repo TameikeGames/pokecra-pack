@@ -17,8 +17,8 @@ const RELIC_NAME = '未鑑定の遺物'
 // 遺物・秘宝をドロップしたお知らせ（2026-12-12）：レア！・激レア！は全体チャットへ。reason がない（試験用のコマンドなど）ときは本人だけ
 function relicNotice(player, label, color, reason) {
   let why = reason ? '（' + reason + '）' : ''
-  if (reason) pkTellraw(player.server, '@a', [{ text: '【お知らせ】 ', color: 'yellow' }, { text: player.username + ' が ' }, { text: '[' + label + ']', color: color, bold: true }, { text: ' をドロップした！' + why }])
-  else player.tell(Text.of('【ドロップ】 ').green().append(Text.of('[' + label + ']').aqua()).append(Text.of(' をドロップした！').white()))
+  if (reason) pkTellraw(player.server, '@a', [{ text: '【お知らせ】 ', color: 'yellow' }, { text: player.username + ' が ' }, { text: '[' + label + ']', color: color, bold: true }, { text: ' を手に入れた！' + why }])
+  else player.tell(Text.of('【ドロップ】 ').green().append(Text.of('[' + label + ']').aqua()).append(Text.of(' を手に入れた！').white()))
 }
 
 // 遺物を渡す（数が0なら何もしない）。reason があれば「どこで手に入れたか」をチャットに出す

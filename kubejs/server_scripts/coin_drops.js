@@ -385,9 +385,9 @@ EntityEvents.drops(event => {
 
                 event.server,
 
-                `[{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} が "},{"text":"[激レア！${kjsJsonEsc(mobNameDisplay)}のモブカード]","color":"${rarityColor}","bold":true},{"text":" をドロップした！！"}]`,
+                `[{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} が ${kjsJsonEsc(mobNameDisplay)} を倒して "},{"text":"[激レア！${kjsJsonEsc(mobNameDisplay)}のモブカード]","color":"${rarityColor}","bold":true},{"text":" を手に入れた！！"}]`,
 
-                `【お知らせ】 ${playerName} が [激レア！${mobNameDisplay}のモブカード] をドロップした！！`
+                `【お知らせ】 ${playerName} が ${mobNameDisplay} を倒して [激レア！${mobNameDisplay}のモブカード] を手に入れた！！`
 
             );
 
@@ -402,7 +402,7 @@ EntityEvents.drops(event => {
 
             event.server.runCommandSilent(
 
-                `tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} が "},{"text":"[レア！${kjsJsonEsc(mobNameDisplay)}のモブカード]","color":"${rarityColor}"},{"text":" をドロップした！"}]`
+                `tellraw @a [{"text":"【お知らせ】 ","color":"yellow"},{"text":"${playerName} が ${kjsJsonEsc(mobNameDisplay)} を倒して "},{"text":"[レア！${kjsJsonEsc(mobNameDisplay)}のモブカード]","color":"${rarityColor}"},{"text":" を手に入れた！"}]`
 
             );
 

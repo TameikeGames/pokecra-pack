@@ -247,5 +247,35 @@ EntityEvents.checkSpawn(event => {
     let t = String(event.type);
     if (t === 'SPAWNER' || t === 'TRIAL_SPAWNER') {
         event.entity.addTag('from_spawner');
+    } else if (t === 'NATURAL') {
+        try { if (kjsInCrowdedStructure(event.level, event.entity)) event.entity.addTag('from_spawner'); }
+        catch (e) { if (!KJS_CROWD_WARNED) { KJS_CROWD_WARNED = true; console.warn('[common] 建物の中の湧きを調べられない: ' + e); } }
     }
 });
+
+// 2026-12-30：ゾンビダンジョンなどは、建物の設定で決まったモブが大量に「自然湧き」する。
+//   報酬が多くなりすぎるので、建物の中で湧いたそのモブには、スポナー産と同じ印を付ける。
+//   対象の建物とモブは coin_drops.json の CD.spawnerLikeStructures（空の {} にすると、この扱いをやめる）
+const KJS_Registries = Java.loadClass('net.minecraft.core.registries.Registries');
+const KJS_ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+let KJS_CROWD = null, KJS_CROWD_WARNED = false;   // { モブID: [建物, …] }
+
+function kjsInCrowdedStructure(level, entity) {
+    if (KJS_CROWD === null) {
+        let map = {}, conf = pkData('server/coin_drops', 'CD').spawnerLikeStructures || {};
+        let reg = level.registryAccess().registryOrThrow(KJS_Registries.STRUCTURE);
+        Object.keys(conf).forEach(id => {
+            let st = reg.get(KJS_ResourceLocation.parse(id));
+            if (!st) { console.warn('[common] spawnerLikeStructures の建物が見つからない: ' + id); return; }
+            conf[id].forEach(mob => { if (!map[mob]) map[mob] = []; map[mob].push(st); });
+        });
+        KJS_CROWD = map;
+    }
+    let list = KJS_CROWD[String(entity.type)];
+    if (!list) return false;
+    let sm = level.structureManager(), pos = entity.blockPosition();
+    for (let i = 0; i < list.length; i++) {
+        if (sm['getStructureWithPieceAt(net.minecraft.core.BlockPos,net.minecraft.world.level.levelgen.structure.Structure)'](pos, list[i]).isValid()) return true;
+    }
+    return false;
+}

@@ -1,7 +1,7 @@
 {
   "_説明": {
     "KJS_TRAP_MOBS": "トラップで大量に倒せるので、カードと鉄コインの確率を半分にするモブ（2026-12-01）",
-    "CD": "ポケモン以外のモブを倒したときの報酬。base = 通常の確率（スポナー湧きは spawnerMultiplier 倍、パーティは partyBonus 倍）。champ = Mob Champions のランク（1=アンコモン 2=レア 3=エピック 4=レジェンダリー）のときの確率（書いていないランクは base）。card = モブカード（areaMult = 資源ワールドのエリアごとの倍率［エリア0,1,2…］。そのモブ自身のカードが出る。rankC/B/A = モブファームのランク表、other = その他の敵・動物）。※チケット・採掘許可証・夢のカケラ・帽子袋・モブファーム本体・ノーマル/レアのパックは、ポケモンと共通のドロップ表（pixelmon_level_rewards.json の PLR.drop）に統合した（資源ワールドの敵対モブだけ。外では出ない）。jackpot = 連チャン式ジャックポット（2026-12-12 作り直し。base = エリアごとの確率［エリア0,1,2…］、champ = エピック・レジェンダリーのエリートの確率、minChain 連鎖までは必ず続き、その後 continue［連鎖ごとに続く確率］で続いて maxChain が上限。1連鎖ごとにそのエリアのドロップ表を必ず当たりで1回＋coins［エリアごと：銅の最小・最大、鉄の確率・最小・最大、金の確率・最小・最大］。上限まで続いたらスーパーレア枠を1つ確定。パーティの範囲内の全員に同じアイテムが渡る）、champCoins = チャンピオンのコイン、normalCoins = 通常の敵のコイン、assist = パーティ人数ごとのおこぼれ確率（ticket だけ使う）（assistMaxParty 人より多くても増えない。コインのおこぼれは廃止、チケットのおこぼれだけ）、sharedRareChance = コイン以外のアイテムが出た時に、範囲内のパーティ全員に同じものが渡る確率、zoneCoins = 資源ワールドの敵モブ（エリート・スポナー産以外）のコイン［エリア0,1,2…。coin=copper/iron、min〜max枚。元のドロップは全部消える］、trashItems = 敵が落としても消すアイテム"
+    "CD": "ポケモン以外のモブを倒したときの報酬。base = 通常の確率（スポナー湧きは spawnerMultiplier 倍。spawnerLikeStructures = 中で大量に自然湧きするので、スポナー湧きと同じ扱いにする建物と、そのモブ。パーティは partyBonus 倍）。champ = Mob Champions のランク（1=アンコモン 2=レア 3=エピック 4=レジェンダリー）のときの確率（書いていないランクは base）。card = モブカード（areaMult = 資源ワールドのエリアごとの倍率［エリア0,1,2…］。そのモブ自身のカードが出る。rankC/B/A = モブファームのランク表、other = その他の敵・動物）。※チケット・採掘許可証・夢のカケラ・帽子袋・モブファーム本体・ノーマル/レアのパックは、ポケモンと共通のドロップ表（pixelmon_level_rewards.json の PLR.drop）に統合した（資源ワールドの敵対モブだけ。外では出ない）。jackpot = 連チャン式ジャックポット（2026-12-12 作り直し。base = エリアごとの確率［エリア0,1,2…］、champ = エピック・レジェンダリーのエリートの確率、minChain 連鎖までは必ず続き、その後 continue［連鎖ごとに続く確率］で続いて maxChain が上限。1連鎖ごとにそのエリアのドロップ表を必ず当たりで1回＋coins［エリアごと：銅の最小・最大、鉄の確率・最小・最大、金の確率・最小・最大］。上限まで続いたらスーパーレア枠を1つ確定。パーティの範囲内の全員に同じアイテムが渡る）、champCoins = チャンピオンのコイン、normalCoins = 通常の敵のコイン、assist = パーティ人数ごとのおこぼれ確率（ticket だけ使う）（assistMaxParty 人より多くても増えない。コインのおこぼれは廃止、チケットのおこぼれだけ）、sharedRareChance = コイン以外のアイテムが出た時に、範囲内のパーティ全員に同じものが渡る確率、zoneCoins = 資源ワールドの敵モブ（エリート・スポナー産以外）のコイン［エリア0,1,2…。coin=copper/iron、min〜max枚。元のドロップは全部消える］、trashItems = 敵が落としても消すアイテム"
   },
   "KJS_TRAP_MOBS": ["minecraft:enderman", "minecraft:zombified_piglin"],
   "CD": {
@@ -10,6 +10,12 @@
     "partyBonus2": 1.15,
     "partyBonus3": 1.2,
     "spawnerMultiplier": 0.1,
+    "spawnerLikeStructures": {
+      "betterdungeons:zombie_dungeon": ["minecraft:zombie"],
+      "betterdungeons:skeleton_dungeon": ["minecraft:skeleton"],
+      "betterdungeons:spider_dungeon": ["minecraft:spider", "minecraft:cave_spider"],
+      "betterdeserttemples:desert_temple": ["minecraft:husk"]
+    },
     "card": { "rankC": 0.012, "rankB": 0.009, "rankA": 0.005, "other": 0.012, "trapMultiplier": 0.5, "areaMult": [1.0, 1.1, 1.2, 1.3, 1.4], "champMultiplier": { "1": 1.5, "2": 3, "3": 5, "4": 15 } },
     "jackpot": {
       "noSpawner": true,

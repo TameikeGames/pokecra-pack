@@ -36,7 +36,7 @@ function cpRollCard(packKey) {
 function cpGiveLegend(player, n, from) {
     if (!(n > 0)) return;
     player.give(Item.of('kubejs:card_pack_legend', n));
-    pkTellraw(player.server, '@a', [{ text: '【お知らせ】 ', color: 'yellow' }, { text: player.username + ' が ' }, { text: '[激レア！' + CP.packs.legend.name + ']', color: 'light_purple', bold: true }, { text: ' をドロップした！！（' + from + '）' }]);
+    pkTellraw(player.server, '@a', [{ text: '【お知らせ】 ', color: 'yellow' }, { text: player.username + ' が ' }, { text: '[激レア！' + CP.packs.legend.name + ']', color: 'light_purple', bold: true }, { text: ' を手に入れた！！（' + from + '）' }]);
     player.playSound('minecraft:ui.toast.challenge_complete');
 }
 // ==========================================
